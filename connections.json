@@ -2400,6 +2400,965 @@
 "where": "outside"
 },
 {
+"source": "Jon Hopkins",
+"target": "Four Tet",
+"type": "Collaboration",
+"note": "Jon Hopkins remixed Four Tet's \"Angel Echoes\" (2010)",
+"where": "outside"
+},
+{
+"source": "Moderat",
+"target": "Jon Hopkins",
+"type": "Collaboration",
+"note": "Moderat remixed Jon Hopkins' \"Abandon Window\" (2014)",
+"where": "outside"
+},
+{
+"source": "Hybrid",
+"target": "BT",
+"type": "Collaboration",
+"note": "Hybrid co-produced \"Running Down The Way Up\"",
+"where": "owned",
+"release": "Movement In Still Life",
+"release_id": 14798
+},
+{
+"source": "Stanton Warriors",
+"target": "Basement Jaxx",
+"type": "Collaboration",
+"note": "Stanton Warriors remix of \"Where's Your Head At\"",
+"where": "owned",
+"release": "Where's Your Head At",
+"release_id": 16341
+},
+{
+"source": "Funkstörung",
+"target": "A Guy Called Gerald",
+"type": "Collaboration",
+"note": "Funkstörung remix of \"Humanity\"",
+"where": "owned",
+"release": "Viceversa. CD",
+"release_id": 23161
+},
+{
+"source": "Funkstörung",
+"target": "Jean-Michel Jarre",
+"type": "Collaboration",
+"note": "Funkstörung's reworking of \"C'est La Vie\"",
+"where": "owned",
+"release": "Viceversa. CD",
+"release_id": 23161
+},
+{
+"source": "Plump DJs",
+"target": "Orbital",
+"type": "Collaboration",
+"note": "Plump DJs remix of \"Funny Break (One Is Enough)\"",
+"where": "owned",
+"release": "FabricLive. 01",
+"release_id": 25285
+},
+{
+"source": "BT",
+"target": "Sarah McLachlan",
+"type": "Collaboration",
+"note": "BT remix of \"I Love You\"",
+"where": "owned",
+"release": "Remixed",
+"release_id": 30579
+},
+{
+"source": "Freq Nasty",
+"target": "Fatboy Slim",
+"type": "Collaboration",
+"note": "Freq Nasty remix of \"Retox\"",
+"where": "owned",
+"release": "Bedrock Breaks",
+"release_id": 38489
+},
+{
+"source": "Plump DJs",
+"target": "BT",
+"type": "Collaboration",
+"note": "Plump DJs remix of \"Smartbomb\"",
+"where": "owned",
+"release": "Bedrock Breaks",
+"release_id": 38489
+},
+{
+"source": "MF Doom",
+"target": "The Herbaliser",
+"type": "Collaboration",
+"note": "MF Doom raps on \"It Ain't Nuttin'\"",
+"where": "owned",
+"release": "Something Wicked This Way Comes",
+"release_id": 56560
+},
+{
+"source": "Dani Siciliano",
+"target": "Matthew Herbert",
+"type": "Collaboration",
+"note": "Dani Siciliano sings on Around The House",
+"where": "owned",
+"release": "Around The House",
+"release_id": 56881
+},
+{
+"source": "Gotan Project",
+"target": "Peace Orchestra",
+"type": "Collaboration",
+"note": "Gotan Project remix of \"The Man\"",
+"where": "owned",
+"release": "Reset",
+"release_id": 57510
+},
+{
+"source": "Trüby Trio",
+"target": "Peace Orchestra",
+"type": "Collaboration",
+"note": "Trüby Trio remix of \"Shining\"",
+"where": "owned",
+"release": "Reset",
+"release_id": 57510
+},
+{
+"source": "Groove Armada",
+"target": "Rae & Christian",
+"type": "Collaboration",
+"note": "Groove Armada remix of \"Let It Go\"",
+"where": "owned",
+"release": "Nocturnal Activity (Sleepwalking Remixed)",
+"release_id": 59515
+},
+{
+"source": "Roots Manuva",
+"target": "Leftfield",
+"type": "Collaboration",
+"note": "Roots Manuva raps on \"Dusted\"",
+"where": "owned",
+"release": "Rhythm And Stealth",
+"release_id": 66020
+},
+{
+"source": "Roger Sanchez",
+"target": "Fatboy Slim",
+"type": "Collaboration",
+"note": "Roger Sanchez on \"Song For Shelter\"",
+"where": "owned",
+"release": "Halfway Between The Gutter And The Stars",
+"release_id": 66295
+},
+{
+"source": "DJ Vadim",
+"target": "The Herbaliser",
+"type": "Collaboration",
+"note": "DJ Vadim remix of \"40 Winks\"",
+"where": "owned",
+"release": "The Flawed Hip Hop E.P.",
+"release_id": 96593
+},
+{
+"source": "Plump DJs",
+"target": "Mint Royale",
+"type": "Collaboration",
+"note": "Plump DJs remix of \"Take It Easy\"",
+"where": "owned",
+"release": "Urban Underground - The Breakbeat Elite",
+"release_id": 118934
+},
+{
+"source": "Ian Simmonds",
+"target": "A Guy Called Gerald",
+"type": "Collaboration",
+"note": "Ian Simmonds remix of \"Humanity\"",
+"where": "owned",
+"release": "Humanity",
+"release_id": 137129
+},
+{
+"source": "Larry Gold",
+"target": "King Britt",
+"type": "Collaboration",
+"note": "Larry Gold plays on \"Love's Time\"",
+"where": "owned",
+"release": "Adventures In Lo-Fi",
+"release_id": 161126
+},
+{
+"source": "The Flaming Lips",
+"target": "The Chemical Brothers",
+"type": "Collaboration",
+"note": "The Flaming Lips sing \"The Golden Path\"",
+"where": "owned",
+"release": "Singles 93-03",
+"release_id": 203041
+},
+{
+"source": "Roots Manuva",
+"target": "Freq Nasty",
+"type": "Collaboration",
+"note": "Roots Manuva on \"Boomba Clat\"",
+"where": "owned",
+"release": "Bring Me The Head Of Freq Nasty",
+"release_id": 214948
+},
+{
+"source": "Vikter Duplaix",
+"target": "Jazzanova",
+"type": "Collaboration",
+"note": "Jazzanova & Vikter Duplaix: \"Soon\"",
+"where": "owned",
+"release": "Singles (Prelude To The Future)",
+"release_id": 239814
+},
+{
+"source": "King Britt",
+"target": "Vikter Duplaix",
+"type": "Collaboration",
+"note": "King Britt produced \"I'll Do It For You\"",
+"where": "owned",
+"release": "Singles (Prelude To The Future)",
+"release_id": 239814
+},
+{
+"source": "Mozez",
+"target": "Zero 7",
+"type": "Collaboration",
+"note": "Mozez sings \"I Have Seen\"",
+"where": "owned",
+"release": "Simple Things",
+"release_id": 307851
+},
+{
+"source": "Ursula Rucker",
+"target": "A Guy Called Gerald",
+"type": "Collaboration",
+"note": "Ursula Rucker on \"Millennium Sanhedrin\"",
+"where": "owned",
+"release": "To All Things What They Need",
+"release_id": 393887
+},
+{
+"source": "Mac Quayle",
+"target": "New Order",
+"type": "Collaboration",
+"note": "Mac Quayle on Waiting For The Sirens' Call",
+"where": "owned",
+"release": "Waiting For The Sirens' Call",
+"release_id": 427844
+},
+{
+"source": "Booka Shade",
+"target": "DJ T.",
+"type": "Collaboration",
+"note": "Booka Shade produced DJ T.'s \"Time Out\"",
+"where": "owned",
+"release": "A Bugged Out Mix / A Bugged In Selection",
+"release_id": 444474
+},
+{
+"source": "Erol Alkan",
+"target": "Alter Ego",
+"type": "Collaboration",
+"note": "Erol Alkan remix of \"Rocker\"",
+"where": "owned",
+"release": "A Bugged Out Mix / A Bugged In Selection",
+"release_id": 444474
+},
+{
+"source": "Kid Koala",
+"target": "Coldcut",
+"type": "Collaboration",
+"note": "Kid Koala remix of \"More Beats & Pieces\"",
+"where": "owned",
+"release": "Brings You.... The Art Of Flipping Channels",
+"release_id": 549773
+},
+{
+"source": "2 Many DJ's",
+"target": "Miss Kittin",
+"type": "Collaboration",
+"note": "2 Many DJ's remix of \"Requiem For A Hit\"",
+"where": "owned",
+"release": "Live At Sónar",
+"release_id": 606875
+},
+{
+"source": "Nu:Tone",
+"target": "London Elektricity",
+"type": "Collaboration",
+"note": "Nu:Tone remix of \"Fast Soul Music\"",
+"where": "owned",
+"release": "Hospitalised",
+"release_id": 614992
+},
+{
+"source": "Apparat",
+"target": "Nathan Fake",
+"type": "Collaboration",
+"note": "Apparat remix of \"Charlie's House\"",
+"where": "owned",
+"release": "At The Controls",
+"release_id": 638428
+},
+{
+"source": "Erol Alkan",
+"target": "Hot Chip",
+"type": "Collaboration",
+"note": "Erol Alkan remix of \"Boy From School\"",
+"where": "owned",
+"release": "Monza Club Ibiza Compilation Vol. 1",
+"release_id": 758644
+},
+{
+"source": "Laurent Garnier",
+"target": "Carl Craig",
+"type": "Collaboration",
+"note": "Laurent Garnier's edit of Carl Craig's \"Demented\"",
+"where": "owned",
+"release": "Retrospective",
+"release_id": 768006
+},
+{
+"source": "Meat Katie",
+"target": "UNKLE",
+"type": "Collaboration",
+"note": "Meat Katie remix of \"Eye For An Eye\"",
+"where": "owned",
+"release": "Self Defence - Never Never Land Reconstructed And Bonus Beats",
+"release_id": 777777
+},
+{
+"source": "Evil Nine",
+"target": "UNKLE",
+"type": "Collaboration",
+"note": "Evil Nine remix of \"Reign\"",
+"where": "owned",
+"release": "Self Defence - Never Never Land Reconstructed And Bonus Beats",
+"release_id": 777777
+},
+{
+"source": "RJD2",
+"target": "UNKLE",
+"type": "Collaboration",
+"note": "RJD2 remix of \"Reign\"",
+"where": "owned",
+"release": "Self Defence - Never Never Land Reconstructed And Bonus Beats",
+"release_id": 777777
+},
+{
+"source": "Hybrid",
+"target": "UNKLE",
+"type": "Collaboration",
+"note": "Hybrid remix of \"Glow\"",
+"where": "owned",
+"release": "Self Defence - Never Never Land Reconstructed And Bonus Beats",
+"release_id": 777777
+},
+{
+"source": "Rex The Dog",
+"target": "The Knife",
+"type": "Collaboration",
+"note": "Rex The Dog remix of \"Heartbeats\"",
+"where": "owned",
+"release": "Deep Cuts",
+"release_id": 822221
+},
+{
+"source": "Mylo",
+"target": "The Knife",
+"type": "Collaboration",
+"note": "Mylo remix of \"You Take My Breath Away\"",
+"where": "owned",
+"release": "Deep Cuts",
+"release_id": 822221
+},
+{
+"source": "Trentemøller",
+"target": "Röyksopp",
+"type": "Collaboration",
+"note": "Trentemøller remix of \"What Else Is There?\"",
+"where": "owned",
+"release": "Electro-Fied",
+"release_id": 879705
+},
+{
+"source": "Mint Royale",
+"target": "The Stone Roses",
+"type": "Collaboration",
+"note": "Mint Royale remix of \"Elephant Stone\"",
+"where": "owned",
+"release": "Pop Is...",
+"release_id": 932683
+},
+{
+"source": "Apparat",
+"target": "L'usine",
+"type": "Collaboration",
+"note": "Apparat remix of \"Drip\"",
+"where": "owned",
+"release": "Podgelism",
+"release_id": 933914
+},
+{
+"source": "Matthew Dear",
+"target": "L'usine",
+"type": "Collaboration",
+"note": "Matthew Dear remix of \"Flat For You\"",
+"where": "owned",
+"release": "Podgelism",
+"release_id": 933914
+},
+{
+"source": "Four Tet",
+"target": "Nathan Fake",
+"type": "Collaboration",
+"note": "Four Tet remix of \"You Are Here\"",
+"where": "owned",
+"release": "Monza.Club.Ibiza.Compilation.Vol.2.",
+"release_id": 1034786
+},
+{
+"source": "M.A.N.D.Y.",
+"target": "Röyksopp",
+"type": "Collaboration",
+"note": "M.A.N.D.Y. remix of \"49 Percent\"",
+"where": "owned",
+"release": "12 Great Remixes For 11 Great Artists (2001 -- 2007)",
+"release_id": 1047146
+},
+{
+"source": "M.A.N.D.Y.",
+"target": "The Knife",
+"type": "Collaboration",
+"note": "M.A.N.D.Y. remix of \"Pass This On\"",
+"where": "owned",
+"release": "12 Great Remixes For 11 Great Artists (2001 -- 2007)",
+"release_id": 1047146
+},
+{
+"source": "M.A.N.D.Y.",
+"target": "Rex The Dog",
+"type": "Collaboration",
+"note": "M.A.N.D.Y. remix of \"Prototype\"",
+"where": "owned",
+"release": "12 Great Remixes For 11 Great Artists (2001 -- 2007)",
+"release_id": 1047146
+},
+{
+"source": "Midfield General",
+"target": "Lo-Fidelity Allstars",
+"type": "Collaboration",
+"note": "Midfield General remix of \"Vision Incision\"",
+"where": "owned",
+"release": "The Best Of The Lo Fidelity Allstars - Warming Up The Brain Farm",
+"release_id": 1070073
+},
+{
+"source": "Henrik Schwarz",
+"target": "James Brown",
+"type": "Collaboration",
+"note": "Henrik Schwarz remix of \"It's A Man's Man's Man's World\"",
+"where": "owned",
+"release": "Henrik Schwarz Live",
+"release_id": 1095078
+},
+{
+"source": "The Chemical Brothers",
+"target": "Fatboy Slim",
+"type": "Collaboration",
+"note": "Chemical Brothers remix of \"Song For Shelter\"",
+"where": "owned",
+"release": "The Greatest Hits Remixed",
+"release_id": 1110717
+},
+{
+"source": "Plump DJs",
+"target": "Fatboy Slim",
+"type": "Collaboration",
+"note": "Plump DJs remix of \"Everybody Needs A 303\"",
+"where": "owned",
+"release": "The Greatest Hits Remixed",
+"release_id": 1110717
+},
+{
+"source": "Timo Maas",
+"target": "Fatboy Slim",
+"type": "Collaboration",
+"note": "Timo Maas remix of \"Star 69\"",
+"where": "owned",
+"release": "The Greatest Hits Remixed",
+"release_id": 1110717
+},
+{
+"source": "Dave Clarke",
+"target": "Fatboy Slim",
+"type": "Collaboration",
+"note": "Dave Clarke remix of \"Retox\"",
+"where": "owned",
+"release": "The Greatest Hits Remixed",
+"release_id": 1110717
+},
+{
+"source": "X-Press 2",
+"target": "Fatboy Slim",
+"type": "Collaboration",
+"note": "X-Press 2 remix on The Greatest Hits Remixed",
+"where": "owned",
+"release": "The Greatest Hits Remixed",
+"release_id": 1110717
+},
+{
+"source": "Hot Chip",
+"target": "Matthew Dear",
+"type": "Collaboration",
+"note": "Hot Chip remix of \"Don & Sherri\"",
+"where": "owned",
+"release": "DJ-Kicks",
+"release_id": 1118778
+},
+{
+"source": "J Dilla",
+"target": "Four Tet",
+"type": "Collaboration",
+"note": "Jay Dee remix of \"As Serious As Your Life\"",
+"where": "owned",
+"release": "Galactic Soul (Cosmic Street Soul Classics)",
+"release_id": 1219059
+},
+{
+"source": "Modeselektor",
+"target": "Apparat",
+"type": "Collaboration",
+"note": "Modeselektor remix of \"Holdon\"",
+"where": "owned",
+"release": "Things To Be Frickled",
+"release_id": 1339630
+},
+{
+"source": "Dave Clarke",
+"target": "Midfield General",
+"type": "Collaboration",
+"note": "Dave Clarke remix of \"Coatnoise\"",
+"where": "owned",
+"release": "General Disarray",
+"release_id": 1350141
+},
+{
+"source": "DJ Jazzy Jeff",
+"target": "J-Live",
+"type": "Collaboration",
+"note": "DJ Jazzy Jeff produced tracks on Then What Happened?",
+"where": "owned",
+"release": "Then What Happened?",
+"release_id": 1375364
+},
+{
+"source": "DJ Spinna",
+"target": "J-Live",
+"type": "Collaboration",
+"note": "DJ Spinna produced \"We Are!\"",
+"where": "owned",
+"release": "Then What Happened?",
+"release_id": 1375364
+},
+{
+"source": "Joey Negro",
+"target": "Roy Ayers",
+"type": "Collaboration",
+"note": "Joey Negro dub of \"Sugar\"",
+"where": "owned",
+"release": "12 Inches Of Pleasure Part II (BBE Rare & Unreleased Tracks)",
+"release_id": 1378182
+},
+{
+"source": "Aaron Jerome",
+"target": "Roy Ayers",
+"type": "Collaboration",
+"note": "Aaron Jerome remix of \"I Am Your Mind\"",
+"where": "owned",
+"release": "12 Inches Of Pleasure Part II (BBE Rare & Unreleased Tracks)",
+"release_id": 1378182
+},
+{
+"source": "Basement Jaxx",
+"target": "Roy Ayers",
+"type": "Collaboration",
+"note": "Basement Jaxx remix of \"I Am Your Mind\"",
+"where": "owned",
+"release": "City Lounge 3",
+"release_id": 1468616
+},
+{
+"source": "Mr. Thing",
+"target": "DJ Vadim",
+"type": "Collaboration",
+"note": "Mr. Thing scratches on \"Ballistic Affairs\"",
+"where": "owned",
+"release": "The Soundcatcher",
+"release_id": 1421399
+},
+{
+"source": "Ursula Rucker",
+"target": "King Britt",
+"type": "Collaboration",
+"note": "King Britt & Ursula Rucker: \"Circe\"",
+"where": "owned",
+"release": "City Lounge 4",
+"release_id": 1430466
+},
+{
+"source": "The Heliocentrics",
+"target": "The Herbaliser",
+"type": "Collaboration",
+"note": "The Heliocentrics remix of \"Can't Help This Feeling\"",
+"where": "owned",
+"release": "Can't Help This Feeling",
+"release_id": 1483629
+},
+{
+"source": "RZA",
+"target": "Pete Rock",
+"type": "Collaboration",
+"note": "RZA on \"Head Rush\"",
+"where": "owned",
+"release": "Soul Survivor II",
+"release_id": 1677632
+},
+{
+"source": "J Dilla",
+"target": "Amp Fiddler",
+"type": "Collaboration",
+"note": "J Dilla produced \"You Play Me\"",
+"where": "owned",
+"release": "Dillanthology 1 (Dilla's Productions For Various Artists)",
+"release_id": 1793422
+},
+{
+"source": "MF Doom",
+"target": "J Dilla",
+"type": "Collaboration",
+"note": "\"Sniper Elite\" (Doom with J Dilla)",
+"where": "owned",
+"release": "Unexpected Guests",
+"release_id": 2004484
+},
+{
+"source": "The Chemical Brothers",
+"target": "Manic Street Preachers",
+"type": "Collaboration",
+"note": "Chemical Brothers remix of \"Faster\"",
+"where": "owned",
+"release": "Everything Must Go",
+"release_id": 2049108
+},
+{
+"source": "Flevans",
+"target": "Kylie Auldist",
+"type": "Collaboration",
+"note": "Flevans remix of \"One Goodbye\"",
+"where": "owned",
+"release": "The 28th Devil",
+"release_id": 2080032
+},
+{
+"source": "Part Time Heroes",
+"target": "Flevans",
+"type": "Collaboration",
+"note": "Part Time Heroes remix of \"Hold On\"",
+"where": "owned",
+"release": "The 28th Devil",
+"release_id": 2080032
+},
+{
+"source": "Walter Gibbons",
+"target": "Bob Blank",
+"type": "Collaboration",
+"note": "Walter Gibbons mixed Bob Blank productions",
+"where": "owned",
+"release": "The Blank Generation (Blank Tapes NYC 1975-1987)",
+"release_id": 2118650
+},
+{
+"source": "John Morales",
+"target": "Bob Blank",
+"type": "Collaboration",
+"note": "John Morales edits of Bob Blank productions",
+"where": "owned",
+"release": "The Blank Generation (Blank Tapes NYC 1975-1987)",
+"release_id": 2118650
+},
+{
+"source": "Plastikman",
+"target": "X-Press 2",
+"type": "Collaboration",
+"note": "Plastikman remix of \"Rock 2 House\"",
+"where": "owned",
+"release": "Raise Your Hands - The Greatest Hits",
+"release_id": 2119925
+},
+{
+"source": "Carl Craig",
+"target": "X-Press 2",
+"type": "Collaboration",
+"note": "Carl Craig remix of \"Kill 100\"",
+"where": "owned",
+"release": "Raise Your Hands - The Greatest Hits",
+"release_id": 2119925
+},
+{
+"source": "Gui Boratto",
+"target": "Bomb The Bass",
+"type": "Collaboration",
+"note": "Gui Boratto co-produced Back To Light (2010)",
+"where": "owned",
+"release": "Back To Light",
+"release_id": 2229037
+},
+{
+"source": "Siriusmo",
+"target": "Modeselektor",
+"type": "Collaboration",
+"note": "Siriusmo on \"Green Light Go\"",
+"where": "owned",
+"release": "Monkeytown",
+"release_id": 3133628
+},
+{
+"source": "James Holden",
+"target": "Kate Wax",
+"type": "Collaboration",
+"note": "James Holden produced \"Dust Collision\"",
+"where": "owned",
+"release": "Dust Collision",
+"release_id": 3258041
+},
+{
+"source": "Masters At Work",
+"target": "DJ Jazzy Jeff",
+"type": "Collaboration",
+"note": "Masters At Work produced \"In Time\"",
+"where": "owned",
+"release": "The Magnificent",
+"release_id": 3304507
+},
+{
+"source": "Roots Manuva",
+"target": "The Cinematic Orchestra",
+"type": "Collaboration",
+"note": "Roots Manuva on \"All Things To All Men\"",
+"where": "owned",
+"release": "Every Day",
+"release_id": 3347810
+},
+{
+"source": "Stanton Warriors",
+"target": "Plump DJs",
+"type": "Collaboration",
+"note": "Stanton Warriors remix of \"Shifting Gears\"",
+"where": "owned",
+"release": "10 Years Of Finger Lickin'",
+"release_id": 3863281
+},
+{
+"source": "Roots Manuva",
+"target": "Dobie",
+"type": "Collaboration",
+"note": "Roots Manuva on \"Connectivity\"",
+"where": "owned",
+"release": "The Sound Of One Hand Clapping (Version 2.5)",
+"release_id": 3940985
+},
+{
+"source": "Roots Manuva",
+"target": "The Herbaliser",
+"type": "Collaboration",
+"note": "Roots Manuva on \"Starlight\"",
+"where": "owned",
+"release": "Very Mercenary",
+"release_id": 4502327
+},
+{
+"source": "DJ Deep",
+"target": "Kerri Chandler",
+"type": "Collaboration",
+"note": "DJ Deep edit of \"Get It Off\"",
+"where": "owned",
+"release": "The Kings Of House",
+"release_id": 7375555
+},
+{
+"source": "Nils Frahm",
+"target": "Ben Lukas Boysen",
+"type": "Collaboration",
+"note": "Nils Frahm produced \"Gravity\"",
+"where": "owned",
+"release": "Gravity",
+"release_id": 8629120
+},
+{
+"source": "MF Doom",
+"target": "The Avalanches",
+"type": "Collaboration",
+"note": "MF Doom on \"Frankie Sinatra\"",
+"where": "owned",
+"release": "Wildflower",
+"release_id": 8751243
+},
+{
+"source": "Jon Hopkins",
+"target": "Bonobo",
+"type": "Collaboration",
+"note": "Jon Hopkins co-wrote \"Migration\"",
+"where": "owned",
+"release": "Migration",
+"release_id": 9646658
+},
+{
+"source": "Mac Quayle",
+"target": "Cliff Martinez",
+"type": "Collaboration",
+"note": "Mac Quayle worked on the Drive score",
+"where": "owned",
+"release": "Drive (Original Motion Picture Soundtrack)",
+"release_id": 10214124
+},
+{
+"source": "Bonobo",
+"target": "Kiasmos",
+"type": "Collaboration",
+"note": "Bonobo remix of \"Blurred\"",
+"where": "owned",
+"release": "Blurred EP",
+"release_id": 10970237
+},
+{
+"source": "LTJ Bukem",
+"target": "David Arnold",
+"type": "Collaboration",
+"note": "LTJ Bukem's Bond theme on Shaken And Stirred",
+"where": "owned",
+"release": "Shaken And Stirred (The David Arnold James Bond Project)",
+"release_id": 12730223
+},
+{
+"source": "Leftfield",
+"target": "David Arnold",
+"type": "Collaboration",
+"note": "Leftfield's Bond theme on Shaken And Stirred",
+"where": "owned",
+"release": "Shaken And Stirred (The David Arnold James Bond Project)",
+"release_id": 12730223
+},
+{
+"source": "Tom Middleton",
+"target": "Gotan Project",
+"type": "Collaboration",
+"note": "Tom Middleton remix of \"Santa María\"",
+"where": "owned",
+"release": "La Revancha Del Tango",
+"release_id": 13299140
+},
+{
+"source": "AURORA",
+"target": "The Chemical Brothers",
+"type": "Collaboration",
+"note": "AURORA sings \"Eve Of Destruction\"",
+"where": "owned",
+"release": "No Geography",
+"release_id": 13399166
+},
+{
+"source": "Ursula Rucker",
+"target": "Louie Vega",
+"type": "Collaboration",
+"note": "Ursula Rucker on \"Journey's Prelude\"",
+"where": "owned",
+"release": "Elements Of Life",
+"release_id": 15119919
+},
+{
+"source": "Julien Dyne",
+"target": "Fat Freddy's Drop",
+"type": "Collaboration",
+"note": "Julien Dyne plays on Dr Boondigga",
+"where": "owned",
+"release": "Dr Boondigga And The Big BW",
+"release_id": 16011159
+},
+{
+"source": "Bonobo",
+"target": "Ólafur Arnalds",
+"type": "Collaboration",
+"note": "Bonobo on \"Loom\"",
+"where": "owned",
+"release": "Some Kind Of Peace",
+"release_id": 16166186
+},
+{
+"source": "Four Tet",
+"target": "Bonobo",
+"type": "Collaboration",
+"note": "Four Tet remix of \"Pick Up\"",
+"where": "owned",
+"release": "Dial 'M' For Monkey",
+"release_id": 21471058
+},
+{
+"source": "Susumu Yokota",
+"target": "Mantaray",
+"type": "Collaboration",
+"note": "Susumu Yokota produced \"Numinous Island\"",
+"where": "owned",
+"release": "Numinous Island",
+"release_id": 27585414
+},
+{
+"source": "Plump DJs",
+"target": "Freestylers",
+"type": "Collaboration",
+"note": "Plump DJs remix of \"Here We Go\"",
+"where": "owned",
+"release": "A Plump Night Out",
+"release_id": 28502365
+},
+{
+"source": "Ólafur Arnalds",
+"target": "Hania Rani",
+"type": "Collaboration",
+"note": "Ólafur Arnalds on \"Whispering House\"",
+"where": "owned",
+"release": "Ghosts",
+"release_id": 28522996
+},
+{
+"source": "Quantic",
+"target": "Mr. Scruff",
+"type": "Collaboration",
+"note": "Quantic on \"Donkey Ride\"",
+"where": "owned",
+"release": "Ninja Tuna",
+"release_id": 30208622
+},
+{
+"source": "Roots Manuva",
+"target": "Mr. Scruff",
+"type": "Collaboration",
+"note": "\"Nice Up The Function\" (2008)",
+"where": "owned",
+"release": "Ninja Tuna",
+"release_id": 30208622
+},
+{
+"source": "Leftfield",
+"target": "Stereo MC's",
+"type": "Collaboration",
+"note": "Leftfield remix of \"Step It Up\"",
+"where": "owned",
+"release": "Step It Up",
+"release_id": 30264518
+},
+{
 "source": "Jay Dee",
 "target": "J Dilla",
 "type": "Same people",
@@ -2792,6 +3751,13 @@
 "where": "outside"
 },
 {
+"source": "Chet Baker",
+"target": "Chet Baker Quartet",
+"type": "Same people",
+"note": "Chet Baker leads the Chet Baker Quartet",
+"where": "in"
+},
+{
 "source": "Kraftwerk",
 "target": "Afrika Bambaataa",
 "type": "Influence",
@@ -3020,6 +3986,146 @@
 "target": "Parliament",
 "type": "Influence",
 "note": "Psychedelic funk handed to P-Funk",
+"where": "in"
+},
+{
+"source": "Donna Summer",
+"target": "Underworld",
+"type": "Influence",
+"note": "\"King Of Snake\" is built on \"I Feel Love\"",
+"where": "in"
+},
+{
+"source": "Vangelis",
+"target": "The Future Sound Of London",
+"type": "Influence",
+"note": "\"My Kingdom\" samples Vangelis",
+"where": "in"
+},
+{
+"source": "Pharoah Sanders",
+"target": "The Souljazz Orchestra",
+"type": "Influence",
+"note": "The Souljazz Orchestra recorded Pharoah Sanders' \"Rising Sun\"",
+"where": "in"
+},
+{
+"source": "Carl Craig",
+"target": "Christian Prommer",
+"type": "Influence",
+"note": "Drumlesson Zwei reworks Carl Craig's \"Sandstorms\"",
+"where": "in"
+},
+{
+"source": "Jean-Michel Jarre",
+"target": "Christian Prommer",
+"type": "Influence",
+"note": "Drumlesson Zwei reworks \"Oxygène (Part IV)\"",
+"where": "in"
+},
+{
+"source": "Laurent Garnier",
+"target": "Christian Prommer",
+"type": "Influence",
+"note": "Drumlesson Zwei reworks \"Acid Eiffel\"",
+"where": "in"
+},
+{
+"source": "Lee Hazlewood",
+"target": "Saint Etienne",
+"type": "Influence",
+"note": "Lee Hazlewood is credited on \"Got It Together Again\"",
+"where": "in"
+},
+{
+"source": "Bob Dylan",
+"target": "Red Hot Chili Peppers",
+"type": "Influence",
+"note": "Covered \"Subterranean Homesick Blues\"",
+"where": "in"
+},
+{
+"source": "Jean-Jacques Perrey",
+"target": "AIR",
+"type": "Influence",
+"note": "AIR's \"Remember\" credits Perrey",
+"where": "in"
+},
+{
+"source": "New Order",
+"target": "Marsheaux",
+"type": "Influence",
+"note": "Marsheaux covered \"Regret\"",
+"where": "in"
+},
+{
+"source": "Bill Withers",
+"target": "Fatboy Slim",
+"type": "Influence",
+"note": "\"Demons\" samples Bill Withers",
+"where": "in"
+},
+{
+"source": "Luke Abbott",
+"target": "Jon Hopkins",
+"type": "Influence",
+"note": "Jon Hopkins recorded Luke Abbott's \"Modern Driveway\" on Piano Versions",
+"where": "in"
+},
+{
+"source": "Roger Eno",
+"target": "Jon Hopkins",
+"type": "Influence",
+"note": "Jon Hopkins recorded Roger Eno's \"Wintergreen\" on Piano Versions",
+"where": "in"
+},
+{
+"source": "Bill Withers",
+"target": "Fred again..",
+"type": "Influence",
+"note": "\"Hannah (The Sun)\" samples Bill Withers",
+"where": "in"
+},
+{
+"source": "Louie Vega",
+"target": "Christian Prommer",
+"type": "Influence",
+"note": "Drumlesson reworks Nuyorican Soul's \"Nervous Track\"",
+"where": "in"
+},
+{
+"source": "Roger Eno",
+"target": "Julianna Barwick",
+"type": "Influence",
+"note": "Tragic Magic (with Mary Lattimore) interprets Roger Eno",
+"where": "in"
+},
+{
+"source": "Roger Eno",
+"target": "Mary Lattimore",
+"type": "Influence",
+"note": "Tragic Magic (with Julianna Barwick) interprets Roger Eno",
+"where": "in"
+},
+{
+"source": "Vangelis",
+"target": "Julianna Barwick",
+"type": "Influence",
+"note": "Tragic Magic (with Mary Lattimore) interprets Vangelis",
+"where": "in"
+},
+{
+"source": "Vangelis",
+"target": "Mary Lattimore",
+"type": "Influence",
+"note": "Tragic Magic (with Julianna Barwick) interprets Vangelis",
+"where": "in"
+},
+{
+"source": "The Velvet Underground",
+"target": "Massive Attack",
+"type": "Influence",
+"note": "\"Risingson\" samples \"I Found A Reason\"",
 "where": "in"
 }
 ]

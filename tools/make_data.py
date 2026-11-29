@@ -1,6 +1,8 @@
 import json, sys, re
 sys.path.insert(0, sys.argv[1])
 from curated import OUTSIDE, COLLAB, SAME, INFL, OUT_GENRES, GENRE_WIKI, GLINK, WIKI
+from discogs_curated import COLLAB_D, SAME_D, INFL_D
+SAME = SAME + SAME_D; INFL = INFL + INFL_D
 
 D = sys.argv[2]
 recs = json.load(open(D + '/records.json'))
@@ -40,6 +42,12 @@ for a, b, what, rel in COLLAB:
         if r: e.update(where='owned', release=r['title'], release_id=r['release_id'])
         else: print('not owned:', a, b, rel)
     add(e)
+
+byid = {r['release_id']: r for r in recs}
+for a, b, what, rid in COLLAB_D:
+    known(a); known(b)
+    r = byid[rid]
+    add({'source': a, 'target': b, 'type': 'Collaboration', 'note': what, 'where': 'owned', 'release': r['title'], 'release_id': rid})
 
 for a, b, what in SAME:
     known(a); known(b)

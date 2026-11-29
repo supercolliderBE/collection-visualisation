@@ -276,6 +276,8 @@ COLLAB = [
  ('Garbage', 'Nirvana', 'Butch Vig produced Nevermind (1991)', None),
  ('Midfield General', 'Fatboy Slim', 'Damian Harris founded Skint, Fatboy Slim\'s label', None),
  ('Larry Gold', 'MFSB', 'Larry Gold played cello in the MFSB string section', None),
+ ('Jon Hopkins', 'Four Tet', 'Jon Hopkins remixed Four Tet\'s "Angel Echoes" (2010)', None),
+ ('Moderat', 'Jon Hopkins', 'Moderat remixed Jon Hopkins\' "Abandon Window" (2014)', None),
 ]
 
 # Same people, members, aliases

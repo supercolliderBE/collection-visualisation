@@ -1,0 +1,449 @@
+{
+"nodes": [
+{
+"id": "Ambient & Experimental",
+"outside": false,
+"wiki": "Ambient music"
+},
+{
+"id": "Big Beat & Breaks",
+"outside": false,
+"wiki": "Big beat"
+},
+{
+"id": "Drum & Bass and Dubstep",
+"outside": false,
+"wiki": "Drum and bass"
+},
+{
+"id": "Film, TV & Spoken Word",
+"outside": false,
+"wiki": "Film score"
+},
+{
+"id": "Funk, Soul & Jazz",
+"outside": false,
+"wiki": "Funk"
+},
+{
+"id": "Hip-Hop & Turntablism",
+"outside": false,
+"wiki": "Hip-hop"
+},
+{
+"id": "House & Disco",
+"outside": false,
+"wiki": "House music"
+},
+{
+"id": "IDM & Electronica",
+"outside": false,
+"wiki": "Intelligent dance music"
+},
+{
+"id": "Modern Classical",
+"outside": false,
+"wiki": "Post-classical"
+},
+{
+"id": "Rock & Pop",
+"outside": false,
+"wiki": "Rock music"
+},
+{
+"id": "Techno & Minimal",
+"outside": false,
+"wiki": "Techno"
+},
+{
+"id": "Trip-Hop & Downtempo",
+"outside": false,
+"wiki": "Trip hop"
+},
+{
+"id": "Blues & R&B",
+"outside": true,
+"wiki": "Blues"
+},
+{
+"id": "Reggae & Dub",
+"outside": true,
+"wiki": "Dub music"
+},
+{
+"id": "Krautrock",
+"outside": true,
+"wiki": "Krautrock"
+},
+{
+"id": "Minimalism",
+"outside": true,
+"wiki": "Minimal music"
+},
+{
+"id": "Musique concrète",
+"outside": true,
+"wiki": "Musique concrète"
+},
+{
+"id": "Electro",
+"outside": true,
+"wiki": "Electro (music)"
+},
+{
+"id": "Punk & Post-punk",
+"outside": true,
+"wiki": "Post-punk"
+},
+{
+"id": "Rave & Hardcore",
+"outside": true,
+"wiki": "Breakbeat hardcore"
+},
+{
+"id": "UK Garage",
+"outside": true,
+"wiki": "UK garage"
+},
+{
+"id": "Latin & Bossa Nova",
+"outside": true,
+"wiki": "Bossa nova"
+},
+{
+"id": "Classical & Romantic",
+"outside": true,
+"wiki": "Romantic music"
+},
+{
+"id": "Industrial & EBM",
+"outside": true,
+"wiki": "Electronic body music"
+},
+{
+"id": "Afrobeat",
+"outside": true,
+"wiki": "Afrobeat"
+}
+],
+"links": [
+{
+"source": "Blues & R&B",
+"target": "Rock & Pop",
+"note": "The British blues boom: the Stones and Zeppelin rebuilt Chicago blues",
+"examples": "Muddy Waters → The Rolling Stones"
+},
+{
+"source": "Blues & R&B",
+"target": "Funk, Soul & Jazz",
+"note": "Rhythm & blues turned into soul and then funk",
+"examples": "B.B. King, Etta James"
+},
+{
+"source": "Funk, Soul & Jazz",
+"target": "Hip-Hop & Turntablism",
+"note": "Hip-hop was built on breaks looped from funk and soul records",
+"examples": "James Brown, The Meters"
+},
+{
+"source": "Funk, Soul & Jazz",
+"target": "House & Disco",
+"note": "Philly soul strings and Salsoul grooves became disco",
+"examples": "MFSB, Van McCoy"
+},
+{
+"source": "Funk, Soul & Jazz",
+"target": "Trip-Hop & Downtempo",
+"note": "Jazz and soul samples, acid jazz and nu-jazz",
+"examples": "Roy Ayers → Jamiroquai"
+},
+{
+"source": "Funk, Soul & Jazz",
+"target": "Drum & Bass and Dubstep",
+"note": "The Amen break comes from a 1969 soul B-side; liquid d'n'b leans on jazz",
+"examples": "4 Hero, LTJ Bukem"
+},
+{
+"source": "Funk, Soul & Jazz",
+"target": "Big Beat & Breaks",
+"note": "Big beat chopped funk breaks to rave tempo",
+"examples": "Fatboy Slim, Plump DJs"
+},
+{
+"source": "Reggae & Dub",
+"target": "Hip-Hop & Turntablism",
+"note": "Kool Herc brought Jamaican sound-system practice to the Bronx",
+"examples": "Lee \"Scratch\" Perry"
+},
+{
+"source": "Reggae & Dub",
+"target": "Trip-Hop & Downtempo",
+"note": "Bristol's sound-system culture and dub bass",
+"examples": "Massive Attack, Smith & Mighty"
+},
+{
+"source": "Reggae & Dub",
+"target": "Drum & Bass and Dubstep",
+"note": "Jungle's basslines and dubstep's name and space both come from dub",
+"examples": "Shy FX, Burial"
+},
+{
+"source": "Reggae & Dub",
+"target": "Techno & Minimal",
+"note": "Dub techno: Basic Channel and Moritz von Oswald",
+"examples": "Moritz von Oswald"
+},
+{
+"source": "Reggae & Dub",
+"target": "Punk & Post-punk",
+"note": "Punks played reggae and hired dub producers",
+"examples": "The Clash with Lee Perry"
+},
+{
+"source": "Krautrock",
+"target": "Techno & Minimal",
+"note": "Kraftwerk's machine music was Detroit's starting point",
+"examples": "Kraftwerk → Juan Atkins"
+},
+{
+"source": "Krautrock",
+"target": "Ambient & Experimental",
+"note": "Kosmische synth music from Tangerine Dream and Cluster",
+"examples": "Tangerine Dream, Brian Eno"
+},
+{
+"source": "Krautrock",
+"target": "Electro",
+"note": "Kraftwerk's rhythms underpin electro",
+"examples": "Kraftwerk → Afrika Bambaataa"
+},
+{
+"source": "Krautrock",
+"target": "Rock & Pop",
+"note": "Synth-pop and post-punk borrowed the motorik beat and the synths",
+"examples": "Kraftwerk → New Order, Depeche Mode"
+},
+{
+"source": "Electro",
+"target": "Hip-Hop & Turntablism",
+"note": "\"Planet Rock\" and drum-machine hip-hop",
+"examples": "Afrika Bambaataa, Arthur Baker"
+},
+{
+"source": "Electro",
+"target": "Techno & Minimal",
+"note": "Cybotron electro became Detroit techno",
+"examples": "Juan Atkins"
+},
+{
+"source": "Electro",
+"target": "Big Beat & Breaks",
+"note": "Breakbeat and nu-skool breaks kept electro alive",
+"examples": "Plump DJs, Stanton Warriors"
+},
+{
+"source": "House & Disco",
+"target": "Techno & Minimal",
+"note": "Chicago house crossed to Detroit",
+"examples": "Carl Craig, Kelli Hand"
+},
+{
+"source": "House & Disco",
+"target": "Rave & Hardcore",
+"note": "Acid house started Britain's rave scene",
+"examples": "A Guy Called Gerald"
+},
+{
+"source": "Rave & Hardcore",
+"target": "Drum & Bass and Dubstep",
+"note": "Breakbeat hardcore sped up into jungle",
+"examples": "4 Hero, Shy FX"
+},
+{
+"source": "Rave & Hardcore",
+"target": "Big Beat & Breaks",
+"note": "Rave energy plus hip-hop breaks",
+"examples": "The Prodigy, The Chemical Brothers"
+},
+{
+"source": "Rave & Hardcore",
+"target": "IDM & Electronica",
+"note": "After rave, Warp's Artificial Intelligence series made 'listening' electronica",
+"examples": "Aphex Twin, Autechre, LFO"
+},
+{
+"source": "Hip-Hop & Turntablism",
+"target": "Big Beat & Breaks",
+"note": "Big beat is hip-hop breaks at rave volume",
+"examples": "Beastie Boys → Chemical Brothers"
+},
+{
+"source": "Hip-Hop & Turntablism",
+"target": "Trip-Hop & Downtempo",
+"note": "Trip-hop is slowed, darker hip-hop beats; Mo' Wax and Ninja Tune",
+"examples": "DJ Shadow, Coldcut"
+},
+{
+"source": "Techno & Minimal",
+"target": "IDM & Electronica",
+"note": "Techno stripped back for home listening",
+"examples": "Richie Hawtin, Aphex Twin"
+},
+{
+"source": "Ambient & Experimental",
+"target": "IDM & Electronica",
+"note": "Ambient techno: Selected Ambient Works and chill-out rooms",
+"examples": "Aphex Twin, Biosphere"
+},
+{
+"source": "Ambient & Experimental",
+"target": "Modern Classical",
+"note": "Eno's ambient leads to today's post-classical piano",
+"examples": "Brian Eno → Nils Frahm, Ólafur Arnalds"
+},
+{
+"source": "Ambient & Experimental",
+"target": "Trip-Hop & Downtempo",
+"note": "Chill-out compilations and ambient house",
+"examples": "The Orb, Lemon Jelly"
+},
+{
+"source": "Minimalism",
+"target": "Modern Classical",
+"note": "Reich, Glass and Pärt are the grammar of post-classical",
+"examples": "Max Richter, Nils Frahm"
+},
+{
+"source": "Minimalism",
+"target": "Ambient & Experimental",
+"note": "Tape loops and phasing fed ambient",
+"examples": "Steve Reich → Brian Eno"
+},
+{
+"source": "Minimalism",
+"target": "Techno & Minimal",
+"note": "Repetition and slow change: minimal techno",
+"examples": "Steve Reich → The Orb"
+},
+{
+"source": "Musique concrète",
+"target": "Ambient & Experimental",
+"note": "Tape music and found sound",
+"examples": "Jean-Jacques Perrey"
+},
+{
+"source": "Musique concrète",
+"target": "Hip-Hop & Turntablism",
+"note": "Sampling as composition, cut-up collage",
+"examples": "Coldcut, DJ Shadow"
+},
+{
+"source": "Classical & Romantic",
+"target": "Modern Classical",
+"note": "Piano and strings tradition",
+"examples": "Chopin → Ólafur Arnalds"
+},
+{
+"source": "Classical & Romantic",
+"target": "Film, TV & Spoken Word",
+"note": "Film scores grew out of orchestral Romanticism",
+"examples": "Hans Zimmer"
+},
+{
+"source": "Modern Classical",
+"target": "Film, TV & Spoken Word",
+"note": "Post-classical composers now score films and TV",
+"examples": "Max Richter, Ólafur Arnalds"
+},
+{
+"source": "Film, TV & Spoken Word",
+"target": "Trip-Hop & Downtempo",
+"note": "Spy-film strings and cinematic samples",
+"examples": "John Barry → Portishead, Propellerheads"
+},
+{
+"source": "Punk & Post-punk",
+"target": "Rock & Pop",
+"note": "Indie and Britpop came out of punk and post-punk",
+"examples": "Sex Pistols → Joy Division"
+},
+{
+"source": "Punk & Post-punk",
+"target": "House & Disco",
+"note": "Post-punk funk and disco-punk",
+"examples": "LCD Soundsystem, Optimo"
+},
+{
+"source": "Industrial & EBM",
+"target": "Techno & Minimal",
+"note": "Harder European techno drew on EBM",
+"examples": "Dave Clarke, Adam Beyer"
+},
+{
+"source": "UK Garage",
+"target": "Drum & Bass and Dubstep",
+"note": "Dubstep grew out of dark 2-step garage in Croydon",
+"examples": "Skream, Burial"
+},
+{
+"source": "House & Disco",
+"target": "UK Garage",
+"note": "US garage house became UK garage",
+"examples": "Masters At Work, Kerri Chandler"
+},
+{
+"source": "Latin & Bossa Nova",
+"target": "Funk, Soul & Jazz",
+"note": "Bossa nova reshaped jazz",
+"examples": "Stan Getz & João Gilberto"
+},
+{
+"source": "Latin & Bossa Nova",
+"target": "House & Disco",
+"note": "Latin percussion in New York house",
+"examples": "Masters At Work, Louie Vega"
+},
+{
+"source": "Latin & Bossa Nova",
+"target": "Trip-Hop & Downtempo",
+"note": "Brazilian and tango grooves in downtempo",
+"examples": "Gotan Project, Thievery Corporation"
+},
+{
+"source": "Afrobeat",
+"target": "Funk, Soul & Jazz",
+"note": "Afrobeat and Ethio-jazz in the modern jazz-funk revival",
+"examples": "Tony Allen, Mulatu Astatke"
+},
+{
+"source": "Afrobeat",
+"target": "House & Disco",
+"note": "Tony Allen's drums still feed house",
+"examples": "Tony Allen"
+},
+{
+"source": "Rock & Pop",
+"target": "Big Beat & Breaks",
+"note": "Psychedelic rock and Britpop crossed over with breaks",
+"examples": "The Beatles → Chemical Brothers"
+},
+{
+"source": "Rock & Pop",
+"target": "Ambient & Experimental",
+"note": "Pink Floyd and art rock led to ambient house",
+"examples": "Pink Floyd → The Orb"
+},
+{
+"source": "Rock & Pop",
+"target": "House & Disco",
+"note": "Madchester: indie meets acid house",
+"examples": "Happy Mondays, Primal Scream"
+},
+{
+"source": "IDM & Electronica",
+"target": "Modern Classical",
+"note": "Electronic producers crossing into piano and strings",
+"examples": "Jon Hopkins, Kiasmos"
+}
+]
+}
