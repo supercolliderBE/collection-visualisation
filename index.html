@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My Music Collection</title>
+<title>Record Collection</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Archivo+Narrow:wght@500;600&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a record collector's catalogue, confident and warm
-   IDEA: the page behaves like a record shop's wall chart of your shelves
+   IDEA: the page behaves like a record shop's wall chart of a collector's shelves
    PICTURE: the artist constellation, with a spinning-record hero mark
    COLOUR and TYPE: ink-black hero band, paper ground, genre colours as the accents; Archivo
    LAYOUT: hero band, sticky filters, then one full-width chart per section */
@@ -152,7 +152,7 @@ window.__boot = async () => {
 
 <div class="mc" id="collection">
   <header id="intro"><svg class="mc-disc" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98" fill="#111"/><g fill="none" stroke="#2a2a2e" stroke-width="1"><circle cx="100" cy="100" r="90"/><circle cx="100" cy="100" r="82"/><circle cx="100" cy="100" r="74"/><circle cx="100" cy="100" r="66"/><circle cx="100" cy="100" r="58"/><circle cx="100" cy="100" r="50"/><circle cx="100" cy="100" r="42"/></g><path d="M100 4 A96 96 0 0 1 190 70" stroke="#ffffff22" stroke-width="10" fill="none"/><circle cx="100" cy="100" r="32" fill="#e14b3b"/><circle cx="100" cy="100" r="3.5" fill="#f6f2ea"/></svg>
-    <h1 class="mc-title">My Music Collection</h1>
+    <h1 class="mc-title">Record Collection</h1>
     <p class="mc-lede"><b data-draw="kpi" data-source="totals" data-field="records" data-row="0" class="dash-skeleton">—</b> records by <b data-draw="kpi" data-source="totals" data-field="artists" data-row="0" class="dash-skeleton">—</b> artists across <b data-draw="kpi" data-source="totals" data-field="genres" data-row="0" class="dash-skeleton">—</b> genres. The biggest genre is <b data-draw="kpi" data-source="totals" data-field="top_genre" data-row="0" class="dash-skeleton">—</b>, with <b data-draw="kpi" data-source="totals" data-field="top_genre_records" data-row="0" class="dash-skeleton">—</b> records.</p>
   </header>
 
@@ -179,16 +179,16 @@ window.__boot = async () => {
 
   <section id="constellation">
     <h2 class="mc-h2">The constellation: who connects to whom</h2>
-    <p class="mc-sub">Each dot is an artist, sized by how many records you own and grouped by genre. Lines show who worked together, who shares members or is the same person under another name, and who influenced whom. Hollow dots are artists outside your collection who link your artists together. Click a dot for its records, connections, and Wikipedia and Discogs links.</p>
+    <p class="mc-sub">Each dot is an artist, sized by the number of records in the collection and grouped by genre. Lines show who worked together, who shares members or is the same person under another name, and who influenced whom. Hollow dots are artists outside the collection that link artists within it. Each dot opens the artist's records, connections, and Wikipedia and Discogs links.</p>
     <div class="mc-legend" data-draw="legend" data-source="genre_media"></div>
     <div class="mc-edges" id="edge-toggles">
       <span>Show:</span>
       <label><input type="checkbox" class="mc-edge" value="Collaboration" checked><svg width="24" height="8" aria-hidden="true"><line x1="0" y1="4" x2="24" y2="4" stroke="currentColor" stroke-width="1.5"/></svg>Worked together</label>
       <label><input type="checkbox" class="mc-edge" value="Same people" checked><svg width="24" height="8" aria-hidden="true"><line x1="0" y1="4" x2="24" y2="4" stroke="currentColor" stroke-width="2.5" stroke-dasharray="1 3" stroke-linecap="round"/></svg>Same people or members</label>
       <label><input type="checkbox" class="mc-edge" value="Influence" checked><svg width="24" height="8" aria-hidden="true"><line x1="0" y1="4" x2="20" y2="4" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M19 1 L24 4 L19 7 Z" fill="currentColor"/></svg>Influenced</label>
-      <label><input type="checkbox" id="mc-ghosts" checked><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 1.5"/></svg>Artists and links outside my collection</label>
+      <label><input type="checkbox" id="mc-ghosts" checked><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 1.5"/></svg>Artists and links outside the collection</label>
     </div>
-    <div class="mc-edges mc-key"><span><svg width="24" height="8" aria-hidden="true"><line x1="0" y1="4" x2="24" y2="4" stroke="currentColor" stroke-width="2"/></svg>Dark line: it's on a record you own</span><span><svg width="24" height="8" aria-hidden="true"><line x1="0" y1="4" x2="24" y2="4" stroke="#e0a458" stroke-width="2"/></svg>Amber line: it happened outside your collection</span><span><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 1.5"/></svg>Hollow dot: an artist you don't own anything by</span></div>
+    <div class="mc-edges mc-key"><span><svg width="24" height="8" aria-hidden="true"><line x1="0" y1="4" x2="24" y2="4" stroke="currentColor" stroke-width="2"/></svg>Dark line: on a record in the collection</span><span><svg width="24" height="8" aria-hidden="true"><line x1="0" y1="4" x2="24" y2="4" stroke="#e0a458" stroke-width="2"/></svg>Amber line: outside the collection</span><span><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 1.5"/></svg>Hollow dot: an artist with no records in the collection</span></div>
     <div class="mc-netwrap">
       <div class="mc-net dash-skeleton" id="network" data-draw="net"></div>
       <div class="mc-card mc-detail dash-skeleton" id="artist-detail" data-draw="detail" data-source="records connections">—</div>
@@ -197,7 +197,7 @@ window.__boot = async () => {
 
   <section id="genre-lineage">
     <h2 class="mc-h2">How the genres feed each other</h2>
-    <p class="mc-sub">Your genres sit on the inner ring, sized by how many records you own. On the outer ring are the older roots they grew from, such as dub, krautrock and minimalism, shown hollow because they aren't on your shelf as genres of their own. Arrows run from the influence to the genre it shaped.</p>
+    <p class="mc-sub">The collection's genres sit on the inner ring, sized by record count. The outer ring holds the older roots they grew from, such as dub, krautrock and minimalism, drawn hollow because they are not genres of their own in the collection. Arrows run from the influence to the genre it shaped.</p>
     <div class="mc-gwrap">
       <div class="mc-gnet dash-skeleton" id="genre-map" data-draw="glin"></div>
       <div class="mc-card mc-detail dash-skeleton" id="genre-detail" data-draw="gdetail">—</div>
@@ -225,7 +225,7 @@ window.__boot = async () => {
     <div class="mc-grid2">
       <div class="mc-card" id="formats-card"><h3>By format</h3><div class="mc-chart dash-skeleton" id="formats" data-draw="sizes" data-source="by_size"></div></div>
       <div class="mc-card" id="kinds-card"><h3>By type of release</h3><div class="mc-chart dash-skeleton" id="kinds" data-draw="kinds" data-source="by_kind"></div></div>
-      <div class="mc-card" id="labels-card"><h3>Top labels, colored by their main genre in your collection</h3><div class="mc-chart dash-skeleton" id="labels" data-draw="labels" data-source="top_labels"></div></div>
+      <div class="mc-card" id="labels-card"><h3>Top labels, colored by their main genre in the collection</h3><div class="mc-chart dash-skeleton" id="labels" data-draw="labels" data-source="top_labels"></div></div>
     </div>
   </section>
 
@@ -242,8 +242,8 @@ window.__boot = async () => {
 
   <details class="mc-notes" id="notes">
     <summary>How this was put together</summary>
-    <p>Built from the Discogs export of 25 November 2026. The records, titles, labels, formats and years come straight from your Discogs export of 25 November 2026. Medium and format are read from the Discogs format field: a vinyl edition with a bonus CD counts as vinyl. Collaborations come from the artist credits, split at "&amp;", "feat.", "/", "vs." and similar. Genres, the same-people links and the influence links are Claude's own tagging from general music knowledge, one genre per artist, so treat them as a starting point rather than fact.</p>
-    <p>The collaborations outside the Discogs credits (guest singers, producers, remixes, side projects) and the artists outside the collection were also added by Claude from general music knowledge. Where a collaboration sits on an album you own, it is marked "on a record you own" and links to that release. Everything else is marked "not in your collection". Wikipedia links go to the matching article where one exists and fall back to a Wikipedia search. Discogs artist and label links open a Discogs search, because the export has no artist or label IDs. Release links go to the exact pressing.</p>
+    <p>The records, titles, labels, formats and years come from a Discogs export of 25 November 2026. Medium and format are read from the Discogs format field: a vinyl edition with a bonus CD counts as vinyl. Collaborations come from the artist credits, split at "&amp;", "feat.", "/", "vs." and similar. Genres, the same-people links and the influence links are Claude's own tagging from general music knowledge, one genre per artist, so treat them as a starting point rather than fact.</p>
+    <p>The collaborations outside the Discogs credits (guest singers, producers, remixes, side projects) and the artists outside the collection were also added by Claude from general music knowledge. Where a collaboration appears on a record in the collection, it is marked "on a record in the collection" and links to that release. Everything else is marked "not in the collection". Wikipedia links go to the matching article where one exists and fall back to a Wikipedia search. Discogs artist and label links open a Discogs search, because the export has no artist or label IDs. Release links go to the exact pressing.</p>
   </details>
 </div>
 
@@ -452,7 +452,7 @@ dash.draw('net', {
         .attr('cx', (d) => d.x).attr('cy', (d) => d.y).attr('r', (d) => d.r)
         .style('fill', (d) => d.ghost ? 'var(--color-panel)' : mcColor(d.genre)).style('cursor', 'pointer')
         .attr('stroke-dasharray', (d) => d.ghost ? '2 1.5' : null)
-        .on('mouseenter mousemove', (e, d) => mcTip(m.tip, el, e, d.ghost ? [d.id, 'Not in your collection · ' + d.about, m.adj.get(d.id).size + ' connections to your artists'] : [d.id, d.genre + ' · ' + d.count + (d.count === 1 ? ' record' : ' records') + (m.adj.get(d.id).size ? ' · ' + m.adj.get(d.id).size + ' connections' : '')]))
+        .on('mouseenter mousemove', (e, d) => mcTip(m.tip, el, e, d.ghost ? [d.id, 'Not in the collection · ' + d.about, m.adj.get(d.id).size + ' connections to artists in the collection'] : [d.id, d.genre + ' · ' + d.count + (d.count === 1 ? ' record' : ' records') + (m.adj.get(d.id).size ? ' · ' + m.adj.get(d.id).size + ' connections' : '')]))
         .on('mouseleave', () => { m.tip.style.opacity = 0; })
         .on('click', (e, d) => { e.stopPropagation(); mcSet({sel: MC.sel === d.id ? null : d.id}); });
       m.tsel = m.tg.selectAll('text').data(arr, (d) => d.id).join('text').attr('class', (d) => 'mc-nlabel' + (d.ghost ? ' mc-ghost' : ''))
@@ -481,11 +481,11 @@ dash.draw('detail', (el) => {
   const meta = (A.status === 'ok' ? A.data : {}), me = meta[MC.sel] || {};
   const recs = R.data.filter((r) => String(r.artists || '').split('|').includes(MC.sel)).sort((a, b) => (a.year || 9999) - (b.year || 9999));
   const h = mk('h3', MC.sel); el.append(h);
-  if (me.outside) { h.append(mk('span', 'not in your collection', 'mc-badge mc-out')); el.append(p(me.about)); }
+  if (me.outside) { h.append(mk('span', 'not in the collection', 'mc-badge mc-out')); el.append(p(me.about)); }
   else { const g = {}; recs.forEach((r) => { g[r.genre] = (g[r.genre] || 0) + 1; }); el.append(p(Object.keys(g).join(' · '))); }
   const lk = mk('div', null, 'mc-links'); lk.append(mcA(mcArtistWiki(MC.sel), me.wiki === null ? 'Search Wikipedia' : 'Wikipedia'), mcA(mcDiscogsArtist(MC.sel), 'Discogs')); el.append(lk);
   if (recs.length) {
-    el.append(mk('h4', 'Your records'));
+    el.append(mk('h4', 'Records in the collection'));
     const ul = mk('ul');
     recs.forEach((r) => { const li = mk('li'); const b = mk('b'); b.append(mcA(mcDiscogsRelease(r.release_id), r.title));
       li.append(b, mk('br'), document.createTextNode([r.year || 'no year', r.medium + (r.medium === 'Vinyl' ? ' ' + r.size : '')].join(' · ') + ' · '));
@@ -506,13 +506,13 @@ dash.draw('detail', (el) => {
       const li = mk('li'); const b = mk('button', other, 'mc-link'); b.type = 'button';
       b.onclick = () => mcSet({sel: other});
       li.append(b);
-      if (om.outside) li.append(mk('span', 'not in your collection', 'mc-badge mc-out'));
+      if (om.outside) li.append(mk('span', 'not in the collection', 'mc-badge mc-out'));
       li.append(document.createTextNode(' '), mcA(mcArtistWiki(other), 'wiki'));
       li.append(mk('br'), document.createTextNode(l.note));
       if (l.type === 'Collaboration') {
         li.append(mk('br'));
-        if (l.release_id) { li.append(mk('span', l.where === 'credited' ? 'credited together, on your shelf' : 'on a record you own', 'mc-badge mc-own')); li.append(document.createTextNode(' '), mcA(mcDiscogsRelease(l.release_id), l.release)); }
-        else li.append(mk('span', 'not in your collection', 'mc-badge mc-out'));
+        if (l.release_id) { li.append(mk('span', l.where === 'credited' ? 'credited together, in the collection' : 'on a record in the collection', 'mc-badge mc-own')); li.append(document.createTextNode(' '), mcA(mcDiscogsRelease(l.release_id), l.release)); }
+        else li.append(mk('span', 'not in the collection', 'mc-badge mc-out'));
       }
       u2.append(li);
     });
@@ -690,7 +690,7 @@ dash.draw('glin', {
         .on('mouseenter mousemove', (e, l) => mcTip(m.tip, el, e, [l.source + ' → ' + l.target, l.note, 'e.g. ' + l.examples])).on('mouseleave', () => { m.tip.style.opacity = 0; });
       const ng = m.ng.selectAll('g').data(nodes, (d) => d.id).join((en) => { const g = en.append('g').attr('class', 'mc-gnode'); g.append('circle'); g.append('text'); return g; })
         .attr('transform', (d) => `translate(${d.x},${d.y})`)
-        .on('mouseenter mousemove', (e, d) => mcTip(m.tip, el, e, [d.id, d.out ? 'Root outside your collection' : d.n + ' of your records', 'Click for how it connects']))
+        .on('mouseenter mousemove', (e, d) => mcTip(m.tip, el, e, [d.id, d.out ? 'Root genre, not in the collection' : d.n + ' records in the collection', 'Click for how it connects']))
         .on('mouseleave', () => { m.tip.style.opacity = 0; })
         .on('click', (e, d) => { e.stopPropagation(); MC.gsel = MC.gsel === d.id ? null : d.id; dash.draw('glin'); dash.draw('gdetail'); });
       ng.select('circle').attr('r', (d) => d.r).style('fill', (d) => d.out ? 'var(--color-panel)' : mcColor(d.id)).style('stroke', (d) => d.out ? 'var(--color-fg-muted)' : 'var(--color-panel)')
@@ -719,9 +719,9 @@ dash.draw('gdetail', (el) => {
   if (mcState(el, G.status, 'the genre links')) return;
   el.replaceChildren();
   const mk = (tag, txt, cls) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; };
-  if (!MC.gsel) { el.append(mk('p', 'Click a genre to see what shaped it and what it went on to shape. Arrows run from the influence to the genre it fed. Hollow circles are roots you don’t have on the shelf yet.', 'mc-muted')); return; }
+  if (!MC.gsel) { el.append(mk('p', 'Click a genre to see what shaped it and what it went on to shape. Arrows run from the influence to the genre it fed. Hollow circles are roots not represented in the collection.', 'mc-muted')); return; }
   const n = G.data.nodes.find((x) => x.id === MC.gsel) || {};
-  const h = mk('h3', MC.gsel); if (n.outside) h.append(mk('span', 'not in your collection', 'mc-badge mc-out')); el.append(h);
+  const h = mk('h3', MC.gsel); if (n.outside) h.append(mk('span', 'not in the collection', 'mc-badge mc-out')); el.append(h);
   const lk = mk('div', null, 'mc-links');
   if (n.wiki) lk.append(mcA('https://en.wikipedia.org/wiki/' + mcEnc(n.wiki.replace(/ /g, '_')), 'Wikipedia'));
   if (!n.outside) { const b = mk('button', 'Filter the page to this genre', 'mc-link'); b.type = 'button'; b.onclick = () => { mcSet({genre: MC.gsel, sel: null}); document.querySelectorAll('#constellation').forEach((s) => s.scrollIntoView({behavior: 'smooth', block: 'start'})); }; lk.append(b); }

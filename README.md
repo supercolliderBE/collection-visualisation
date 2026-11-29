@@ -1,6 +1,6 @@
-# My Music Collection
+# Record Collection
 
-An interactive map of my record collection: who connects to whom, how genres feed each other, every record by year, and the full catalogue with links to Discogs and Wikipedia.
+An interactive map of a record collection: who connects to whom, how genres feed each other, every record by year, and the full catalogue with links to Discogs and Wikipedia.
 
 It's a static site with no build step. It is served as-is by GitHub Pages.
 
