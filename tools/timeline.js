@@ -87,7 +87,7 @@ dash.draw('glin', {
         .style('fill', (d) => d.records ? mcColor(d.g) : 'var(--color-panel)')
         .style('stroke', (d) => d.records ? 'var(--color-panel)' : 'var(--color-fg-muted)').attr('stroke-width', 1.3).attr('stroke-dasharray', (d) => d.records ? null : '2 1.5');
       m.nsel.select('text').attr('class', (d) => 'mc-hname' + (d.records ? '' : ' mc-ghost')).style('font-size', fs + 'px').attr('text-anchor', (d) => d.left ? 'end' : 'start').attr('x', (d) => d.left ? -d.r - 4 : d.r + 4).attr('y', 4).text((d) => d.name);
-      if (!calm && !m.shown) { m.shown = true; m.nsel.attr('opacity', 0).transition().delay((d) => (d.x / w) * 900).duration(400).attr('opacity', 1); m.lsel.style('opacity', 0).transition().delay(700).duration(800).style('opacity', 1); }
+      if (!calm && !m.shown) { m.shown = true; m.nsel.attr('opacity', 0).transition().delay((d) => (d.x / w) * 900).duration(400).attr('opacity', 1); m.lsel.attr('opacity', 0).transition('h').delay(700).duration(800).attr('opacity', 0.2); }
     }
     // lineage: everything upstream and downstream of the selection
     const s = MC.hsel && m.byId.has(MC.hsel) ? MC.hsel : null, up = new Set(), down = new Set();
@@ -96,51 +96,15 @@ dash.draw('glin', {
       walk(s, m.in, 'source', up); walk(s, m.out, 'target', down);
     }
     const D = calm ? 0 : 350, lin = (id) => id === s || up.has(id) || down.has(id);
+    // a line stays visible only if it lies on a path into or out of the selection
+    const chain = (l) => (up.has(l.source) && (up.has(l.target) || l.target === s)) || (down.has(l.target) && (down.has(l.source) || l.source === s));
     m.nsel.transition('h').duration(D).attr('opacity', (d) => !s || lin(d.id) ? 1 : 0.18);
     m.nsel.select('circle').style('stroke', (d) => d.id === s ? 'var(--color-fg)' : d.records ? 'var(--color-panel)' : 'var(--color-fg-muted)').attr('stroke-width', (d) => d.id === s ? 2.5 : 1.3);
     m.lsel.transition('h').duration(D)
-      .attr('opacity', (l) => !s ? 0.2 : (l.source === s || l.target === s) ? 0.95 : (lin(l.source) && lin(l.target) && (up.has(l.source) === up.has(l.target) || l.target === s || l.source === s)) ? 0.5 : 0.04)
-      .attr('stroke-width', (l) => s && (l.source === s || l.target === s) ? 2.4 : 1.2);
+      .attr('opacity', (l) => !s ? 0.2 : (l.source === s || l.target === s) ? 0.95 : chain(l) ? 0.3 : 0.025)
+      .attr('stroke-width', (l) => s && (l.source === s || l.target === s) ? 2.4 : 1.1);
     m.lsel.filter((l) => s && (l.source === s || l.target === s)).raise();
   }
 });
 
 window.mcHSel = (id) => { MC.hsel = id; dash.draw('glin'); dash.draw('gdetail'); };
-
-dash.draw('gdetail', (el) => {
-  const H = dash.data('history');
-  if (mcState(el, H.status, 'the genre history')) return;
-  el.replaceChildren();
-  const mk = (tag, txt, cls) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; };
-  el.classList.toggle('mc-hint', !MC.hsel);
-  if (!MC.hsel) { el.append(mk('p', 'Select a style to trace where it came from and what it led to.', 'mc-muted')); return; }
-  const n = H.data.genres.find((x) => x.id === MC.hsel); if (!n) return;
-  const by = new Map(H.data.genres.map((x) => [x.id, x]));
-  const x = mk('button', '×', 'mc-btn mc-close'); x.type = 'button'; x.setAttribute('aria-label', 'Close'); x.onclick = () => mcHSel(null); el.append(x);
-  const h = mk('h3', n.name); if (!n.records) h.append(mk('span', 'not in the collection', 'mc-badge mc-out')); el.append(h);
-  el.append(mk('p', 'From about ' + n.year + ' · ' + n.place, 'mc-muted mc-hmeta'));
-  const lk = mk('div', null, 'mc-links'); lk.append(mcA(mcWikiUrl(n.name, n.wiki), n.wiki ? 'Wikipedia' : 'Search Wikipedia')); el.append(lk);
-  el.append(mk('p', n.about, 'mc-habout'));
-  if (n.pioneers.length) { el.append(mk('h4', 'Key figures')); const p = mk('p', null, 'mc-hlist'); n.pioneers.forEach((a, i) => { if (i) p.append(document.createTextNode(', ')); p.append(mcA(mcWikiUrl(a, a), a)); }); el.append(p); }
-  if (n.landmarks.length) { el.append(mk('h4', 'Landmark records')); const ul = mk('ul'); n.landmarks.forEach((t) => ul.append(mk('li', t))); el.append(ul); }
-  if (n.artists.length) {
-    el.append(mk('h4', 'In the collection · ' + n.records + (n.records === 1 ? ' record' : ' records')));
-    const p = mk('p', null, 'mc-hchips');
-    n.artists.forEach((a) => { const b = mk('button', a, 'mc-chip'); b.type = 'button'; b.title = 'Show in the constellation';
-      b.onclick = () => { mcSet({sel: a, genre: ''}); document.querySelectorAll('#constellation').forEach((s) => s.scrollIntoView({behavior: 'smooth', block: 'start'})); }; p.append(b); });
-    el.append(p);
-  }
-  [['Shaped by', (l) => l.target === n.id, 'source'], ['Went on to shape', (l) => l.source === n.id, 'target']].forEach(([t, f, side]) => {
-    const ls = H.data.links.filter(f).sort((a, b) => by.get(a[side]).year - by.get(b[side]).year); if (!ls.length) return;
-    el.append(mk('h4', t)); const ul = mk('ul');
-    ls.forEach((l) => { const o = by.get(l[side]), li = mk('li'), b = mk('button', o.name, 'mc-link'); b.type = 'button'; b.onclick = () => mcHSel(o.id);
-      li.append(b, document.createTextNode(' · ' + o.year), mk('br'), document.createTextNode(l.note)); ul.append(li); });
-    el.append(ul);
-  });
-  // float the panel beside the selected style, on the side away from it
-  requestAnimationFrame(() => {
-    const p = MC.hpos && MC.hpos.get(n.id); if (!p || getComputedStyle(el).position !== 'absolute') return;
-    el.style.top = Math.max(12, Math.min(p.y - 80, p.h - el.offsetHeight - 12)) + 'px';
-    el.style.left = p.x > 0.55 ? '12px' : 'auto'; el.style.right = p.x > 0.55 ? 'auto' : '12px';
-  });
-});

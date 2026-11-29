@@ -104,6 +104,38 @@ window.__boot = async () => {
 .mc-net{flex:3 1 480px;min-width:0;min-height:460px;position:relative;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);overflow:hidden}
 .mc-detail{flex:1 1 240px;min-width:0;max-height:760px;overflow:auto}
 .mc-close{float:right;min-height:32px;padding:2px 10px;font-size:18px;line-height:1;margin:-4px -4px 0 8px}
+.mc-detail{padding:18px 18px 14px}
+.mc-detail .mc-close{margin:-6px -6px 0 8px}
+.mc-ph{font-size:20px!important;font-weight:700!important;line-height:1.2;margin:0 0 3px!important;letter-spacing:-.005em}
+.mc-psub{font-size:13px;color:var(--color-fg-muted);margin:0 0 10px;line-height:1.4}
+.mc-pabout{font-size:14px;line-height:1.55;margin:0 0 4px;color:var(--color-fg)}
+.mc-psec{border-top:1px solid var(--color-border-line);margin-top:14px;padding-top:12px}
+.mc-psec h4{margin:0 0 8px!important}
+.mc-pcount{color:var(--color-fg-muted);font-weight:400;letter-spacing:0;text-transform:none}
+.mc-prow{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:13px;padding:3px 0;line-height:1.35}
+.mc-ptitle{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mc-prec .mc-ptitle{white-space:normal}
+.mc-pby{color:var(--color-fg-muted)}
+.mc-pmeta{flex:none;color:var(--color-fg-muted);font-size:12px;font-variant-numeric:tabular-nums}
+.mc-pgroup{margin:0 0 10px}
+.mc-plabel{font-size:12px;color:var(--color-fg-muted);margin:0 0 5px}
+.mc-pchips{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.mc-pchip{font:inherit;font-size:12.5px;line-height:1.3;border-radius:999px;border:1px solid var(--color-border-line);background:transparent;color:var(--color-fg);padding:3px 9px;cursor:pointer}
+.mc-pchip:hover{border-color:var(--color-fg-muted);background:var(--color-bg)}
+.mc-pchip small{color:var(--color-fg-muted);margin-left:5px;font-size:11px}
+.mc-pchip.mc-out{border-style:dashed;border-color:#e0a458;color:var(--color-fg-muted)}
+.mc-more{font:inherit;font-size:12.5px;background:none;border:none;color:var(--color-fg-muted);cursor:pointer;padding:4px 2px;text-decoration:underline;text-underline-offset:2px}
+.mc-pfig{font-size:13px;line-height:1.6;margin:0}
+.mc-plain{color:var(--color-fg);text-decoration:none;border-bottom:1px solid var(--color-border-line)}
+.mc-plain:hover{border-bottom-color:var(--color-fg-muted)}
+.mc-pdot{color:var(--color-fg-muted)}
+.mc-pwhy{margin-top:4px}
+.mc-pwhy summary{font-size:12.5px;color:var(--color-fg-muted);cursor:pointer;padding:4px 0}
+.mc-pwhy ul{margin:6px 0 0!important;gap:7px!important}
+.mc-pwhy li{font-size:12.5px!important;line-height:1.45!important;color:var(--color-fg-muted)}
+.mc-pwhy li b{color:var(--color-fg);font-weight:600;font-size:12.5px!important}
+.mc-pout{color:light-dark(#9a5d14,#e0a458)}
+.mc-pfoot{margin-top:14px;padding-top:10px;border-top:1px solid var(--color-border-line)}
 .mc-detail h3{margin:0 0 4px;font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium)}
 .mc-detail ul{list-style:none;padding:0;margin:var(--cds-gap-sm) 0 var(--cds-gap-md);display:flex;flex-direction:column;gap:6px}
 @media(min-width:760px){#constellation .mc-netwrap{display:block;position:relative}#constellation .mc-net{width:100%}
@@ -572,56 +604,6 @@ window.mcNetLabels = (m) => {
   m.gsel.style('font-size', (m.w < 640 ? 9 : 12) * Math.pow(z, -0.85) + 'px');
 };
 
-dash.draw('detail', (el) => {
-  const R = dash.data('records'), C = dash.data('connections'), A = dash.data('artists');
-  if (mcState(el, R.status, 'the records')) return;
-  el.replaceChildren();
-  const mk = (tag, txt, cls) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; };
-  const p = (txt, cls) => mk('p', txt, cls || 'mc-muted');
-  el.classList.toggle('mc-hint', !MC.sel);
-  if (!MC.sel) { el.append(p('Click a dot to see that artist’s records and connections, with links to Wikipedia and Discogs. Drag to pan, and use + and − to zoom.')); return; }
-  const x = mk('button', '×', 'mc-btn mc-close'); x.type = 'button'; x.setAttribute('aria-label', 'Close'); x.onclick = () => mcSet({sel: null}); el.append(x);
-  const meta = (A.status === 'ok' ? A.data : {}), me = meta[MC.sel] || {};
-  const recs = R.data.filter((r) => String(r.artists || '').split('|').includes(MC.sel)).sort((a, b) => (a.year || 9999) - (b.year || 9999));
-  const h = mk('h3', MC.sel); el.append(h);
-  if (me.outside) { h.append(mk('span', 'not in the collection', 'mc-badge mc-out')); el.append(p(me.about)); }
-  else { const g = {}; recs.forEach((r) => { g[r.genre] = (g[r.genre] || 0) + 1; }); el.append(p(Object.keys(g).join(' · '))); }
-  const lk = mk('div', null, 'mc-links'); lk.append(mcA(mcArtistWiki(MC.sel), me.wiki === null ? 'Search Wikipedia' : 'Wikipedia'), mcA(mcDiscogsArtist(MC.sel), 'Discogs')); el.append(lk);
-  if (recs.length) {
-    el.append(mk('h4', 'Records in the collection'));
-    const ul = mk('ul');
-    recs.forEach((r) => { const li = mk('li'); const b = mk('b'); b.append(mcA(mcDiscogsRelease(r.release_id), r.title));
-      li.append(b, mk('br'), document.createTextNode([r.year || 'no year', r.medium + (r.medium === 'Vinyl' ? ' ' + r.size : '')].join(' · ') + ' · '));
-      if (r.label) li.append(r.label === 'Not On Label' ? document.createTextNode(r.label) : mcA(mcDiscogsLabel(r.label), r.label));
-      ul.append(li); });
-    el.append(ul);
-  }
-  const cons = (C.status === 'ok' ? C.data : []).filter((l) => (l.source === MC.sel || l.target === MC.sel) && (MC.ghosts || l.where !== 'outside'));
-  const groups = [['Worked with', (l) => l.type === 'Collaboration'], ['Same people', (l) => l.type === 'Same people'], ['Influenced by', (l) => l.type === 'Influence' && l.target === MC.sel], ['Influenced', (l) => l.type === 'Influence' && l.source === MC.sel]];
-  const order = {credited: 0, owned: 1, in: 2, outside: 3};
-  groups.forEach(([title, f]) => {
-    const ls = cons.filter(f).sort((a, b) => order[a.where] - order[b.where]);
-    if (!ls.length) return;
-    el.append(mk('h4', title));
-    const u2 = mk('ul');
-    ls.forEach((l) => {
-      const other = l.source === MC.sel ? l.target : l.source, om = meta[other] || {};
-      const li = mk('li'); const b = mk('button', other, 'mc-link'); b.type = 'button';
-      b.onclick = () => mcSet({sel: other});
-      li.append(b);
-      if (om.outside) li.append(mk('span', 'not in the collection', 'mc-badge mc-out'));
-      li.append(document.createTextNode(' '), mcA(mcArtistWiki(other), 'wiki'));
-      li.append(mk('br'), document.createTextNode(l.note));
-      if (l.type === 'Collaboration') {
-        li.append(mk('br'));
-        if (l.release_id) { li.append(mk('span', l.where === 'credited' ? 'credited together, in the collection' : 'on a record in the collection', 'mc-badge mc-own')); li.append(document.createTextNode(' '), mcA(mcDiscogsRelease(l.release_id), l.release)); }
-        else li.append(mk('span', 'not in the collection', 'mc-badge mc-out'));
-      }
-      u2.append(li);
-    });
-    el.append(u2);
-  });
-});
 </script>
 
 <script>
@@ -827,7 +809,7 @@ dash.draw('glin', {
         .style('fill', (d) => d.records ? mcColor(d.g) : 'var(--color-panel)')
         .style('stroke', (d) => d.records ? 'var(--color-panel)' : 'var(--color-fg-muted)').attr('stroke-width', 1.3).attr('stroke-dasharray', (d) => d.records ? null : '2 1.5');
       m.nsel.select('text').attr('class', (d) => 'mc-hname' + (d.records ? '' : ' mc-ghost')).style('font-size', fs + 'px').attr('text-anchor', (d) => d.left ? 'end' : 'start').attr('x', (d) => d.left ? -d.r - 4 : d.r + 4).attr('y', 4).text((d) => d.name);
-      if (!calm && !m.shown) { m.shown = true; m.nsel.attr('opacity', 0).transition().delay((d) => (d.x / w) * 900).duration(400).attr('opacity', 1); m.lsel.style('opacity', 0).transition().delay(700).duration(800).style('opacity', 1); }
+      if (!calm && !m.shown) { m.shown = true; m.nsel.attr('opacity', 0).transition().delay((d) => (d.x / w) * 900).duration(400).attr('opacity', 1); m.lsel.attr('opacity', 0).transition('h').delay(700).duration(800).attr('opacity', 0.2); }
     }
     // lineage: everything upstream and downstream of the selection
     const s = MC.hsel && m.byId.has(MC.hsel) ? MC.hsel : null, up = new Set(), down = new Set();
@@ -836,47 +818,126 @@ dash.draw('glin', {
       walk(s, m.in, 'source', up); walk(s, m.out, 'target', down);
     }
     const D = calm ? 0 : 350, lin = (id) => id === s || up.has(id) || down.has(id);
+    // a line stays visible only if it lies on a path into or out of the selection
+    const chain = (l) => (up.has(l.source) && (up.has(l.target) || l.target === s)) || (down.has(l.target) && (down.has(l.source) || l.source === s));
     m.nsel.transition('h').duration(D).attr('opacity', (d) => !s || lin(d.id) ? 1 : 0.18);
     m.nsel.select('circle').style('stroke', (d) => d.id === s ? 'var(--color-fg)' : d.records ? 'var(--color-panel)' : 'var(--color-fg-muted)').attr('stroke-width', (d) => d.id === s ? 2.5 : 1.3);
     m.lsel.transition('h').duration(D)
-      .attr('opacity', (l) => !s ? 0.2 : (l.source === s || l.target === s) ? 0.95 : (lin(l.source) && lin(l.target) && (up.has(l.source) === up.has(l.target) || l.target === s || l.source === s)) ? 0.5 : 0.04)
-      .attr('stroke-width', (l) => s && (l.source === s || l.target === s) ? 2.4 : 1.2);
+      .attr('opacity', (l) => !s ? 0.2 : (l.source === s || l.target === s) ? 0.95 : chain(l) ? 0.3 : 0.025)
+      .attr('stroke-width', (l) => s && (l.source === s || l.target === s) ? 2.4 : 1.1);
     m.lsel.filter((l) => s && (l.source === s || l.target === s)).raise();
   }
 });
 
 window.mcHSel = (id) => { MC.hsel = id; dash.draw('glin'); dash.draw('gdetail'); };
 
+// Shared building blocks for the two info panels
+window.mcP = {
+  el(tag, txt, cls) { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; },
+  close(onclick) { const x = mcP.el('button', '×', 'mc-btn mc-close'); x.type = 'button'; x.setAttribute('aria-label', 'Close'); x.onclick = onclick; return x; },
+  section(title, count) { const s = mcP.el('div', null, 'mc-psec'), h = mcP.el('h4', title); if (count != null) h.append(mcP.el('span', ' ' + count, 'mc-pcount')); s.append(h); return s; },
+  // a list that shows the first n items and a "show all" toggle
+  more(box, items, n, render, label) {
+    const draw = (all) => { box.replaceChildren(...items.slice(0, all ? items.length : n).map(render));
+      if (items.length > n) { const b = mcP.el('button', all ? 'Show fewer' : (label || 'Show all') + ' ' + items.length, 'mc-more'); b.type = 'button'; b.onclick = () => draw(!all); box.append(b); } };
+    draw(false); return box;
+  },
+  chip(text, sub, onclick, cls, title) { const b = mcP.el('button', text, 'mc-pchip' + (cls ? ' ' + cls : '')); b.type = 'button'; if (sub) b.append(mcP.el('small', sub)); if (title) b.title = title; b.onclick = onclick; return b; },
+  why(rows) { const d = mcP.el('details', null, 'mc-pwhy'); d.append(mcP.el('summary', 'How they connect')); const ul = mcP.el('ul'); rows.forEach((r) => ul.append(r)); d.append(ul); return d; },
+};
+
+dash.draw('detail', (el) => {
+  const R = dash.data('records'), C = dash.data('connections'), A = dash.data('artists'), P = mcP;
+  if (mcState(el, R.status, 'the records')) return;
+  el.replaceChildren();
+  el.classList.toggle('mc-hint', !MC.sel);
+  if (!MC.sel) { el.append(P.el('p', 'Click a dot to see that artist’s records and connections, with links to Wikipedia and Discogs. Drag to pan, and use + and − to zoom.', 'mc-muted')); return; }
+  const meta = A.status === 'ok' ? A.data : {}, me = meta[MC.sel] || {};
+  const recs = R.data.filter((r) => String(r.artists || '').split('|').includes(MC.sel)).sort((a, b) => (a.year || 9999) - (b.year || 9999));
+  el.append(P.close(() => mcSet({sel: null})), P.el('h3', MC.sel, 'mc-ph'));
+  if (me.outside) el.append(P.el('p', 'Not in the collection · ' + me.about, 'mc-psub'));
+  else { const g = [...new Set(recs.map((r) => r.genre))]; el.append(P.el('p', g.join(', ') + ' · ' + recs.length + (recs.length === 1 ? ' record' : ' records'), 'mc-psub')); }
+  const lk = P.el('div', null, 'mc-links'); lk.append(mcA(mcArtistWiki(MC.sel), me.wiki === null ? 'Search Wikipedia' : 'Wikipedia'), mcA(mcDiscogsArtist(MC.sel), 'Discogs')); el.append(lk);
+
+  if (recs.length) {
+    const s = P.section('Records', recs.length);
+    s.append(P.more(P.el('div'), recs, 6, (r) => {
+      const row = P.el('div', null, 'mc-prow'), t = mcA(mcDiscogsRelease(r.release_id), r.title, 'mc-ext mc-ptitle');
+      t.title = r.title + (r.label ? ' · ' + r.label : '');
+      row.append(t, P.el('span', [r.year || '—', r.medium === 'Vinyl' ? r.size : r.medium].join(' · '), 'mc-pmeta')); return row;
+    }, 'Show all'));
+    el.append(s);
+  }
+
+  const cons = (C.status === 'ok' ? C.data : []).filter((l) => (l.source === MC.sel || l.target === MC.sel) && (MC.ghosts || l.where !== 'outside'));
+  if (cons.length) {
+    const s = P.section('Connections', cons.length), other = (l) => l.source === MC.sel ? l.target : l.source;
+    const order = {credited: 0, owned: 1, in: 2, outside: 3};
+    [['Worked with', (l) => l.type === 'Collaboration'], ['Same people', (l) => l.type === 'Same people'], ['Influenced by', (l) => l.type === 'Influence' && l.target === MC.sel], ['Influenced', (l) => l.type === 'Influence' && l.source === MC.sel]].forEach(([t, f]) => {
+      const ls = cons.filter(f).sort((a, b) => order[a.where] - order[b.where]); if (!ls.length) return;
+      const g = P.el('div', null, 'mc-pgroup'); g.append(P.el('div', t, 'mc-plabel'));
+      const chips = P.el('div', null, 'mc-pchips');
+      ls.forEach((l) => { const o = other(l), out = (meta[o] || {}).outside; chips.append(P.chip(o, null, () => mcSet({sel: o}), out ? 'mc-out' : '', l.note + (out ? ' (not in the collection)' : ''))); });
+      g.append(chips); s.append(g);
+    });
+    s.append(P.why(cons.sort((a, b) => order[a.where] - order[b.where]).map((l) => {
+      const li = P.el('li'); li.append(P.el('b', other(l)), document.createTextNode(' · ' + l.note));
+      if (l.release_id) { li.append(document.createTextNode(' · ')); li.append(mcA(mcDiscogsRelease(l.release_id), l.release)); }
+      else if (l.type === 'Collaboration') li.append(P.el('span', ' · not in the collection', 'mc-pout'));
+      return li;
+    })));
+    el.append(s);
+  }
+});
+
 dash.draw('gdetail', (el) => {
-  const H = dash.data('history');
+  const H = dash.data('history'), P = mcP;
   if (mcState(el, H.status, 'the genre history')) return;
   el.replaceChildren();
-  const mk = (tag, txt, cls) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; };
   el.classList.toggle('mc-hint', !MC.hsel);
-  if (!MC.hsel) { el.append(mk('p', 'Select a style to trace where it came from and what it led to.', 'mc-muted')); return; }
+  if (!MC.hsel) { el.append(P.el('p', 'Select a style to trace where it came from and what it led to.', 'mc-muted')); return; }
   const n = H.data.genres.find((x) => x.id === MC.hsel); if (!n) return;
   const by = new Map(H.data.genres.map((x) => [x.id, x]));
-  const x = mk('button', '×', 'mc-btn mc-close'); x.type = 'button'; x.setAttribute('aria-label', 'Close'); x.onclick = () => mcHSel(null); el.append(x);
-  const h = mk('h3', n.name); if (!n.records) h.append(mk('span', 'not in the collection', 'mc-badge mc-out')); el.append(h);
-  el.append(mk('p', 'From about ' + n.year + ' · ' + n.place, 'mc-muted mc-hmeta'));
-  const lk = mk('div', null, 'mc-links'); lk.append(mcA(mcWikiUrl(n.name, n.wiki), n.wiki ? 'Wikipedia' : 'Search Wikipedia')); el.append(lk);
-  el.append(mk('p', n.about, 'mc-habout'));
-  if (n.pioneers.length) { el.append(mk('h4', 'Key figures')); const p = mk('p', null, 'mc-hlist'); n.pioneers.forEach((a, i) => { if (i) p.append(document.createTextNode(', ')); p.append(mcA(mcWikiUrl(a, a), a)); }); el.append(p); }
-  if (n.landmarks.length) { el.append(mk('h4', 'Landmark records')); const ul = mk('ul'); n.landmarks.forEach((t) => ul.append(mk('li', t))); el.append(ul); }
-  if (n.artists.length) {
-    el.append(mk('h4', 'In the collection · ' + n.records + (n.records === 1 ? ' record' : ' records')));
-    const p = mk('p', null, 'mc-hchips');
-    n.artists.forEach((a) => { const b = mk('button', a, 'mc-chip'); b.type = 'button'; b.title = 'Show in the constellation';
-      b.onclick = () => { mcSet({sel: a, genre: ''}); document.querySelectorAll('#constellation').forEach((s) => s.scrollIntoView({behavior: 'smooth', block: 'start'})); }; p.append(b); });
-    el.append(p);
+  el.append(P.close(() => mcHSel(null)), P.el('h3', n.name, 'mc-ph'));
+  el.append(P.el('p', 'From about ' + n.year + ' · ' + n.place + (n.records ? '' : ' · not in the collection'), 'mc-psub'));
+  el.append(P.el('p', n.about, 'mc-pabout'));
+
+  if (n.pioneers.length) {
+    const s = P.section('Key figures'), p = P.el('p', null, 'mc-pfig');
+    n.pioneers.forEach((a, i) => { if (i) p.append(P.el('span', ' · ', 'mc-pdot')); p.append(mcA(mcWikiUrl(a, a), a, 'mc-plain')); });
+    s.append(p); el.append(s);
   }
-  [['Shaped by', (l) => l.target === n.id, 'source'], ['Went on to shape', (l) => l.source === n.id, 'target']].forEach(([t, f, side]) => {
-    const ls = H.data.links.filter(f).sort((a, b) => by.get(a[side]).year - by.get(b[side]).year); if (!ls.length) return;
-    el.append(mk('h4', t)); const ul = mk('ul');
-    ls.forEach((l) => { const o = by.get(l[side]), li = mk('li'), b = mk('button', o.name, 'mc-link'); b.type = 'button'; b.onclick = () => mcHSel(o.id);
-      li.append(b, document.createTextNode(' · ' + o.year), mk('br'), document.createTextNode(l.note)); ul.append(li); });
-    el.append(ul);
-  });
+  if (n.landmarks.length) {
+    const s = P.section('Landmark records');
+    n.landmarks.forEach((t) => {
+      const m = t.match(/^(.*?) – (.*?) \(([^)]*)\)$/), row = P.el('div', null, 'mc-prow mc-prec');
+      if (m) { const left = P.el('span', null, 'mc-ptitle'); left.append(P.el('i', m[2]), P.el('span', ' · ' + m[1], 'mc-pby')); row.append(left, P.el('span', m[3], 'mc-pmeta')); }
+      else row.append(P.el('span', t, 'mc-ptitle'));
+      s.append(row);
+    });
+    el.append(s);
+  }
+  if (n.artists.length) {
+    const s = P.section('In the collection', n.records + (n.records === 1 ? ' record' : ' records'));
+    s.append(P.more(P.el('div', null, 'mc-pchips'), n.artists, 10, (a) => P.chip(a, null, () => { mcSet({sel: a, genre: ''}); document.querySelectorAll('#constellation').forEach((x) => x.scrollIntoView({behavior: 'smooth', block: 'start'})); }, '', 'Show ' + a + ' in the constellation'), 'Show all'));
+    el.append(s);
+  }
+  const ins = H.data.links.filter((l) => l.target === n.id).sort((a, b) => by.get(a.source).year - by.get(b.source).year);
+  const outs = H.data.links.filter((l) => l.source === n.id).sort((a, b) => by.get(a.target).year - by.get(b.target).year);
+  if (ins.length || outs.length) {
+    const s = P.section('Lineage');
+    [['Shaped by', ins, 'source'], ['Led to', outs, 'target']].forEach(([t, ls, side]) => {
+      if (!ls.length) return;
+      const g = P.el('div', null, 'mc-pgroup'); g.append(P.el('div', t, 'mc-plabel'));
+      const chips = P.el('div', null, 'mc-pchips');
+      ls.forEach((l) => { const o = by.get(l[side]); chips.append(P.chip(o.name, String(o.year), () => mcHSel(o.id), o.records ? '' : 'mc-out', l.note)); });
+      g.append(chips); s.append(g);
+    });
+    s.append(P.why([...ins.map((l) => [by.get(l.source).name + ' → ' + n.name, l.note]), ...outs.map((l) => [n.name + ' → ' + by.get(l.target).name, l.note])].map(([a, b]) => { const li = P.el('li'); li.append(P.el('b', a), document.createTextNode(' · ' + b)); return li; })));
+    el.append(s);
+  }
+  const f = P.el('div', null, 'mc-links mc-pfoot'); f.append(mcA(mcWikiUrl(n.name, n.wiki), n.wiki ? 'Read more on Wikipedia' : 'Search Wikipedia')); el.append(f);
+
   // float the panel beside the selected style, on the side away from it
   requestAnimationFrame(() => {
     const p = MC.hpos && MC.hpos.get(n.id); if (!p || getComputedStyle(el).position !== 'absolute') return;
