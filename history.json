@@ -1,0 +1,3594 @@
+{
+"lanes": [
+{
+"id": "composed",
+"name": "Composed, ambient & film"
+},
+{
+"id": "jazz",
+"name": "Jazz"
+},
+{
+"id": "soul",
+"name": "Blues, soul & funk"
+},
+{
+"id": "world",
+"name": "Caribbean, Latin & African"
+},
+{
+"id": "rock",
+"name": "Rock & pop"
+},
+{
+"id": "hiphop",
+"name": "Hip-hop"
+},
+{
+"id": "club",
+"name": "Club: disco, house & techno"
+},
+{
+"id": "bass",
+"name": "Breakbeat & bass"
+},
+{
+"id": "listen",
+"name": "Electronica & downtempo"
+}
+],
+"genres": [
+{
+"id": "romantic",
+"name": "Romantic & late-Romantic",
+"year": 1820,
+"place": "Europe",
+"lane": "composed",
+"g": "Modern Classical",
+"wiki": "Romantic music",
+"about": "Expressive piano and orchestral writing, from Chopin's nocturnes to Richard Strauss's tone poems. Its harmonic language and its idea of music as emotional landscape still underpin film scores and today's piano-led \"post-classical\".",
+"pioneers": [
+"Frédéric Chopin",
+"Franz Liszt",
+"Richard Wagner",
+"Richard Strauss"
+],
+"landmarks": [
+"Chopin – Nocturnes (1827–46)",
+"Strauss – Also sprach Zarathustra (1896)"
+],
+"artists": [
+"Karl Böhm Und Berliner Philharmoniker"
+],
+"records": 1
+},
+{
+"id": "impressionism",
+"name": "Impressionism & Satie",
+"year": 1888,
+"place": "Paris",
+"lane": "composed",
+"g": "Modern Classical",
+"wiki": "Impressionism in music",
+"about": "Debussy and Ravel dissolved functional harmony into colour and atmosphere, while Satie stripped music back to slow, repetitive simplicity. Satie's \"furniture music\" (1917), meant to be heard but not listened to, is the earliest statement of the ambient idea.",
+"pioneers": [
+"Erik Satie",
+"Claude Debussy",
+"Maurice Ravel"
+],
+"landmarks": [
+"Satie – Gymnopédies (1888)",
+"Debussy – Prélude à l'après-midi d'un faune (1894)"
+],
+"artists": [],
+"records": 0
+},
+{
+"id": "concrete",
+"name": "Musique concrète & tape music",
+"year": 1948,
+"place": "Paris",
+"lane": "composed",
+"g": "Ambient & Experimental",
+"wiki": "Musique concrète",
+"about": "Pierre Schaeffer built music from recorded sound, cut and looped on disc and tape at French radio's studio. The idea that any recording is raw material leads directly to the BBC Radiophonic Workshop, to tape-loop minimalism and, decades later, to sampling.",
+"pioneers": [
+"Pierre Schaeffer",
+"Pierre Henry",
+"Delia Derbyshire"
+],
+"landmarks": [
+"Schaeffer – Étude aux chemins de fer (1948)",
+"Delia Derbyshire – Doctor Who theme (1963)"
+],
+"artists": [
+"Jean-Jacques Perrey"
+],
+"records": 1
+},
+{
+"id": "synth",
+"name": "Early electronic & synthesizer music",
+"year": 1964,
+"place": "Cologne / New York",
+"lane": "composed",
+"g": "Ambient & Experimental",
+"wiki": "Electronic music",
+"about": "From the Cologne radio studio of the 1950s to Robert Moog's modular synthesizer (1964), electronic sound moved from the laboratory to records. Perrey and Kingsley made it playful pop; Wendy Carlos's Switched-On Bach made it a bestseller.",
+"pioneers": [
+"Karlheinz Stockhausen",
+"Robert Moog",
+"Wendy Carlos",
+"Perrey and Kingsley"
+],
+"landmarks": [
+"Perrey & Kingsley – The In Sound From Way Out! (1966)",
+"Wendy Carlos – Switched-On Bach (1968)"
+],
+"artists": [
+"Jean-Jacques Perrey"
+],
+"records": 1
+},
+{
+"id": "synthalbum",
+"name": "Synthesizer albums & kosmische",
+"year": 1975,
+"place": "Paris / Berlin / Athens",
+"lane": "composed",
+"g": "Ambient & Experimental",
+"wiki": "Space music",
+"about": "The 1970s synthesizer album: long, cinematic pieces built from sequencers and pads. Tangerine Dream's Berlin School, Jarre's Oxygène and Vangelis took electronic music into the album charts and into film.",
+"pioneers": [
+"Tangerine Dream",
+"Jean-Michel Jarre",
+"Vangelis",
+"Klaus Schulze"
+],
+"landmarks": [
+"Tangerine Dream – Phaedra (1974)",
+"Jean-Michel Jarre – Oxygène (1976)",
+"Vangelis – Heaven And Hell (1975)"
+],
+"artists": [
+"Tangerine Dream",
+"Jean-Michel Jarre",
+"Vangelis",
+"Mike Oldfield"
+],
+"records": 6
+},
+{
+"id": "minimalism",
+"name": "Minimalism",
+"year": 1964,
+"place": "San Francisco / New York",
+"lane": "composed",
+"g": "Modern Classical",
+"wiki": "Minimal music",
+"about": "Repetition, steady pulse and slowly shifting patterns. Terry Riley's In C (1964), Steve Reich's tape-phase pieces and Philip Glass's ensemble music; Arvo Pärt's \"holy minimalism\" followed in the 1970s. Its grammar runs through ambient, techno and post-classical alike.",
+"pioneers": [
+"Terry Riley",
+"Steve Reich",
+"Philip Glass",
+"Arvo Pärt"
+],
+"landmarks": [
+"Terry Riley – In C (1964)",
+"Steve Reich – Music For 18 Musicians (1978)",
+"Arvo Pärt – Tabula Rasa (1984)"
+],
+"artists": [
+"Penguin Cafe Orchestra"
+],
+"records": 2
+},
+{
+"id": "ambient",
+"name": "Ambient",
+"year": 1975,
+"place": "London / Tokyo",
+"lane": "composed",
+"g": "Ambient & Experimental",
+"wiki": "Ambient music",
+"about": "Brian Eno named it on Music For Airports (1978): music \"as ignorable as it is interesting\", building on Satie, tape loops and Miles Davis's spacious \"He Loved Him Madly\". In Japan, kankyō ongaku (environmental music) developed in parallel through Hiroshi Yoshimura and others.",
+"pioneers": [
+"Brian Eno",
+"Harold Budd",
+"Hiroshi Yoshimura",
+"Laraaji"
+],
+"landmarks": [
+"Brian Eno – Discreet Music (1975)",
+"Brian Eno – Ambient 1: Music For Airports (1978)",
+"Hiroshi Yoshimura – Music For Nine Post Cards (1982)"
+],
+"artists": [
+"Brian Eno",
+"Roger Eno",
+"Daniel Lanois",
+"Hiroshi Yoshimura",
+"Julianna Barwick",
+"Mary Lattimore",
+"Walls",
+"Rothko",
+"Susumu Yokota"
+],
+"records": 27
+},
+{
+"id": "filmscore",
+"name": "Film score",
+"year": 1933,
+"place": "Hollywood / London",
+"lane": "composed",
+"g": "Film, TV & Spoken Word",
+"wiki": "Film score",
+"about": "Orchestral scoring grew out of late-Romantic opera, from Max Steiner's King Kong (1933). John Barry's Bond scores added jazz and pop in the 1960s; Hans Zimmer's hybrid orchestral-electronic sound came to define the blockbuster from the 1990s.",
+"pioneers": [
+"Max Steiner",
+"Bernard Herrmann",
+"John Barry",
+"Ennio Morricone",
+"Hans Zimmer",
+"Joe Hisaishi"
+],
+"landmarks": [
+"John Barry – Goldfinger (1964)",
+"Joe Hisaishi – My Neighbor Totoro (1988)",
+"Hans Zimmer – Inception (2010)"
+],
+"artists": [
+"Hans Zimmer",
+"Joe Hisaishi",
+"David Arnold",
+"Benjamin Wallfisch",
+"Ludwig Göransson",
+"Antonio Pinto",
+"Clint Mansell",
+"Studio Ghibli",
+"Abigail Mead",
+"Shirley Bassey"
+],
+"records": 14
+},
+{
+"id": "synthscore",
+"name": "Synth scores",
+"year": 1978,
+"place": "Los Angeles / London",
+"lane": "composed",
+"g": "Film, TV & Spoken Word",
+"wiki": null,
+"about": "Synthesizer-led soundtracks: John Carpenter's own Halloween score, Tangerine Dream's Sorcerer and Vangelis's Blade Runner. Revived in the 2010s by S U R V I V E's Kyle Dixon and Michael Stein on Stranger Things.",
+"pioneers": [
+"John Carpenter",
+"Tangerine Dream",
+"Vangelis",
+"Giorgio Moroder"
+],
+"landmarks": [
+"John Carpenter – Halloween (1978)",
+"Vangelis – Blade Runner (1982)",
+"Kyle Dixon & Michael Stein – Stranger Things (2016)"
+],
+"artists": [
+"Vangelis",
+"Kyle Dixon",
+"Michael Stein",
+"The New American Orchestra",
+"Mac Quayle",
+"Cliff Martinez"
+],
+"records": 6
+},
+{
+"id": "postclassical",
+"name": "Post-classical & neo-classical",
+"year": 2004,
+"place": "Berlin / Reykjavík / London",
+"lane": "composed",
+"g": "Modern Classical",
+"wiki": "Neoclassical new-age music",
+"about": "Felt piano, string quartets and electronics, released on indie labels rather than classical ones. Jóhann Jóhannsson and Max Richter set the template in the early 2000s; Erased Tapes (London, 2007) and the Berlin–Reykjavík axis of Nils Frahm and Ólafur Arnalds made it a scene.",
+"pioneers": [
+"Max Richter",
+"Jóhann Jóhannsson",
+"Nils Frahm",
+"Ólafur Arnalds"
+],
+"landmarks": [
+"Max Richter – The Blue Notebooks (2004)",
+"Nils Frahm – Spaces (2013)",
+"Ólafur Arnalds – re:member (2018)"
+],
+"artists": [
+"Max Richter",
+"Nils Frahm",
+"Ólafur Arnalds",
+"Hania Rani",
+"Ben Lukas Boysen",
+"Sebastian Plano",
+"Slow Meadow",
+"Grandbrothers",
+"Agnes Obel",
+"Yann Tiersen",
+"Talos",
+"Sages",
+"F.S. Blumm",
+"Vanessa Wagner"
+],
+"records": 63
+},
+{
+"id": "ragtime",
+"name": "Ragtime",
+"year": 1897,
+"place": "Missouri",
+"lane": "jazz",
+"g": "Funk, Soul & Jazz",
+"wiki": "Ragtime",
+"about": "Syncopated piano music, published as sheet music and played in saloons and parlours. Scott Joplin's rags were its high point; its rhythmic drive fed straight into early jazz.",
+"pioneers": [
+"Scott Joplin",
+"James Scott",
+"Jelly Roll Morton"
+],
+"landmarks": [
+"Scott Joplin – Maple Leaf Rag (1899)",
+"Scott Joplin – The Entertainer (1902)"
+],
+"artists": [
+"Scott Joplin"
+],
+"records": 1
+},
+{
+"id": "earlyjazz",
+"name": "New Orleans jazz & swing",
+"year": 1917,
+"place": "New Orleans / Chicago / New York",
+"lane": "jazz",
+"g": "Funk, Soul & Jazz",
+"wiki": "Jazz",
+"about": "Jazz took shape in New Orleans from blues, ragtime and brass-band music; the first records appeared in 1917. Louis Armstrong turned it into a soloist's art, and the big-band swing of the 1930s made it America's popular music.",
+"pioneers": [
+"Louis Armstrong",
+"Sidney Bechet",
+"Duke Ellington",
+"Count Basie",
+"Billie Holiday",
+"Ella Fitzgerald"
+],
+"landmarks": [
+"Louis Armstrong – Hot Five recordings (1925–28)",
+"Billie Holiday – Strange Fruit (1939)",
+"Ella Fitzgerald & Louis Armstrong – Ella And Louis (1956)"
+],
+"artists": [
+"Sidney Bechet",
+"Billie Holiday",
+"Ella Fitzgerald",
+"Traditional Jazz Studio",
+"Diane Schuur & Count Basie Orchestra",
+"Jools Holland And His Rhythm & Blues Orchestra",
+"Crispian Steele-Perkins"
+],
+"records": 7
+},
+{
+"id": "bebop",
+"name": "Bebop",
+"year": 1945,
+"place": "New York",
+"lane": "jazz",
+"g": "Funk, Soul & Jazz",
+"wiki": "Bebop",
+"about": "Fast tempos, complex chord changes and virtuoso improvisation, developed in after-hours sessions at Minton's Playhouse in Harlem. Bebop turned jazz from dance music into art music and set the vocabulary for every later style.",
+"pioneers": [
+"Charlie Parker",
+"Dizzy Gillespie",
+"Thelonious Monk",
+"Bud Powell"
+],
+"landmarks": [
+"Charlie Parker – Ko-Ko (1945)",
+"Dizzy Gillespie – Sonny Side Up (1957)"
+],
+"artists": [
+"Charlie Parker",
+"Dizzy Gillespie",
+"Sonny Stitt",
+"Sonny Rollins"
+],
+"records": 3
+},
+{
+"id": "cool",
+"name": "Cool & modal jazz",
+"year": 1949,
+"place": "New York / Los Angeles",
+"lane": "jazz",
+"g": "Funk, Soul & Jazz",
+"wiki": "Modal jazz",
+"about": "A calmer answer to bebop: Miles Davis's Birth Of The Cool sessions, West Coast cool, and then modal jazz, improvising on scales rather than fast chord changes. Kind Of Blue (1959) is the best-selling jazz album ever made.",
+"pioneers": [
+"Miles Davis",
+"Gil Evans",
+"Chet Baker",
+"Stan Getz",
+"Bill Evans"
+],
+"landmarks": [
+"Miles Davis – Birth Of The Cool (1949–50)",
+"Miles Davis – Kind Of Blue (1959)"
+],
+"artists": [
+"Miles Davis",
+"Chet Baker",
+"Chet Baker Quartet",
+"Stan Getz",
+"The Oscar Peterson Trio"
+],
+"records": 9
+},
+{
+"id": "spiritual",
+"name": "Spiritual & free jazz",
+"year": 1965,
+"place": "New York",
+"lane": "jazz",
+"g": "Funk, Soul & Jazz",
+"wiki": "Spiritual jazz",
+"about": "John Coltrane's A Love Supreme opened a devotional, often modal and ecstatic jazz, carried on by Pharoah Sanders and Alice Coltrane. Rediscovered by DJs in the 1990s, it now sits behind the London jazz scene and the LA beat scene.",
+"pioneers": [
+"John Coltrane",
+"Pharoah Sanders",
+"Alice Coltrane",
+"Sun Ra"
+],
+"landmarks": [
+"John Coltrane – A Love Supreme (1965)",
+"Pharoah Sanders – Karma (1969)",
+"Floating Points, Pharoah Sanders & LSO – Promises (2021)"
+],
+"artists": [
+"John Coltrane",
+"Pharoah Sanders",
+"Byard Lancaster",
+"Steve Reid",
+"Lloyd Miller"
+],
+"records": 6
+},
+{
+"id": "fusion",
+"name": "Jazz-funk & fusion",
+"year": 1969,
+"place": "New York / Los Angeles",
+"lane": "jazz",
+"g": "Funk, Soul & Jazz",
+"wiki": "Jazz fusion",
+"about": "Electric instruments and funk rhythms entered jazz with Miles Davis's In A Silent Way and Bitches Brew. Herbie Hancock's Head Hunters and Roy Ayers's vibraphone jazz-funk became prime sampling material for hip-hop and acid jazz.",
+"pioneers": [
+"Miles Davis",
+"Herbie Hancock",
+"Roy Ayers",
+"Weather Report"
+],
+"landmarks": [
+"Miles Davis – Bitches Brew (1970)",
+"Herbie Hancock – Head Hunters (1973)",
+"Roy Ayers – Everybody Loves The Sunshine (1976)"
+],
+"artists": [
+"Roy Ayers",
+"Henri Texier Strada Sextet"
+],
+"records": 5
+},
+{
+"id": "acidjazz",
+"name": "Rare groove & acid jazz",
+"year": 1987,
+"place": "London",
+"lane": "jazz",
+"g": "Funk, Soul & Jazz",
+"wiki": "Acid jazz",
+"about": "London DJs such as Gilles Peterson and Norman Jay played old jazz-funk and soul \"rare groove\" to dancers. Out of it came the Acid Jazz label (1987) and Talkin' Loud (1990), and bands like Jamiroquai and the Brand New Heavies.",
+"pioneers": [
+"Gilles Peterson",
+"Eddie Piller",
+"Norman Jay",
+"Jamiroquai"
+],
+"landmarks": [
+"Jamiroquai – Emergency On Planet Earth (1993)"
+],
+"artists": [
+"Gilles Peterson",
+"Jamiroquai",
+"United Future Organization"
+],
+"records": 11
+},
+{
+"id": "nujazz",
+"name": "Nu-jazz & broken beat",
+"year": 1998,
+"place": "London / Munich / Berlin / Paris",
+"lane": "jazz",
+"g": "Trip-Hop & Downtempo",
+"wiki": "Nu jazz",
+"about": "Jazz harmony on electronic and broken rhythms. 4 Hero's Two Pages, Jazzanova's remixes on Compost and Sonar Kollektiv, St Germain's Tourist and the West London broken-beat scene all date from around 1998–2002.",
+"pioneers": [
+"4 Hero",
+"Jazzanova",
+"St Germain",
+"Bugz In The Attic",
+"The Cinematic Orchestra"
+],
+"landmarks": [
+"4 Hero – Two Pages (1998)",
+"St Germain – Tourist (2000)",
+"The Cinematic Orchestra – Every Day (2002)"
+],
+"artists": [
+"4 Hero",
+"Jazzanova",
+"St Germain",
+"The Cinematic Orchestra",
+"Erik Truffaz",
+"Trüby Trio",
+"Christian Prommer",
+"Christian Prommer's Drumlesson",
+"Koop",
+"Aaron Jerome",
+"Vikter Duplaix",
+"Ursula Rucker",
+"King Britt",
+"Julien Dyne",
+"Portico Quartet",
+"Lizzy Parks"
+],
+"records": 27
+},
+{
+"id": "blues",
+"name": "Delta & country blues",
+"year": 1903,
+"place": "Mississippi Delta",
+"lane": "soul",
+"g": "Funk, Soul & Jazz",
+"wiki": "Delta blues",
+"about": "Solo voice and guitar from the plantations of the Mississippi Delta, first recorded in the 1920s. Robert Johnson's 1936–37 sides became the founding texts for British rock musicians thirty years later.",
+"pioneers": [
+"Charley Patton",
+"Son House",
+"Robert Johnson"
+],
+"landmarks": [
+"Robert Johnson – King Of The Delta Blues Singers (rec. 1936–37)"
+],
+"artists": [],
+"records": 0
+},
+{
+"id": "chicagoblues",
+"name": "Electric blues",
+"year": 1948,
+"place": "Chicago / Memphis",
+"lane": "soul",
+"g": "Funk, Soul & Jazz",
+"wiki": "Chicago blues",
+"about": "The Great Migration took the blues north, where it was amplified. Muddy Waters, Howlin' Wolf and Willie Dixon at Chess Records, and B.B. King in Memphis, created the band blues that the Rolling Stones and Led Zeppelin learnt from.",
+"pioneers": [
+"Muddy Waters",
+"Howlin' Wolf",
+"Willie Dixon",
+"B.B. King"
+],
+"landmarks": [
+"Muddy Waters – Hoochie Coochie Man (1954)",
+"B.B. King – Live At The Regal (1965)"
+],
+"artists": [
+"B.B. King"
+],
+"records": 1
+},
+{
+"id": "rnb",
+"name": "Rhythm & blues",
+"year": 1947,
+"place": "New York / Chicago / New Orleans",
+"lane": "soul",
+"g": "Funk, Soul & Jazz",
+"wiki": "Rhythm and blues",
+"about": "Jump blues, boogie and small-group swing with a backbeat: the post-war Black pop that Billboard renamed \"rhythm & blues\" in 1949. It is the direct ancestor of both rock 'n' roll and soul.",
+"pioneers": [
+"Louis Jordan",
+"Ruth Brown",
+"Etta James",
+"Fats Domino"
+],
+"landmarks": [
+"Louis Jordan – Caldonia (1945)",
+"Etta James – At Last! (1960)"
+],
+"artists": [
+"Etta James",
+"Rufus Thomas",
+"Keb Darge"
+],
+"records": 9
+},
+{
+"id": "soulmusic",
+"name": "Soul",
+"year": 1959,
+"place": "Detroit / Memphis / Muscle Shoals",
+"lane": "soul",
+"g": "Funk, Soul & Jazz",
+"wiki": "Soul music",
+"about": "Gospel singing applied to secular love songs, beginning with Ray Charles. Motown in Detroit and Stax in Memphis turned it into the sound of the 1960s; by the early 70s Marvin Gaye and Stevie Wonder were making it into album art.",
+"pioneers": [
+"Ray Charles",
+"Sam Cooke",
+"Aretha Franklin",
+"Marvin Gaye",
+"Stevie Wonder"
+],
+"landmarks": [
+"Marvin Gaye – What's Going On (1971)",
+"Stevie Wonder – Songs In The Key Of Life (1976)",
+"Bill Withers – Still Bill (1972)"
+],
+"artists": [
+"Marvin Gaye",
+"Stevie Wonder",
+"Bill Withers",
+"The Temptations",
+"Nina Simone",
+"Chaka Khan",
+"Rufus",
+"Charles Walker",
+"Simone Jay"
+],
+"records": 9
+},
+{
+"id": "northern",
+"name": "Northern soul",
+"year": 1970,
+"place": "North of England",
+"lane": "soul",
+"g": "Funk, Soul & Jazz",
+"wiki": "Northern soul",
+"about": "A British scene built on rare, up-tempo 1960s American soul singles, danced to all night at the Twisted Wheel, Wigan Casino and Blackpool Mecca. Its record-collecting culture prefigures rare groove and the DJ as curator.",
+"pioneers": [
+"Dave Godin",
+"Russ Winstanley",
+"Keb Darge"
+],
+"landmarks": [
+"Gloria Jones – Tainted Love (1964)",
+"Soft Cell – Tainted Love (1981, a northern soul cover)"
+],
+"artists": [
+"Keb Darge",
+"Soft Cell"
+],
+"records": 8
+},
+{
+"id": "funk",
+"name": "Funk",
+"year": 1965,
+"place": "Augusta / New Orleans / Detroit",
+"lane": "soul",
+"g": "Funk, Soul & Jazz",
+"wiki": "Funk",
+"about": "James Brown moved the emphasis to \"the one\": interlocking guitar, bass and horn riffs, with the groove as the song. Sly Stone, The Meters and George Clinton's P-Funk extended it; its drum breaks are the bedrock of hip-hop.",
+"pioneers": [
+"James Brown",
+"Sly & The Family Stone",
+"The Meters",
+"George Clinton",
+"Bootsy Collins"
+],
+"landmarks": [
+"James Brown – Papa's Got A Brand New Bag (1965)",
+"James Brown – Funky Drummer (1970)",
+"Parliament – Mothership Connection (1975)"
+],
+"artists": [
+"James Brown",
+"Maceo Parker",
+"Sly & The Family Stone",
+"The Meters",
+"Parliament",
+"Funkadelic",
+"B.T. Express",
+"Lafayette Afro Rock Band",
+"Rufus"
+],
+"records": 10
+},
+{
+"id": "phillysoul",
+"name": "Philadelphia soul",
+"year": 1971,
+"place": "Philadelphia",
+"lane": "soul",
+"g": "House & Disco",
+"wiki": "Philadelphia soul",
+"about": "Gamble & Huff's lush, string-laden soul, played by the MFSB house band at Sigma Sound. Its four-on-the-floor hi-hats and sweeping orchestration are one of disco's two parents.",
+"pioneers": [
+"Kenny Gamble",
+"Leon Huff",
+"Thom Bell",
+"MFSB"
+],
+"landmarks": [
+"MFSB & The Three Degrees – TSOP (The Sound Of Philadelphia) (1974)",
+"The O'Jays – Love Train (1972)"
+],
+"artists": [
+"MFSB",
+"The Three Degrees",
+"Van McCoy & The Soul City Symphony",
+"Larry Gold"
+],
+"records": 3
+},
+{
+"id": "funkrevival",
+"name": "Deep funk & soul revival",
+"year": 1998,
+"place": "London / New York / Melbourne",
+"lane": "soul",
+"g": "Funk, Soul & Jazz",
+"wiki": "Deep funk",
+"about": "Keb Darge's Deep Funk nights in London (from the late 1990s) made obscure funk 45s the new rare groove. Labels like Daptone, Freestyle and Tru Thoughts then recorded new bands in the old analogue way.",
+"pioneers": [
+"Keb Darge",
+"Sharon Jones & The Dap-Kings",
+"Quantic"
+],
+"landmarks": [
+"Sharon Jones & The Dap-Kings – Naturally (2005)",
+"The Quantic Soul Orchestra – Stampede (2003)"
+],
+"artists": [
+"The Dynamites",
+"Kylie Auldist",
+"Breakestra",
+"The Souljazz Orchestra",
+"The Quantic Soul Orchestra",
+"Quantic",
+"The Heliocentrics",
+"Amp Fiddler",
+"Fat Freddy's Drop",
+"Coco Love Alcorn"
+],
+"records": 17
+},
+{
+"id": "afrocuban",
+"name": "Afro-Cuban jazz & mambo",
+"year": 1947,
+"place": "Havana / New York",
+"lane": "world",
+"g": "Funk, Soul & Jazz",
+"wiki": "Afro-Cuban jazz",
+"about": "Cuban son and clave met big-band jazz in New York: Machito's orchestra, then Dizzy Gillespie with conga player Chano Pozo. Tito Puente's mambo and later salsa grew from it, and so did the Latin percussion of New York house.",
+"pioneers": [
+"Machito",
+"Chano Pozo",
+"Dizzy Gillespie",
+"Tito Puente"
+],
+"landmarks": [
+"Dizzy Gillespie – Manteca (1947)",
+"Tito Puente – Dance Mania (1958)"
+],
+"artists": [
+"Tito Puente",
+"Luisito Quintero"
+],
+"records": 3
+},
+{
+"id": "bossa",
+"name": "Bossa nova",
+"year": 1958,
+"place": "Rio de Janeiro",
+"lane": "world",
+"g": "Funk, Soul & Jazz",
+"wiki": "Bossa nova",
+"about": "Samba slowed and softened, with cool-jazz harmony: João Gilberto's guitar and Antônio Carlos Jobim's songs. Getz/Gilberto made it a worldwide craze in 1964, and Sérgio Mendes took it into pop.",
+"pioneers": [
+"João Gilberto",
+"Antônio Carlos Jobim",
+"Stan Getz",
+"Sérgio Mendes"
+],
+"landmarks": [
+"João Gilberto – Chega De Saudade (1959)",
+"Stan Getz & João Gilberto – Getz/Gilberto (1964)"
+],
+"artists": [
+"Sérgio Mendes",
+"Brasil '66"
+],
+"records": 1
+},
+{
+"id": "tango",
+"name": "Tango nuevo & electrotango",
+"year": 1955,
+"place": "Buenos Aires / Paris",
+"lane": "world",
+"g": "Trip-Hop & Downtempo",
+"wiki": "Electrotango",
+"about": "Astor Piazzolla brought jazz and classical counterpoint into tango in the 1950s. In 2001 the Paris-based Gotan Project put tango over downtempo beats, starting the electrotango wave.",
+"pioneers": [
+"Astor Piazzolla",
+"Gotan Project",
+"Bajofondo"
+],
+"landmarks": [
+"Astor Piazzolla – Libertango (1974)",
+"Gotan Project – La Revancha Del Tango (2001)"
+],
+"artists": [
+"Gotan Project",
+"Tanghetto"
+],
+"records": 6
+},
+{
+"id": "ska",
+"name": "Ska",
+"year": 1960,
+"place": "Kingston",
+"lane": "world",
+"g": null,
+"wiki": "Ska",
+"about": "Jamaican musicians recast American R&B with the accent on the off-beat. Ska crossed to Britain via Millie Small's \"My Boy Lollipop\" and returned in 1979 with the 2 Tone revival of The Specials and Madness.",
+"pioneers": [
+"Prince Buster",
+"The Skatalites",
+"Coxsone Dodd",
+"Millie Small"
+],
+"landmarks": [
+"Millie Small – My Boy Lollipop (1964)",
+"Madness – One Step Beyond... (1979)"
+],
+"artists": [
+"Millie Small",
+"Madness",
+"Tokyo Ska Paradise Orchestra"
+],
+"records": 3
+},
+{
+"id": "reggae",
+"name": "Reggae",
+"year": 1968,
+"place": "Kingston",
+"lane": "world",
+"g": null,
+"wiki": "Reggae",
+"about": "Ska slowed through rocksteady (1966) into reggae, with a heavier bass and a one-drop beat. Bob Marley & The Wailers took roots reggae worldwide; Sly & Robbie became the most recorded rhythm section in the world.",
+"pioneers": [
+"Toots & The Maytals",
+"Bob Marley & The Wailers",
+"Lee \"Scratch\" Perry",
+"Sly & Robbie"
+],
+"landmarks": [
+"Bob Marley & The Wailers – Catch A Fire (1973)",
+"The Congos – Heart Of The Congos (1977)"
+],
+"artists": [
+"Bob Marley & The Wailers",
+"The Congos",
+"Sly & Robbie",
+"Devon Russell"
+],
+"records": 4
+},
+{
+"id": "dub",
+"name": "Dub",
+"year": 1973,
+"place": "Kingston",
+"lane": "world",
+"g": "Trip-Hop & Downtempo",
+"wiki": "Dub music",
+"about": "Engineers such as King Tubby and Lee \"Scratch\" Perry stripped reggae to drum and bass and remade it live on the mixing desk, with echo, reverb and drop-outs. The remix, the sound system and the idea of the producer as artist all trace back here.",
+"pioneers": [
+"King Tubby",
+"Lee \"Scratch\" Perry",
+"Scientist",
+"Augustus Pablo"
+],
+"landmarks": [
+"Lee Perry & The Upsetters – Blackboard Jungle Dub (1973)",
+"King Tubby – Dub From The Roots (1974)"
+],
+"artists": [
+"The Congos",
+"Sly & Robbie",
+"Fat Freddy's Drop",
+"Bedouin Soundclash"
+],
+"records": 6
+},
+{
+"id": "soundsystem",
+"name": "UK sound systems",
+"year": 1975,
+"place": "London / Bristol",
+"lane": "world",
+"g": "Trip-Hop & Downtempo",
+"wiki": "Sound system (DJ)",
+"about": "Caribbean sound-system culture took root in British cities: Jah Shaka and Saxon in London, the Wild Bunch in Bristol. Bass weight, MCs and dub plates shaped trip-hop, jungle and every bass genre after.",
+"pioneers": [
+"Jah Shaka",
+"Saxon Studio",
+"The Wild Bunch",
+"Mad Professor"
+],
+"landmarks": [
+"Smith & Mighty – Bass Is Maternal (1995)"
+],
+"artists": [
+"Smith & Mighty"
+],
+"records": 1
+},
+{
+"id": "dancehall",
+"name": "Dancehall",
+"year": 1980,
+"place": "Kingston",
+"lane": "world",
+"g": "Big Beat & Breaks",
+"wiki": "Dancehall",
+"about": "Deejays toasting over stripped-down riddims; King Jammy's \"Sleng Teng\" (1985) made it digital. Its riddims and vocal style feed jungle and, later, Major Lazer's global club music.",
+"pioneers": [
+"Yellowman",
+"King Jammy",
+"Shabba Ranks"
+],
+"landmarks": [
+"Wayne Smith – Under Mi Sleng Teng (1985)",
+"Major Lazer – Guns Don't Kill People... Lazers Do (2009)"
+],
+"artists": [
+"Major Lazer"
+],
+"records": 1
+},
+{
+"id": "afrobeat",
+"name": "Afrobeat",
+"year": 1970,
+"place": "Lagos",
+"lane": "world",
+"g": "Funk, Soul & Jazz",
+"wiki": "Afrobeat",
+"about": "Fela Kuti fused Yoruba music, highlife, jazz and James Brown's funk into long, political grooves; Tony Allen's drumming defined the beat. Its polyrhythms have fed the jazz-funk revival and house music ever since.",
+"pioneers": [
+"Fela Kuti",
+"Tony Allen",
+"Africa 70"
+],
+"landmarks": [
+"Fela Kuti & Africa 70 – Zombie (1976)",
+"Tony Allen – Black Voices (1999)"
+],
+"artists": [
+"Tony Allen",
+"Jimi Tenor",
+"Lafayette Afro Rock Band"
+],
+"records": 2
+},
+{
+"id": "ethiojazz",
+"name": "Ethio-jazz",
+"year": 1969,
+"place": "Addis Ababa",
+"lane": "world",
+"g": "Funk, Soul & Jazz",
+"wiki": "Ethio-jazz",
+"about": "Mulatu Astatke, trained in London and Boston, combined Ethiopian modes with jazz and Latin rhythm. Rediscovered through the Éthiopiques series (from 1997) and Jim Jarmusch's Broken Flowers (2005).",
+"pioneers": [
+"Mulatu Astatke",
+"Mahmoud Ahmed",
+"Getatchew Mekurya"
+],
+"landmarks": [
+"Mulatu Astatke – Mulatu Of Ethiopia (1972)",
+"Mulatu Astatke & The Heliocentrics – Inspiration Information (2009)"
+],
+"artists": [
+"Mulatu Astatke",
+"The Heliocentrics"
+],
+"records": 7
+},
+{
+"id": "country",
+"name": "Country & rockabilly",
+"year": 1954,
+"place": "Memphis / Nashville",
+"lane": "rock",
+"g": "Rock & Pop",
+"wiki": "Rockabilly",
+"about": "Sun Records in Memphis fused country with R&B. Johnny Cash, Elvis Presley and Carl Perkins all started there; Lee Hazlewood later brought twang to orchestral pop.",
+"pioneers": [
+"Sam Phillips",
+"Elvis Presley",
+"Johnny Cash",
+"Carl Perkins"
+],
+"landmarks": [
+"Johnny Cash – At Folsom Prison (1968)",
+"Nancy Sinatra & Lee Hazlewood – Nancy & Lee (1968)"
+],
+"artists": [
+"Johnny Cash",
+"Conway Twitty",
+"Lee Hazlewood"
+],
+"records": 3
+},
+{
+"id": "rocknroll",
+"name": "Rock 'n' roll",
+"year": 1954,
+"place": "Memphis / Chicago",
+"lane": "rock",
+"g": "Rock & Pop",
+"wiki": "Rock and roll",
+"about": "R&B and country played to white teenagers: Chuck Berry at Chess, Little Richard, Elvis at Sun. It became the template for the guitar band.",
+"pioneers": [
+"Chuck Berry",
+"Little Richard",
+"Elvis Presley",
+"Buddy Holly"
+],
+"landmarks": [
+"Chuck Berry – Johnny B. Goode (1958)",
+"Little Richard – Tutti Frutti (1955)"
+],
+"artists": [],
+"records": 0
+},
+{
+"id": "skiffle",
+"name": "Skiffle",
+"year": 1956,
+"place": "London",
+"lane": "rock",
+"g": "Rock & Pop",
+"wiki": "Skiffle",
+"about": "A DIY British craze for American folk and blues on guitar, washboard and tea-chest bass, set off by Lonnie Donegan's \"Rock Island Line\". Thousands of teenagers formed groups, among them John Lennon's Quarrymen.",
+"pioneers": [
+"Lonnie Donegan",
+"The Quarrymen"
+],
+"landmarks": [
+"Lonnie Donegan – Rock Island Line (1956)"
+],
+"artists": [
+"Lonnie Donegan"
+],
+"records": 1
+},
+{
+"id": "folkrock",
+"name": "Folk & folk rock",
+"year": 1962,
+"place": "New York / Los Angeles",
+"lane": "rock",
+"g": "Rock & Pop",
+"wiki": "Folk rock",
+"about": "The Greenwich Village folk revival made the singer-songwriter; Bob Dylan going electric in 1965 and The Byrds' jangle made it folk rock. Its lyric ambition changed what pop songs could be about.",
+"pioneers": [
+"Bob Dylan",
+"Joan Baez",
+"The Byrds",
+"Simon & Garfunkel"
+],
+"landmarks": [
+"Bob Dylan – Highway 61 Revisited (1965)",
+"Simon & Garfunkel – Bridge Over Troubled Water (1970)"
+],
+"artists": [
+"Bob Dylan",
+"Simon & Garfunkel"
+],
+"records": 2
+},
+{
+"id": "beat",
+"name": "British beat & R&B",
+"year": 1963,
+"place": "Liverpool / London / Belfast",
+"lane": "rock",
+"g": "Rock & Pop",
+"wiki": "British Invasion",
+"about": "British bands playing American rock 'n' roll and blues, then sending it back across the Atlantic: the British Invasion of 1964.",
+"pioneers": [
+"The Beatles",
+"The Rolling Stones",
+"The Who",
+"Them"
+],
+"landmarks": [
+"The Beatles – Please Please Me (1963)",
+"The Rolling Stones – The Rolling Stones (1964)"
+],
+"artists": [
+"The Beatles",
+"The Rolling Stones",
+"The Who",
+"Them",
+"The Spencer Davis Group"
+],
+"records": 10
+},
+{
+"id": "psych",
+"name": "Psychedelic rock",
+"year": 1966,
+"place": "London / San Francisco / Los Angeles",
+"lane": "rock",
+"g": "Rock & Pop",
+"wiki": "Psychedelic rock",
+"about": "Studio experiment, tape loops, Indian modes and long improvisation. Revolver's \"Tomorrow Never Knows\", Pet Sounds, Pink Floyd's first album and the Velvet Underground's drone all arrive in 1966–67.",
+"pioneers": [
+"The Beatles",
+"The Beach Boys",
+"Pink Floyd",
+"The Doors",
+"The Velvet Underground"
+],
+"landmarks": [
+"The Beatles – Revolver (1966)",
+"The Beach Boys – Pet Sounds (1966)",
+"The Velvet Underground & Nico (1967)"
+],
+"artists": [
+"The Beatles",
+"The Beach Boys",
+"Pink Floyd",
+"The Doors",
+"The Velvet Underground",
+"Janis Joplin",
+"The Flaming Lips"
+],
+"records": 25
+},
+{
+"id": "hardrock",
+"name": "Blues rock & hard rock",
+"year": 1968,
+"place": "London / Sydney",
+"lane": "rock",
+"g": "Rock & Pop",
+"wiki": "Hard rock",
+"about": "The blues played louder: Led Zeppelin, Faces, AC/DC and Queen built stadium rock from Chicago blues riffs.",
+"pioneers": [
+"Led Zeppelin",
+"Faces",
+"AC/DC",
+"Queen"
+],
+"landmarks": [
+"Led Zeppelin – Led Zeppelin II (1969)",
+"Queen – A Night At The Opera (1975)"
+],
+"artists": [
+"Led Zeppelin",
+"AC/DC",
+"Queen",
+"Rod Stewart",
+"Ron Wood",
+"Meat Loaf",
+"Dire Straits"
+],
+"records": 11
+},
+{
+"id": "krautrock",
+"name": "Krautrock",
+"year": 1969,
+"place": "Düsseldorf / Cologne / Berlin",
+"lane": "rock",
+"g": "Rock & Pop",
+"wiki": "Krautrock",
+"about": "West German bands turned away from Anglo-American rock towards repetition, electronics and the \"motorik\" beat: Can, Neu!, Cluster, Tangerine Dream and Kraftwerk. Kraftwerk's machine music became the blueprint for synth-pop, electro and techno.",
+"pioneers": [
+"Kraftwerk",
+"Can",
+"Neu!",
+"Cluster",
+"Tangerine Dream"
+],
+"landmarks": [
+"Can – Tago Mago (1971)",
+"Kraftwerk – Autobahn (1974)",
+"Kraftwerk – Trans-Europe Express (1977)"
+],
+"artists": [
+"Kraftwerk",
+"Tangerine Dream"
+],
+"records": 2
+},
+{
+"id": "prog",
+"name": "Progressive & art rock",
+"year": 1969,
+"place": "London",
+"lane": "rock",
+"g": "Rock & Pop",
+"wiki": "Progressive rock",
+"about": "Long-form, conceptual rock with classical and jazz ambition. Pink Floyd's The Dark Side Of The Moon and Mike Oldfield's Tubular Bells (the first Virgin Records release) were its biggest sellers.",
+"pioneers": [
+"King Crimson",
+"Pink Floyd",
+"Yes",
+"Mike Oldfield"
+],
+"landmarks": [
+"Pink Floyd – The Dark Side Of The Moon (1973)",
+"Mike Oldfield – Tubular Bells (1973)"
+],
+"artists": [
+"Pink Floyd",
+"Mike Oldfield"
+],
+"records": 15
+},
+{
+"id": "glam",
+"name": "Glam & art pop",
+"year": 1971,
+"place": "London",
+"lane": "rock",
+"g": "Rock & Pop",
+"wiki": "Glam rock",
+"about": "Bowie's Ziggy Stardust and Roxy Music (with Brian Eno) made rock theatrical and self-aware, and pointed it towards electronics and Berlin.",
+"pioneers": [
+"David Bowie",
+"Roxy Music",
+"T. Rex"
+],
+"landmarks": [
+"David Bowie – The Rise And Fall Of Ziggy Stardust (1972)",
+"David Bowie – Low (1977)"
+],
+"artists": [
+"David Bowie"
+],
+"records": 3
+},
+{
+"id": "punk",
+"name": "Punk",
+"year": 1976,
+"place": "New York / London",
+"lane": "rock",
+"g": "Rock & Pop",
+"wiki": "Punk rock",
+"about": "Short, fast and amateur on purpose. The Ramones in New York, then the Sex Pistols and The Clash in London; its DIY labels and fanzines became the model for independent music.",
+"pioneers": [
+"Ramones",
+"Sex Pistols",
+"The Clash",
+"Blondie"
+],
+"landmarks": [
+"Sex Pistols – Never Mind The Bollocks (1977)",
+"The Clash – London Calling (1979)"
+],
+"artists": [
+"The Clash",
+"The Stranglers",
+"Blondie",
+"The Boomtown Rats",
+"The Jam",
+"Green Day"
+],
+"records": 6
+},
+{
+"id": "postpunk",
+"name": "Post-punk",
+"year": 1978,
+"place": "Manchester / London / New York",
+"lane": "rock",
+"g": "Rock & Pop",
+"wiki": "Post-punk",
+"about": "Punk's energy redirected into dub bass, funk rhythms, electronics and space. Joy Division, PiL and Talking Heads; their producers (Martin Hannett, Brian Eno) mattered as much as the bands.",
+"pioneers": [
+"Joy Division",
+"Public Image Ltd",
+"Talking Heads",
+"The Fall"
+],
+"landmarks": [
+"Joy Division – Unknown Pleasures (1979)",
+"Talking Heads – Remain In Light (1980)"
+],
+"artists": [
+"Joy Division",
+"The Pogues",
+"U2"
+],
+"records": 3
+},
+{
+"id": "synthpop",
+"name": "Synth-pop",
+"year": 1979,
+"place": "London / Basildon / Manchester",
+"lane": "rock",
+"g": "Rock & Pop",
+"wiki": "Synth-pop",
+"about": "Cheap synthesizers and drum machines made Kraftwerk's sound into pop. New Order's \"Blue Monday\" (1983), recorded after nights at New York's clubs, is the hinge between post-punk and dance music.",
+"pioneers": [
+"Gary Numan",
+"Depeche Mode",
+"Soft Cell",
+"New Order",
+"Yazoo"
+],
+"landmarks": [
+"Soft Cell – Tainted Love (1981)",
+"New Order – Blue Monday (1983)",
+"Depeche Mode – Violator (1990)"
+],
+"artists": [
+"Depeche Mode",
+"Soft Cell",
+"New Order",
+"Marsheaux",
+"Saint Etienne"
+],
+"records": 11
+},
+{
+"id": "usalt",
+"name": "Alternative rock",
+"year": 1983,
+"place": "Athens GA / Los Angeles / Seattle",
+"lane": "rock",
+"g": "Rock & Pop",
+"wiki": "Alternative rock",
+"about": "American college rock (R.E.M.), funk-punk (Red Hot Chili Peppers) and grunge (Nirvana's Nevermind, 1991, produced by Butch Vig of Garbage) became the mainstream of the 1990s.",
+"pioneers": [
+"R.E.M.",
+"Pixies",
+"Nirvana",
+"Red Hot Chili Peppers"
+],
+"landmarks": [
+"R.E.M. – Murmur (1983)",
+"Nirvana – Nevermind (1991)",
+"Radiohead – OK Computer (1997)"
+],
+"artists": [
+"R.E.M.",
+"Red Hot Chili Peppers",
+"Garbage",
+"Eels",
+"The Flaming Lips",
+"Alanis Morissette",
+"Radiohead",
+"Muse",
+"Sarah McLachlan",
+"Howie Beck"
+],
+"records": 15
+},
+{
+"id": "madchester",
+"name": "Madchester & indie-dance",
+"year": 1988,
+"place": "Manchester",
+"lane": "rock",
+"g": "Rock & Pop",
+"wiki": "Madchester",
+"about": "Indie guitar bands met acid house at the Haçienda: The Stone Roses, Happy Mondays and, from Scotland, Primal Scream, whose Screamadelica was remixed into a rave record by Andrew Weatherall.",
+"pioneers": [
+"The Stone Roses",
+"Happy Mondays",
+"Primal Scream",
+"Andrew Weatherall"
+],
+"landmarks": [
+"The Stone Roses – The Stone Roses (1989)",
+"Primal Scream – Screamadelica (1991)"
+],
+"artists": [
+"The Stone Roses",
+"Happy Mondays",
+"Primal Scream"
+],
+"records": 5
+},
+{
+"id": "britpop",
+"name": "Britpop",
+"year": 1994,
+"place": "London / Manchester",
+"lane": "rock",
+"g": "Rock & Pop",
+"wiki": "Britpop",
+"about": "A conscious return to 1960s British guitar pop (The Beatles, The Kinks, The Jam) and a reaction to grunge, led by Oasis and Blur.",
+"pioneers": [
+"Oasis",
+"Blur",
+"Pulp",
+"Paul Weller"
+],
+"landmarks": [
+"Oasis – Definitely Maybe (1994)",
+"The Verve – Urban Hymns (1997)"
+],
+"artists": [
+"Oasis",
+"Paul Weller",
+"Ocean Colour Scene",
+"Catatonia",
+"The Verve",
+"Manic Street Preachers",
+"Gomez"
+],
+"records": 16
+},
+{
+"id": "indie2000",
+"name": "Indie & garage-rock revival",
+"year": 2001,
+"place": "Detroit / New York / Glasgow",
+"lane": "rock",
+"g": "Rock & Pop",
+"wiki": "Garage rock revival",
+"about": "Stripped-back guitar bands after a decade of production: The White Stripes and The Strokes, then a wave of British indie.",
+"pioneers": [
+"The White Stripes",
+"The Strokes",
+"Arctic Monkeys"
+],
+"landmarks": [
+"The White Stripes – White Blood Cells (2001)"
+],
+"artists": [
+"The White Stripes",
+"The Fratellis",
+"Little Man Tate",
+"The Antlers",
+"Choir Of Young Believers",
+"AURORA"
+],
+"records": 7
+},
+{
+"id": "folktronica",
+"name": "Folktronica & indietronica",
+"year": 2001,
+"place": "London / Bergen",
+"lane": "rock",
+"g": "IDM & Electronica",
+"wiki": "Folktronica",
+"about": "Acoustic instruments, found sounds and laptop editing: Four Tet's Pause (2001) is the key record. In Norway, Erlend Øye and the \"Bergen wave\" made gentle electronic pop.",
+"pioneers": [
+"Four Tet",
+"Beth Orton",
+"Erlend Øye",
+"Caribou"
+],
+"landmarks": [
+"Four Tet – Pause (2001)",
+"Four Tet – Rounds (2003)"
+],
+"artists": [
+"Four Tet",
+"Kieran Hebden",
+"King Creosote",
+"Erlend Øye",
+"The Whitest Boy Alive",
+"Gold Panda",
+"William Tyler"
+],
+"records": 23
+},
+{
+"id": "nordic",
+"name": "Nordic electronic pop",
+"year": 2001,
+"place": "Bergen / Stockholm / Copenhagen",
+"lane": "rock",
+"g": "Trip-Hop & Downtempo",
+"wiki": null,
+"about": "Melancholy, melodic electronic pop from Scandinavia: Röyksopp's Melody A.M., The Knife, Annie, and later Trentemøller and Kiasmos.",
+"pioneers": [
+"Röyksopp",
+"The Knife",
+"Annie",
+"Trentemøller"
+],
+"landmarks": [
+"Röyksopp – Melody A.M. (2001)",
+"The Knife – Silent Shout (2006)"
+],
+"artists": [
+"Röyksopp",
+"The Knife",
+"Annie",
+"Trentemøller",
+"Kiasmos",
+"Loreen"
+],
+"records": 10
+},
+{
+"id": "hiphop",
+"name": "Hip-hop",
+"year": 1973,
+"place": "The Bronx",
+"lane": "hiphop",
+"g": "Hip-Hop & Turntablism",
+"wiki": "Hip hop music",
+"about": "DJ Kool Herc, a Jamaican immigrant, looped the drum breaks of funk records at Bronx block parties from 1973; Grandmaster Flash refined the technique and MCs rhymed over it. \"Rapper's Delight\" (1979), built on Chic's \"Good Times\", was the first hit.",
+"pioneers": [
+"DJ Kool Herc",
+"Grandmaster Flash",
+"Afrika Bambaataa",
+"Sugarhill Gang"
+],
+"landmarks": [
+"Sugarhill Gang – Rapper's Delight (1979)",
+"Grandmaster Flash – The Adventures Of Grandmaster Flash On The Wheels Of Steel (1981)"
+],
+"artists": [
+"Sugarhill Gang"
+],
+"records": 1
+},
+{
+"id": "electro",
+"name": "Electro",
+"year": 1982,
+"place": "New York / Detroit",
+"lane": "hiphop",
+"g": "Big Beat & Breaks",
+"wiki": "Electro (music)",
+"about": "Roland TR-808 drum machines, vocoders and Kraftwerk melodies: Afrika Bambaataa's \"Planet Rock\", produced by Arthur Baker, and Cybotron's \"Clear\" in Detroit. A common ancestor of hip-hop production, techno and breakbeat.",
+"pioneers": [
+"Afrika Bambaataa",
+"Arthur Baker",
+"Cybotron",
+"Mantronix"
+],
+"landmarks": [
+"Afrika Bambaataa & The Soulsonic Force – Planet Rock (1982)",
+"Cybotron – Clear (1983)"
+],
+"artists": [
+"Playgroup",
+"Alter Ego",
+"Greg Wilson"
+],
+"records": 4
+},
+{
+"id": "goldenage",
+"name": "Golden-age hip-hop",
+"year": 1986,
+"place": "New York / Los Angeles",
+"lane": "hiphop",
+"g": "Hip-Hop & Turntablism",
+"wiki": "Golden age hip hop",
+"about": "Sampler-driven production (the E-mu SP-1200, the Akai MPC) and inventive rhyming: Eric B. & Rakim, Public Enemy, De La Soul, A Tribe Called Quest, Pete Rock, and the Wu-Tang Clan.",
+"pioneers": [
+"Marley Marl",
+"Eric B. & Rakim",
+"De La Soul",
+"A Tribe Called Quest",
+"Pete Rock",
+"RZA"
+],
+"landmarks": [
+"De La Soul – 3 Feet High And Rising (1989)",
+"Pete Rock & CL Smooth – Mecca And The Soul Brother (1992)",
+"The Pharcyde – Bizarre Ride II The Pharcyde (1992)"
+],
+"artists": [
+"De La Soul",
+"The Pharcyde",
+"Pete Rock",
+"Beastie Boys",
+"Cypress Hill",
+"Marley Marl",
+"DJ Jazzy Jeff",
+"RZA",
+"Fugees",
+"Eminem",
+"InI",
+"Deda"
+],
+"records": 15
+},
+{
+"id": "turntablism",
+"name": "Turntablism",
+"year": 1989,
+"place": "London / San Francisco / Montréal",
+"lane": "hiphop",
+"g": "Hip-Hop & Turntablism",
+"wiki": "Turntablism",
+"about": "The DJ as instrumentalist: scratching and beat-juggling developed through the DMC championships and crews like the Invisibl Skratch Piklz. Cutmaster Swift, Kid Koala and Cut Chemist took it onto albums.",
+"pioneers": [
+"Grandmixer DST",
+"Invisibl Skratch Piklz",
+"Cutmaster Swift",
+"Kid Koala"
+],
+"landmarks": [
+"DJ Shadow & Cut Chemist – Brainfreeze (1999)",
+"Kid Koala – Carpal Tunnel Syndrome (2000)"
+],
+"artists": [
+"Kid Koala",
+"Cut Chemist",
+"Cutmaster Swift",
+"DJ Format",
+"DJ Yoda",
+"Kon & Amir",
+"Muro",
+"Bobbito",
+"Osymyso",
+"DJ Bootsie",
+"Mr. Thing"
+],
+"records": 19
+},
+{
+"id": "instrumental",
+"name": "Instrumental hip-hop & beats",
+"year": 1996,
+"place": "Davis CA / London",
+"lane": "hiphop",
+"g": "Trip-Hop & Downtempo",
+"wiki": "Instrumental hip hop",
+"about": "Hip-hop without the rapper. DJ Shadow's Endtroducing..... was built entirely from samples; in London, Ninja Tune and Mo' Wax turned the same idea into a label identity.",
+"pioneers": [
+"DJ Shadow",
+"Coldcut",
+"James Lavelle",
+"RJD2"
+],
+"landmarks": [
+"DJ Shadow – Endtroducing..... (1996)",
+"Amon Tobin – Bricolage (1997)",
+"RJD2 – Deadringer (2002)"
+],
+"artists": [
+"DJ Shadow",
+"RJD2",
+"Rjd2",
+"DJ Vadim",
+"DJ Food",
+"The Herbaliser",
+"The Herbaliser Band",
+"Coldcut",
+"Amon Tobin",
+"Mr. Scruff",
+"DJ Spinna",
+"Blue Boy",
+"Dobie"
+],
+"records": 28
+},
+{
+"id": "underground",
+"name": "Underground & alternative rap",
+"year": 1997,
+"place": "New York / Los Angeles / London",
+"lane": "hiphop",
+"g": "Hip-Hop & Turntablism",
+"wiki": "Underground hip hop",
+"about": "Independent labels such as Rawkus, Def Jux and Stones Throw kept sample-based, lyrical rap going outside the mainstream: MF Doom, El-P, Jurassic 5, and Roots Manuva in London.",
+"pioneers": [
+"MF Doom",
+"El-P",
+"Madlib",
+"Jurassic 5",
+"Roots Manuva"
+],
+"landmarks": [
+"Company Flow – Funcrusher Plus (1997)",
+"Madvillain – Madvillainy (2004)",
+"Roots Manuva – Brand New Second Hand (1999)"
+],
+"artists": [
+"MF Doom",
+"El-P",
+"EL-P",
+"Jurassic 5",
+"J-Live",
+"Zion I",
+"Kut Masta Kurt",
+"Masters Of Illusion",
+"Roots Manuva",
+"Abdominal"
+],
+"records": 10
+},
+{
+"id": "beatscene",
+"name": "LA beat scene",
+"year": 2006,
+"place": "Los Angeles",
+"lane": "hiphop",
+"g": "Hip-Hop & Turntablism",
+"wiki": "Low End Theory",
+"about": "J Dilla's Donuts (2006) and the Low End Theory club night inspired a wave of off-kilter, synth-heavy instrumental music, led by Flying Lotus and his Brainfeeder label.",
+"pioneers": [
+"J Dilla",
+"Madlib",
+"Flying Lotus",
+"Daedelus"
+],
+"landmarks": [
+"J Dilla – Donuts (2006)",
+"Flying Lotus – Los Angeles (2008)",
+"Flying Lotus – Cosmogramma (2010)"
+],
+"artists": [
+"J Dilla",
+"Jay Dee",
+"Flying Lotus",
+"Robot Koch"
+],
+"records": 8
+},
+{
+"id": "grime",
+"name": "Grime",
+"year": 2002,
+"place": "East London",
+"lane": "hiphop",
+"g": null,
+"wiki": "Grime music",
+"about": "MCs over stark 140 bpm beats, out of UK garage, pirate radio and dancehall. Dizzee Rascal's Boy In Da Corner (2003) brought it to the mainstream.",
+"pioneers": [
+"Wiley",
+"Dizzee Rascal",
+"Kano"
+],
+"landmarks": [
+"Dizzee Rascal – Boy In Da Corner (2003)"
+],
+"artists": [],
+"records": 0
+},
+{
+"id": "globalbass",
+"name": "Global bass",
+"year": 2004,
+"place": "London / Philadelphia / Kingston",
+"lane": "hiphop",
+"g": "Big Beat & Breaks",
+"wiki": "Global bass",
+"about": "Club music that mixes dancehall, baile funk, hip-hop and electro without borders, led by M.I.A. and Diplo, whose Major Lazer project built on Jamaican riddims.",
+"pioneers": [
+"M.I.A.",
+"Diplo",
+"Switch"
+],
+"landmarks": [
+"M.I.A. – Arular (2005)",
+"Major Lazer – Lean On (2015)"
+],
+"artists": [
+"M.I.A.",
+"Major Lazer"
+],
+"records": 2
+},
+{
+"id": "disco",
+"name": "Disco",
+"year": 1974,
+"place": "New York / Philadelphia / Munich",
+"lane": "club",
+"g": "House & Disco",
+"wiki": "Disco",
+"about": "Philadelphia soul strings, Latin percussion and a four-on-the-floor kick, played for gay, Black and Latino dancers in New York lofts. Giorgio Moroder's fully synthesised \"I Feel Love\" (1977) pointed straight at house and techno.",
+"pioneers": [
+"David Mancuso",
+"Giorgio Moroder",
+"Chic",
+"Walter Gibbons",
+"Donna Summer"
+],
+"landmarks": [
+"Van McCoy – The Hustle (1975)",
+"Donna Summer – I Feel Love (1977)",
+"Chic – Good Times (1979)"
+],
+"artists": [
+"Donna Summer",
+"Bee Gees",
+"Van McCoy & The Soul City Symphony",
+"Black Devil",
+"Walter Gibbons",
+"Danny Krivit",
+"John Morales",
+"Bob Blank",
+"Jerome Derradji",
+"Studio 54",
+"Brooklyn Express"
+],
+"records": 12
+},
+{
+"id": "postdisco",
+"name": "Post-disco & dance-pop",
+"year": 1979,
+"place": "Los Angeles / New York",
+"lane": "club",
+"g": "Rock & Pop",
+"wiki": "Post-disco",
+"about": "After the 1979 backlash, disco survived as leaner, synth-driven boogie and as the dance-pop of Michael Jackson's Off The Wall and Thriller, and Madonna's early records.",
+"pioneers": [
+"Quincy Jones",
+"Michael Jackson",
+"Madonna",
+"Nile Rodgers"
+],
+"landmarks": [
+"Michael Jackson – Off The Wall (1979)",
+"Michael Jackson – Thriller (1982)",
+"Madonna – Madonna (1983)"
+],
+"artists": [
+"Michael Jackson",
+"Madonna",
+"Ray Parker Jr."
+],
+"records": 4
+},
+{
+"id": "chicagohouse",
+"name": "Chicago house",
+"year": 1984,
+"place": "Chicago",
+"lane": "club",
+"g": "House & Disco",
+"wiki": "Chicago house",
+"about": "Named after Frankie Knuckles's club The Warehouse. DJs re-edited disco on reel-to-reel and then made their own tracks on cheap drum machines; Jesse Saunders's \"On And On\" (1984) is often called the first house record.",
+"pioneers": [
+"Frankie Knuckles",
+"Ron Hardy",
+"Jesse Saunders",
+"Marshall Jefferson"
+],
+"landmarks": [
+"Jesse Saunders – On And On (1984)",
+"Marshall Jefferson – Move Your Body (1986)"
+],
+"artists": [],
+"records": 0
+},
+{
+"id": "acid",
+"name": "Acid house",
+"year": 1987,
+"place": "Chicago / Manchester / London",
+"lane": "club",
+"g": "House & Disco",
+"wiki": "Acid house",
+"about": "The squelch of the Roland TB-303 bass machine, first on Phuture's \"Acid Tracks\". In Britain it became the 1988 \"Second Summer of Love\", with A Guy Called Gerald's \"Voodoo Ray\" from Manchester.",
+"pioneers": [
+"Phuture",
+"DJ Pierre",
+"A Guy Called Gerald"
+],
+"landmarks": [
+"Phuture – Acid Tracks (1987)",
+"A Guy Called Gerald – Voodoo Ray (1988)"
+],
+"artists": [
+"A Guy Called Gerald",
+"Luke Vibert"
+],
+"records": 6
+},
+{
+"id": "garage",
+"name": "Garage & New York house",
+"year": 1985,
+"place": "New York / New Jersey",
+"lane": "club",
+"g": "House & Disco",
+"wiki": "Garage house",
+"about": "Named after Larry Levan's Paradise Garage: soulful, gospel-voiced house. Masters At Work brought in Latin and jazz (Nuyorican Soul, 1997).",
+"pioneers": [
+"Larry Levan",
+"Masters At Work",
+"Kerri Chandler",
+"Todd Terry"
+],
+"landmarks": [
+"Masters At Work – Nuyorican Soul (1997)"
+],
+"artists": [
+"Masters At Work",
+"Louie Vega",
+"Kerri Chandler",
+"Frankie Feliciano",
+"DJ Spinna",
+"Roger Sanchez",
+"Joey Negro",
+"Nick Holder",
+"Louise Clare Marshall",
+"Silicone Soul"
+],
+"records": 15
+},
+{
+"id": "detroit",
+"name": "Detroit techno",
+"year": 1985,
+"place": "Detroit",
+"lane": "club",
+"g": "Techno & Minimal",
+"wiki": "Detroit techno",
+"about": "The Belleville Three (Juan Atkins, Derrick May, Kevin Saunderson) took Kraftwerk, electro and Chicago house to a futurist extreme. Carl Craig and Underground Resistance led the second wave.",
+"pioneers": [
+"Juan Atkins",
+"Derrick May",
+"Kevin Saunderson",
+"Carl Craig"
+],
+"landmarks": [
+"Model 500 – No UFO's (1985)",
+"Rhythim Is Rhythim – Strings Of Life (1987)",
+"Carl Craig – More Songs About Food And Revolutionary Art (1997)"
+],
+"artists": [
+"Carl Craig",
+"Kelli Hand",
+"Sean Deason"
+],
+"records": 3
+},
+{
+"id": "ebm",
+"name": "Industrial & EBM",
+"year": 1981,
+"place": "Sheffield / Düsseldorf / Brussels",
+"lane": "club",
+"g": "Techno & Minimal",
+"wiki": "Electronic body music",
+"about": "Throbbing Gristle's industrial noise, DAF's sequenced punk and Front 242's \"electronic body music\". Its hard, machine-driven sound fed European techno.",
+"pioneers": [
+"Throbbing Gristle",
+"DAF",
+"Front 242",
+"Cabaret Voltaire"
+],
+"landmarks": [
+"DAF – Der Mussolini (1981)",
+"Front 242 – Headhunter (1988)"
+],
+"artists": [],
+"records": 0
+},
+{
+"id": "rave",
+"name": "UK rave & hardcore",
+"year": 1989,
+"place": "London / Essex / Sheffield",
+"lane": "club",
+"g": "Big Beat & Breaks",
+"wiki": "Breakbeat hardcore",
+"about": "Acid house moved into fields and warehouses; producers sped up hip-hop breaks under rave synths. Sheffield's Warp released \"bleep\" techno (LFO, 1990). The Prodigy were its biggest act.",
+"pioneers": [
+"The Prodigy",
+"LFO",
+"Shut Up And Dance",
+"Orbital"
+],
+"landmarks": [
+"LFO – LFO (1990)",
+"Orbital – Chime (1990)",
+"The Prodigy – Experience (1992)"
+],
+"artists": [
+"The Prodigy",
+"Orbital",
+"Moby",
+"Gez Varley",
+"Xpansions"
+],
+"records": 17
+},
+{
+"id": "proghouse",
+"name": "Progressive house & UK techno",
+"year": 1992,
+"place": "London / Brighton",
+"lane": "club",
+"g": "IDM & Electronica",
+"wiki": "Progressive house",
+"about": "Longer, more atmospheric house and techno for UK clubs and the album format: Leftfield, Underworld, BT and Sasha in the 90s; James Holden's Border Community refined it in the 2000s.",
+"pioneers": [
+"Leftfield",
+"Underworld",
+"Sasha",
+"BT",
+"James Holden"
+],
+"landmarks": [
+"Leftfield – Leftism (1995)",
+"Underworld – Dubnobasswithmyheadman (1994)",
+"James Holden – The Idiots Are Winning (2006)"
+],
+"artists": [
+"Leftfield",
+"Underworld",
+"BT",
+"Hybrid",
+"Robert Miles",
+"Faithless",
+"X-Press 2",
+"Layo & Bushwacka!",
+"Lionrock",
+"Timo Maas",
+"James Holden",
+"Nathan Fake",
+"Luke Abbott",
+"Gui Boratto",
+"Camilo Tirado",
+"The Animal Spirits"
+],
+"records": 57
+},
+{
+"id": "techno90",
+"name": "Techno & minimal",
+"year": 1993,
+"place": "Berlin / Windsor ON / Stockholm",
+"lane": "club",
+"g": "Techno & Minimal",
+"wiki": "Minimal techno",
+"about": "After the Wall fell, Berlin (Tresor, Basic Channel's dub techno) and Richie Hawtin's Plastikman stripped techno to its essentials. Drumcode in Stockholm and labels across Europe followed.",
+"pioneers": [
+"Basic Channel",
+"Richie Hawtin",
+"Robert Hood",
+"Jeff Mills",
+"Adam Beyer"
+],
+"landmarks": [
+"Plastikman – Sheet One (1993)",
+"Robert Hood – Minimal Nation (1994)",
+"Basic Channel – BCD (1995)"
+],
+"artists": [
+"Richie Hawtin",
+"Plastikman",
+"Dave Clarke",
+"Laurent Garnier",
+"Adam Beyer",
+"Marco Carola",
+"Heidi"
+],
+"records": 9
+},
+{
+"id": "frenchtouch",
+"name": "French touch",
+"year": 1996,
+"place": "Paris / Versailles",
+"lane": "club",
+"g": "House & Disco",
+"wiki": "French house",
+"about": "Filtered disco loops, compressed and phased: Daft Punk's Homework, Thomas Bangalter's Roulé label, Stardust's \"Music Sounds Better With You\" and Alan Braxe.",
+"pioneers": [
+"Daft Punk",
+"Thomas Bangalter",
+"Alan Braxe",
+"Cassius",
+"Dimitri From Paris"
+],
+"landmarks": [
+"Daft Punk – Homework (1997)",
+"Stardust – Music Sounds Better With You (1998)",
+"Daft Punk – Discovery (2001)"
+],
+"artists": [
+"Daft Punk",
+"Stardust",
+"Alan Braxe",
+"Fred Falke",
+"Benjamin Diamond",
+"Dimitri From Paris",
+"The Supermen Lovers",
+"DJ Deep"
+],
+"records": 15
+},
+{
+"id": "techhouse",
+"name": "Berlin & Cologne electronic",
+"year": 2000,
+"place": "Berlin / Cologne",
+"lane": "club",
+"g": "Techno & Minimal",
+"wiki": "Microhouse",
+"about": "Minimal house and \"microhouse\" from Kompakt in Cologne; Get Physical, BPitch Control and Monkeytown in Berlin. Booka Shade, M.A.N.D.Y. and Modeselektor made it melodic and big-room.",
+"pioneers": [
+"Wolfgang Voigt",
+"Ellen Allien",
+"Booka Shade",
+"Modeselektor",
+"Apparat"
+],
+"landmarks": [
+"M.A.N.D.Y. vs. Booka Shade – Body Language (2005)",
+"Moderat – Moderat (2009)"
+],
+"artists": [
+"Booka Shade",
+"M.A.N.D.Y.",
+"DJ T.",
+"Minilogue",
+"Swayzak",
+"Mathew Jonson",
+"Cobblestone Jazz",
+"Matthew Dear",
+"Damian Lazarus",
+"Henrik Schwarz",
+"Moderat",
+"Apparat",
+"Modeselektor",
+"Siriusmo",
+"Harry Axt",
+"Kate Wax"
+],
+"records": 25
+},
+{
+"id": "electroclash",
+"name": "Electroclash & dance-punk",
+"year": 2001,
+"place": "Munich / New York / Glasgow",
+"lane": "club",
+"g": "House & Disco",
+"wiki": "Electroclash",
+"about": "Early-80s synth-pop and electro revived with punk attitude: Miss Kittin & The Hacker, Fischerspooner, and DFA's dance-punk (LCD Soundsystem). Soulwax's 2 Many DJ's mash-ups belong to the same moment.",
+"pioneers": [
+"Miss Kittin & The Hacker",
+"Fischerspooner",
+"LCD Soundsystem",
+"Soulwax"
+],
+"landmarks": [
+"Miss Kittin & The Hacker – First Album (2001)",
+"2 Many DJ's – As Heard On Radio Soulwax Pt. 2 (2002)",
+"LCD Soundsystem – Sound Of Silver (2007)"
+],
+"artists": [
+"Miss Kittin",
+"Fischerspooner",
+"LCD Soundsystem",
+"Juan MacLean",
+"Soulwax",
+"2 Many DJ's",
+"Erol Alkan",
+"Optimo",
+"Hot Chip",
+"Rex The Dog",
+"Mylo",
+"Vitalic",
+"Ewan Pearson",
+"Tocadisco",
+"Black Devil"
+],
+"records": 26
+},
+{
+"id": "nudisco",
+"name": "Nu-disco & re-edits",
+"year": 2005,
+"place": "Oslo / London",
+"lane": "club",
+"g": "House & Disco",
+"wiki": "Nu-disco",
+"about": "Slow, cosmic, analogue disco from Norway (Lindstrøm, Prins Thomas, Todd Terje) and a culture of DJ re-edits of old disco and funk records.",
+"pioneers": [
+"Lindstrøm",
+"Prins Thomas",
+"Todd Terje",
+"Greg Wilson"
+],
+"landmarks": [
+"Todd Terje – Inspector Norse (2012)",
+"Todd Terje – It's Album Time (2014)"
+],
+"artists": [
+"Todd Terje",
+"Mako",
+"Mr. Bristow",
+"Prosper",
+"Badboe"
+],
+"records": 6
+},
+{
+"id": "jungle",
+"name": "Jungle",
+"year": 1992,
+"place": "London",
+"lane": "bass",
+"g": "Drum & Bass and Dubstep",
+"wiki": "Jungle music",
+"about": "Breakbeat hardcore at 160+ bpm, chopping the Amen break over reggae sub-bass and ragga samples, born on London pirate radio.",
+"pioneers": [
+"4 Hero",
+"Shy FX",
+"Goldie",
+"Rebel MC"
+],
+"landmarks": [
+"Shy FX & UK Apachi – Original Nuttah (1994)",
+"Goldie – Timeless (1995)"
+],
+"artists": [
+"Shy FX",
+"T Power",
+"4 Hero"
+],
+"records": 2
+},
+{
+"id": "dnb",
+"name": "Drum & bass",
+"year": 1995,
+"place": "London / Bristol",
+"lane": "bass",
+"g": "Drum & Bass and Dubstep",
+"wiki": "Drum and bass",
+"about": "Jungle refined: LTJ Bukem's atmospheric \"intelligent\" sound, Roni Size's Mercury-winning New Forms, Andy C's RAM and the liquid funk of Hospital Records.",
+"pioneers": [
+"LTJ Bukem",
+"Roni Size",
+"Andy C",
+"Goldie"
+],
+"landmarks": [
+"LTJ Bukem – Logical Progression (1996)",
+"Roni Size & Reprazent – New Forms (1997)",
+"High Contrast – True Colours (2002)"
+],
+"artists": [
+"LTJ Bukem",
+"Andy C",
+"DJ Marky",
+"High Contrast",
+"London Elektricity",
+"Cyantific",
+"Nu:Tone",
+"John B",
+"Kosheen",
+"DYL"
+],
+"records": 13
+},
+{
+"id": "bigbeat",
+"name": "Big beat",
+"year": 1995,
+"place": "Brighton / Manchester / London",
+"lane": "bass",
+"g": "Big Beat & Breaks",
+"wiki": "Big beat",
+"about": "Hip-hop breaks, acid lines and rock attitude at rave volume. The Chemical Brothers' Heavenly Social nights and Skint Records in Brighton (Fatboy Slim) defined it.",
+"pioneers": [
+"The Chemical Brothers",
+"Fatboy Slim",
+"Propellerheads",
+"The Prodigy"
+],
+"landmarks": [
+"The Chemical Brothers – Exit Planet Dust (1995)",
+"Fatboy Slim – You've Come A Long Way, Baby (1998)",
+"Propellerheads – Decksandrumsandrockandroll (1998)"
+],
+"artists": [
+"The Chemical Brothers",
+"Fatboy Slim",
+"Propellerheads",
+"Bentley Rhythm Ace",
+"Lo-Fidelity Allstars",
+"Freestylers",
+"Mint Royale",
+"Midfield General",
+"The Crystal Method",
+"Death In Vegas"
+],
+"records": 50
+},
+{
+"id": "breaks",
+"name": "Nu-skool breaks",
+"year": 1998,
+"place": "London",
+"lane": "bass",
+"g": "Big Beat & Breaks",
+"wiki": "Nu skool breaks",
+"about": "Big beat's energy with tougher, electro-influenced breakbeats and bass: Plump DJs, Stanton Warriors, Freq Nasty, Evil Nine.",
+"pioneers": [
+"Plump DJs",
+"Stanton Warriors",
+"Freq Nasty",
+"Adam Freeland"
+],
+"landmarks": [
+"Plump DJs – Eargasm (2003)",
+"Stanton Warriors – The Stanton Sessions (2001)"
+],
+"artists": [
+"Plump DJs",
+"Stanton Warriors",
+"Freq Nasty",
+"Evil Nine",
+"Elite Force",
+"Meat Katie",
+"Soul Of Man",
+"Phantom Beats"
+],
+"records": 17
+},
+{
+"id": "ukg",
+"name": "UK garage",
+"year": 1997,
+"place": "London",
+"lane": "bass",
+"g": "Drum & Bass and Dubstep",
+"wiki": "UK garage",
+"about": "New York garage house sped up and syncopated into \"2-step\", with MCs and R&B vocals. Its darker instrumental B-sides became dubstep and grime.",
+"pioneers": [
+"Todd Edwards",
+"MJ Cole",
+"El-B",
+"Artful Dodger"
+],
+"landmarks": [
+"MJ Cole – Sincere (1998)"
+],
+"artists": [],
+"records": 0
+},
+{
+"id": "dubstep",
+"name": "Dubstep",
+"year": 2003,
+"place": "Croydon / South London",
+"lane": "bass",
+"g": "Drum & Bass and Dubstep",
+"wiki": "Dubstep",
+"about": "Half-step rhythms, sub-bass and space, from the Big Apple record shop in Croydon and the FWD>> night. Kode9's Hyperdub released Burial's haunted Untrue (2007); Skream and Benga took it to the charts.",
+"pioneers": [
+"Skream",
+"Benga",
+"Mala",
+"Kode9",
+"Burial"
+],
+"landmarks": [
+"Skream – Midnight Request Line (2005)",
+"Burial – Untrue (2007)"
+],
+"artists": [
+"Skream",
+"Kode9",
+"Burial",
+"DJ Hatcha",
+"Youngsta",
+"Zomby",
+"Ramadanman",
+"Martyn"
+],
+"records": 12
+},
+{
+"id": "ambienthouse",
+"name": "Ambient house & chill-out",
+"year": 1989,
+"place": "London",
+"lane": "listen",
+"g": "Ambient & Experimental",
+"wiki": "Ambient house",
+"about": "The \"chill-out room\" at raves: The Orb and The KLF slowed house to a drift, sampling Steve Reich and Pink Floyd. The Future Sound Of London, Global Communication and Biosphere took it further.",
+"pioneers": [
+"The Orb",
+"The KLF",
+"The Future Sound Of London",
+"Global Communication"
+],
+"landmarks": [
+"The Orb – Adventures Beyond The Ultraworld (1991)",
+"Global Communication – 76:14 (1994)",
+"Biosphere – Substrata (1997)"
+],
+"artists": [
+"The Future Sound Of London",
+"The Higher Intelligence Agency",
+"Biosphere",
+"Tom Middleton",
+"Lemon Jelly",
+"Fred Deakin"
+],
+"records": 22
+},
+{
+"id": "psy",
+"name": "Goa, psytrance & psychill",
+"year": 1990,
+"place": "Goa / London",
+"lane": "listen",
+"g": "Ambient & Experimental",
+"wiki": "Psybient",
+"about": "Trance born at beach parties in Goa, developed in London. Simon Posford (Hallucinogen) and Raja Ram's Shpongle took it into downtempo \"psychill\".",
+"pioneers": [
+"Goa Gil",
+"Hallucinogen",
+"Shpongle",
+"Ott"
+],
+"landmarks": [
+"Hallucinogen – Twisted (1995)",
+"Shpongle – Are You Shpongled? (1998)"
+],
+"artists": [
+"Hallucinogen",
+"Shpongle",
+"Ott"
+],
+"records": 4
+},
+{
+"id": "idm",
+"name": "IDM & Warp electronica",
+"year": 1992,
+"place": "Sheffield / Cornwall / Rotherham",
+"lane": "listen",
+"g": "IDM & Electronica",
+"wiki": "Intelligent dance music",
+"about": "Warp's Artificial Intelligence compilation (1992) framed electronic music for the home rather than the club. Aphex Twin, Autechre and Boards Of Canada made it the most experimental strand of 90s pop culture.",
+"pioneers": [
+"Aphex Twin",
+"Autechre",
+"Boards Of Canada",
+"Squarepusher"
+],
+"landmarks": [
+"Aphex Twin – Selected Ambient Works 85–92 (1992)",
+"Autechre – Amber (1994)",
+"Boards Of Canada – Music Has The Right To Children (1998)"
+],
+"artists": [
+"Aphex Twin",
+"Autechre",
+"Boards Of Canada",
+"Funkstörung",
+"Luke Vibert",
+"Two Lone Swordsmen",
+"L'usine",
+"Solvent",
+"Jimmy Edgar",
+"Oneohtrix Point Never",
+"Aardvarck",
+"Murcof",
+"Dub Tractor"
+],
+"records": 37
+},
+{
+"id": "triphop",
+"name": "Trip-hop",
+"year": 1991,
+"place": "Bristol / London",
+"lane": "listen",
+"g": "Trip-Hop & Downtempo",
+"wiki": "Trip hop",
+"about": "Slow hip-hop beats, dub bass and cinematic samples. Massive Attack's Blue Lines came out of Bristol's Wild Bunch sound system; Mixmag coined \"trip-hop\" in 1994 for James Lavelle's Mo' Wax label.",
+"pioneers": [
+"Massive Attack",
+"Portishead",
+"Tricky",
+"James Lavelle"
+],
+"landmarks": [
+"Massive Attack – Blue Lines (1991)",
+"Portishead – Dummy (1994)",
+"UNKLE – Psyence Fiction (1998)"
+],
+"artists": [
+"Massive Attack",
+"Portishead",
+"UNKLE",
+"James Lavelle",
+"Lamb",
+"Olive",
+"Mono",
+"Red Snapper",
+"Bomb The Bass",
+"Rae & Christian"
+],
+"records": 26
+},
+{
+"id": "downtempo",
+"name": "Downtempo & lounge",
+"year": 1997,
+"place": "Vienna / Paris / Washington DC / London",
+"lane": "listen",
+"g": "Trip-Hop & Downtempo",
+"wiki": "Downtempo",
+"about": "Trip-hop's smoother, jazzier cousin: Kruder & Dorfmeister's K&D Sessions from Vienna, AIR's Moon Safari from Versailles, Thievery Corporation in Washington and Zero 7 in London.",
+"pioneers": [
+"Kruder & Dorfmeister",
+"AIR",
+"Thievery Corporation",
+"Zero 7"
+],
+"landmarks": [
+"AIR – Moon Safari (1998)",
+"Kruder & Dorfmeister – The K&D Sessions (1998)",
+"Zero 7 – Simple Things (2001)"
+],
+"artists": [
+"Kruder & Dorfmeister",
+"Tosca",
+"Peace Orchestra",
+"AIR",
+"Thievery Corporation",
+"Zero 7",
+"Nightmares On Wax",
+"Boozoo Bajou",
+"Bonobo",
+"Minus 8",
+"Quiet Village",
+"Groove Armada",
+"Beth Hirsch",
+"Moby"
+],
+"records": 40
+},
+{
+"id": "melodic",
+"name": "Melodic electronica",
+"year": 2009,
+"place": "London / Berlin",
+"lane": "listen",
+"g": "IDM & Electronica",
+"wiki": "Electronica",
+"about": "Album-length electronic music that sits between techno, ambient and post-classical: Jon Hopkins's Immunity, Bonobo, Rival Consoles, Max Cooper and Floating Points.",
+"pioneers": [
+"Jon Hopkins",
+"Bonobo",
+"Floating Points",
+"Max Cooper"
+],
+"landmarks": [
+"Jon Hopkins – Immunity (2013)",
+"Bonobo – Migration (2017)",
+"Floating Points – Crush (2019)"
+],
+"artists": [
+"Jon Hopkins",
+"Rival Consoles",
+"Max Cooper",
+"Rob Clouth",
+"Kelly Lee Owens",
+"Fred again..",
+"Tomora",
+"Purity Ring",
+"Bicep",
+"Floating Points"
+],
+"records": 28
+}
+],
+"links": [
+{
+"source": "romantic",
+"target": "impressionism",
+"note": "Debussy and Satie reacted against Wagner's heavy Romanticism"
+},
+{
+"source": "romantic",
+"target": "filmscore",
+"note": "Early Hollywood scores were written in a late-Romantic, Wagnerian idiom"
+},
+{
+"source": "romantic",
+"target": "postclassical",
+"note": "Felt-piano writing echoes Chopin; Ólafur Arnalds reworked him in The Chopin Project"
+},
+{
+"source": "impressionism",
+"target": "ambient",
+"note": "Satie's \"furniture music\" (1917) is the earliest statement of the ambient idea"
+},
+{
+"source": "impressionism",
+"target": "cool",
+"note": "Bill Evans brought Debussy and Ravel's harmony into Kind Of Blue"
+},
+{
+"source": "concrete",
+"target": "synth",
+"note": "Tape studios led to electronic studios and the synthesizer"
+},
+{
+"source": "concrete",
+"target": "minimalism",
+"note": "Steve Reich's first phase pieces were tape loops"
+},
+{
+"source": "concrete",
+"target": "hiphop",
+"note": "Sampling is musique concrète with a drum machine"
+},
+{
+"source": "concrete",
+"target": "psych",
+"note": "Tape loops in \"Tomorrow Never Knows\" (1966)"
+},
+{
+"source": "synth",
+"target": "synthalbum",
+"note": "Affordable synths and sequencers made the synthesizer album possible"
+},
+{
+"source": "synth",
+"target": "krautrock",
+"note": "Kraftwerk and Tangerine Dream adopted the Moog and the sequencer"
+},
+{
+"source": "minimalism",
+"target": "ambient",
+"note": "Eno built Discreet Music on Reich-style tape systems"
+},
+{
+"source": "minimalism",
+"target": "postclassical",
+"note": "Reich, Glass and Pärt are the grammar of post-classical writing"
+},
+{
+"source": "minimalism",
+"target": "ambienthouse",
+"note": "\"Little Fluffy Clouds\" (The Orb, 1990) samples Reich's Electric Counterpoint"
+},
+{
+"source": "minimalism",
+"target": "techno90",
+"note": "Repetition and gradual change: minimal techno shares minimalism's method"
+},
+{
+"source": "minimalism",
+"target": "krautrock",
+"note": "Krautrock's motorik repetition parallels minimalist pulse"
+},
+{
+"source": "cool",
+"target": "ambient",
+"note": "Eno cited the space in Miles Davis's \"He Loved Him Madly\" as a model"
+},
+{
+"source": "synthalbum",
+"target": "synthscore",
+"note": "Tangerine Dream and Vangelis moved straight into film"
+},
+{
+"source": "synthalbum",
+"target": "ambienthouse",
+"note": "Chill-out rooms played Jarre, Tangerine Dream and Vangelis"
+},
+{
+"source": "filmscore",
+"target": "synthscore",
+"note": "Directors swapped the orchestra for the synthesizer"
+},
+{
+"source": "filmscore",
+"target": "triphop",
+"note": "John Barry-style strings and spy-film samples: Portishead, Propellerheads"
+},
+{
+"source": "ambient",
+"target": "ambienthouse",
+"note": "The Orb and The KLF merged Eno's ambient with house"
+},
+{
+"source": "ambient",
+"target": "postclassical",
+"note": "Eno's ambient is the direct ancestor of Frahm and Arnalds"
+},
+{
+"source": "ambient",
+"target": "idm",
+"note": "Selected Ambient Works: ambient made with techno tools"
+},
+{
+"source": "postclassical",
+"target": "melodic",
+"note": "Jon Hopkins, Kiasmos and Rival Consoles cross between the two"
+},
+{
+"source": "ragtime",
+"target": "earlyjazz",
+"note": "Ragtime's syncopation fed directly into early jazz"
+},
+{
+"source": "blues",
+"target": "earlyjazz",
+"note": "Blues tonality and form are at the heart of jazz"
+},
+{
+"source": "earlyjazz",
+"target": "bebop",
+"note": "Bebop grew out of swing-era jam sessions"
+},
+{
+"source": "earlyjazz",
+"target": "rnb",
+"note": "Jump blues came out of small swing bands"
+},
+{
+"source": "bebop",
+"target": "cool",
+"note": "Cool jazz was a reaction to bebop's heat"
+},
+{
+"source": "bebop",
+"target": "afrocuban",
+"note": "Dizzy Gillespie hired Chano Pozo in 1947: \"Manteca\""
+},
+{
+"source": "cool",
+"target": "spiritual",
+"note": "Coltrane went from Kind Of Blue to A Love Supreme"
+},
+{
+"source": "cool",
+"target": "bossa",
+"note": "Cool-jazz harmony shaped bossa nova; Getz/Gilberto completed the circle"
+},
+{
+"source": "spiritual",
+"target": "fusion",
+"note": "Modal, open-ended playing went electric"
+},
+{
+"source": "spiritual",
+"target": "beatscene",
+"note": "Alice Coltrane was Flying Lotus's great-aunt; Brainfeeder's jazz roots"
+},
+{
+"source": "spiritual",
+"target": "nujazz",
+"note": "DJs rediscovered spiritual jazz in the 1990s"
+},
+{
+"source": "fusion",
+"target": "acidjazz",
+"note": "Rare-groove DJs played 70s jazz-funk to dancers"
+},
+{
+"source": "fusion",
+"target": "goldenage",
+"note": "Roy Ayers and Herbie Hancock are among hip-hop's most sampled sources"
+},
+{
+"source": "acidjazz",
+"target": "nujazz",
+"note": "Talkin' Loud signed 4 Hero; acid jazz went electronic"
+},
+{
+"source": "acidjazz",
+"target": "triphop",
+"note": "Mo' Wax began in the acid-jazz scene"
+},
+{
+"source": "nujazz",
+"target": "downtempo",
+"note": "Compost, K7 and Sonar Kollektiv shared artists with downtempo"
+},
+{
+"source": "blues",
+"target": "chicagoblues",
+"note": "The Great Migration took the Delta blues north, where it was electrified"
+},
+{
+"source": "blues",
+"target": "rnb",
+"note": "Country blues was urbanised into jump blues and R&B"
+},
+{
+"source": "chicagoblues",
+"target": "beat",
+"note": "The Rolling Stones named themselves after a Muddy Waters song"
+},
+{
+"source": "chicagoblues",
+"target": "hardrock",
+"note": "Led Zeppelin's riffs came from Willie Dixon and Howlin' Wolf"
+},
+{
+"source": "rnb",
+"target": "rocknroll",
+"note": "Rock 'n' roll was R&B sold to a wider audience"
+},
+{
+"source": "rnb",
+"target": "soulmusic",
+"note": "Ray Charles added gospel to R&B"
+},
+{
+"source": "rnb",
+"target": "ska",
+"note": "Jamaican musicians reworked American R&B heard on radio from New Orleans and Miami"
+},
+{
+"source": "soulmusic",
+"target": "funk",
+"note": "James Brown stripped soul to rhythm"
+},
+{
+"source": "soulmusic",
+"target": "northern",
+"note": "Northern soul DJs collected rare 1960s Motown-style singles"
+},
+{
+"source": "soulmusic",
+"target": "phillysoul",
+"note": "Gamble & Huff orchestrated soul"
+},
+{
+"source": "soulmusic",
+"target": "reggae",
+"note": "Jamaican singers modelled themselves on Curtis Mayfield and The Impressions"
+},
+{
+"source": "funk",
+"target": "hiphop",
+"note": "Kool Herc looped funk breaks; \"Funky Drummer\" is one of the most sampled breaks"
+},
+{
+"source": "funk",
+"target": "disco",
+"note": "Disco took funk's rhythm section and straightened the beat"
+},
+{
+"source": "funk",
+"target": "afrobeat",
+"note": "Fela heard James Brown and rebuilt Afrobeat around funk"
+},
+{
+"source": "funk",
+"target": "fusion",
+"note": "Herbie Hancock and Miles Davis went electric and funky"
+},
+{
+"source": "funk",
+"target": "funkrevival",
+"note": "Deep funk DJs dug for obscure 45s"
+},
+{
+"source": "funk",
+"target": "bigbeat",
+"note": "Big beat chopped funk breaks to rave tempo"
+},
+{
+"source": "phillysoul",
+"target": "disco",
+"note": "MFSB's strings and hi-hats are one of disco's two parents"
+},
+{
+"source": "northern",
+"target": "acidjazz",
+"note": "All-night DJ culture and record digging led to rare groove"
+},
+{
+"source": "northern",
+"target": "synthpop",
+"note": "Soft Cell's \"Tainted Love\" was a northern soul cover"
+},
+{
+"source": "funkrevival",
+"target": "nujazz",
+"note": "Shared labels and DJs (Tru Thoughts, Freestyle)"
+},
+{
+"source": "afrocuban",
+"target": "bossa",
+"note": "Shared Afro-Latin rhythm and jazz harmony"
+},
+{
+"source": "afrocuban",
+"target": "garage",
+"note": "Latin percussion is central to New York house (Masters At Work)"
+},
+{
+"source": "afrocuban",
+"target": "disco",
+"note": "Latin percussion drove New York disco"
+},
+{
+"source": "bossa",
+"target": "downtempo",
+"note": "Brazilian samples are a staple of lounge and downtempo"
+},
+{
+"source": "tango",
+"target": "downtempo",
+"note": "Gotan Project set tango over downtempo beats"
+},
+{
+"source": "ska",
+"target": "reggae",
+"note": "Ska slowed through rocksteady (1966) into reggae"
+},
+{
+"source": "ska",
+"target": "punk",
+"note": "2 Tone (1979) married ska and punk"
+},
+{
+"source": "reggae",
+"target": "dub",
+"note": "Dub is reggae remixed live on the desk"
+},
+{
+"source": "reggae",
+"target": "dancehall",
+"note": "Deejays toasting over riddims"
+},
+{
+"source": "reggae",
+"target": "punk",
+"note": "Punks and reggae shared stages; The Clash covered \"Police And Thieves\""
+},
+{
+"source": "dub",
+"target": "soundsystem",
+"note": "Sound systems travelled with the Caribbean diaspora"
+},
+{
+"source": "dub",
+"target": "postpunk",
+"note": "Post-punk took dub's bass and space (PiL, The Slits)"
+},
+{
+"source": "dub",
+"target": "hiphop",
+"note": "Kool Herc brought Jamaican sound-system practice to the Bronx"
+},
+{
+"source": "dub",
+"target": "techno90",
+"note": "Basic Channel's dub techno"
+},
+{
+"source": "dub",
+"target": "triphop",
+"note": "Dub bass and echo are trip-hop's backbone"
+},
+{
+"source": "soundsystem",
+"target": "triphop",
+"note": "Massive Attack grew out of the Wild Bunch sound system"
+},
+{
+"source": "soundsystem",
+"target": "jungle",
+"note": "Sub-bass, MCs and dub plates came from the sound systems"
+},
+{
+"source": "soundsystem",
+"target": "dubstep",
+"note": "Dubstep's name and its bass weight come from dub culture"
+},
+{
+"source": "dancehall",
+"target": "jungle",
+"note": "Ragga vocals over breakbeats"
+},
+{
+"source": "dancehall",
+"target": "globalbass",
+"note": "Major Lazer is built on dancehall riddims"
+},
+{
+"source": "dancehall",
+"target": "grime",
+"note": "Grime MCing draws on dancehall deejays"
+},
+{
+"source": "afrobeat",
+"target": "funkrevival",
+"note": "Afrobeat revival bands and Tony Allen's late collaborations"
+},
+{
+"source": "afrobeat",
+"target": "garage",
+"note": "Tony Allen's drumming and Afro-house"
+},
+{
+"source": "ethiojazz",
+"target": "funkrevival",
+"note": "The Heliocentrics recorded with Mulatu Astatke (2009)"
+},
+{
+"source": "country",
+"target": "rocknroll",
+"note": "Sun Records fused country and R&B"
+},
+{
+"source": "rocknroll",
+"target": "skiffle",
+"note": "Skiffle was Britain's DIY response to American rock 'n' roll and folk"
+},
+{
+"source": "rocknroll",
+"target": "beat",
+"note": "The Beatles and Stones started as rock 'n' roll covers bands"
+},
+{
+"source": "skiffle",
+"target": "beat",
+"note": "Lennon's Quarrymen were a skiffle group"
+},
+{
+"source": "folkrock",
+"target": "beat",
+"note": "Dylan turned The Beatles towards personal songwriting"
+},
+{
+"source": "folkrock",
+"target": "psych",
+"note": "Folk rock's jangle and lyrics became psychedelia"
+},
+{
+"source": "beat",
+"target": "psych",
+"note": "Revolver and Sgt. Pepper"
+},
+{
+"source": "beat",
+"target": "britpop",
+"note": "Britpop consciously revived 60s British guitar pop"
+},
+{
+"source": "psych",
+"target": "prog",
+"note": "Studio experiment became long-form ambition"
+},
+{
+"source": "psych",
+"target": "krautrock",
+"note": "German bands took psychedelia's drone and improvisation"
+},
+{
+"source": "psych",
+"target": "ambienthouse",
+"note": "The Orb sampled Pink Floyd; chill-out loved psychedelia"
+},
+{
+"source": "psych",
+"target": "bigbeat",
+"note": "\"Setting Sun\" was modelled on \"Tomorrow Never Knows\""
+},
+{
+"source": "psych",
+"target": "glam",
+"note": "The Velvet Underground shaped Bowie's art rock"
+},
+{
+"source": "hardrock",
+"target": "usalt",
+"note": "Grunge drew on 70s hard rock"
+},
+{
+"source": "prog",
+"target": "synthalbum",
+"note": "Long-form, conceptual albums on synthesizers"
+},
+{
+"source": "glam",
+"target": "punk",
+"note": "Bowie, Roxy and the New York Dolls fed punk"
+},
+{
+"source": "glam",
+"target": "synthpop",
+"note": "Bowie and Eno's Berlin records pointed to synth-pop"
+},
+{
+"source": "krautrock",
+"target": "synthpop",
+"note": "Kraftwerk is synth-pop's blueprint"
+},
+{
+"source": "krautrock",
+"target": "electro",
+"note": "\"Planet Rock\" is built on \"Trans-Europe Express\" and \"Numbers\""
+},
+{
+"source": "krautrock",
+"target": "detroit",
+"note": "Juan Atkins named Kraftwerk as the spark for Detroit techno"
+},
+{
+"source": "krautrock",
+"target": "postpunk",
+"note": "Neu! and Can's repetition shaped post-punk"
+},
+{
+"source": "punk",
+"target": "postpunk",
+"note": "Joy Division formed after the Sex Pistols' 1976 Manchester gig"
+},
+{
+"source": "punk",
+"target": "usalt",
+"note": "Hardcore and indie labels led to American alternative rock"
+},
+{
+"source": "punk",
+"target": "indie2000",
+"note": "Back-to-basics garage rock"
+},
+{
+"source": "punk",
+"target": "electroclash",
+"note": "Punk attitude over electro"
+},
+{
+"source": "postpunk",
+"target": "synthpop",
+"note": "Joy Division became New Order"
+},
+{
+"source": "postpunk",
+"target": "madchester",
+"note": "Factory Records and the Haçienda linked the two"
+},
+{
+"source": "postpunk",
+"target": "electroclash",
+"note": "DFA's dance-punk revived post-punk funk"
+},
+{
+"source": "synthpop",
+"target": "chicagohouse",
+"note": "Chicago DJs played European synth-pop alongside disco"
+},
+{
+"source": "synthpop",
+"target": "detroit",
+"note": "Depeche Mode and New Order were played on Detroit radio"
+},
+{
+"source": "synthpop",
+"target": "electroclash",
+"note": "Electroclash revived early-80s synth-pop"
+},
+{
+"source": "synthpop",
+"target": "nordic",
+"note": "Scandinavian electronic pop draws on synth-pop"
+},
+{
+"source": "usalt",
+"target": "indie2000",
+"note": "Garage-rock revival reacted to 90s alternative"
+},
+{
+"source": "madchester",
+"target": "britpop",
+"note": "Oasis came out of Manchester; Mani went from the Roses to Primal Scream"
+},
+{
+"source": "madchester",
+"target": "bigbeat",
+"note": "Indie-dance led to the Heavenly Social"
+},
+{
+"source": "folktronica",
+"target": "melodic",
+"note": "Four Tet's textures fed melodic electronica"
+},
+{
+"source": "idm",
+"target": "folktronica",
+"note": "Laptop editing applied to acoustic sound"
+},
+{
+"source": "hiphop",
+"target": "electro",
+"note": "Bambaataa took hip-hop electronic"
+},
+{
+"source": "hiphop",
+"target": "goldenage",
+"note": "The sampler arrived"
+},
+{
+"source": "hiphop",
+"target": "turntablism",
+"note": "Grandmaster Flash's techniques became an art form"
+},
+{
+"source": "electro",
+"target": "goldenage",
+"note": "Drum machines (the 808) became hip-hop's sound"
+},
+{
+"source": "electro",
+"target": "detroit",
+"note": "Cybotron's electro became Detroit techno"
+},
+{
+"source": "electro",
+"target": "breaks",
+"note": "Nu-skool breaks revived electro"
+},
+{
+"source": "electro",
+"target": "electroclash",
+"note": "Electroclash revived electro"
+},
+{
+"source": "goldenage",
+"target": "instrumental",
+"note": "Beats without rap"
+},
+{
+"source": "goldenage",
+"target": "underground",
+"note": "Sample-based, lyrical rap continued underground"
+},
+{
+"source": "goldenage",
+"target": "triphop",
+"note": "Trip-hop is slowed, darker hip-hop"
+},
+{
+"source": "goldenage",
+"target": "bigbeat",
+"note": "Big beat is hip-hop breaks at rave volume (Beastie Boys → Chemical Brothers)"
+},
+{
+"source": "goldenage",
+"target": "beatscene",
+"note": "J Dilla's production is the beat scene's foundation"
+},
+{
+"source": "goldenage",
+"target": "jungle",
+"note": "Hip-hop breaks sped up"
+},
+{
+"source": "turntablism",
+"target": "instrumental",
+"note": "Scratch DJs made instrumental albums"
+},
+{
+"source": "instrumental",
+"target": "triphop",
+"note": "Mo' Wax and Ninja Tune bridged the two"
+},
+{
+"source": "instrumental",
+"target": "downtempo",
+"note": "Bonobo and Nightmares On Wax started on beat labels"
+},
+{
+"source": "underground",
+"target": "beatscene",
+"note": "Madlib and Stones Throw"
+},
+{
+"source": "ukg",
+"target": "grime",
+"note": "Grime came out of garage MC culture"
+},
+{
+"source": "grime",
+"target": "globalbass",
+"note": "UK bass and MCs met global club music"
+},
+{
+"source": "disco",
+"target": "postdisco",
+"note": "Disco survived the 1979 backlash as boogie and dance-pop"
+},
+{
+"source": "disco",
+"target": "chicagohouse",
+"note": "House began as DJs re-editing disco"
+},
+{
+"source": "disco",
+"target": "garage",
+"note": "Larry Levan's Paradise Garage continued disco"
+},
+{
+"source": "disco",
+"target": "frenchtouch",
+"note": "Filtered disco loops are French touch's raw material"
+},
+{
+"source": "disco",
+"target": "nudisco",
+"note": "Cosmic disco and re-edits"
+},
+{
+"source": "disco",
+"target": "hiphop",
+"note": "\"Rapper's Delight\" is built on Chic's \"Good Times\""
+},
+{
+"source": "disco",
+"target": "synthpop",
+"note": "Moroder's \"I Feel Love\" showed what synths could do"
+},
+{
+"source": "postdisco",
+"target": "chicagohouse",
+"note": "Boogie and post-disco on Chicago dancefloors"
+},
+{
+"source": "chicagohouse",
+"target": "acid",
+"note": "The TB-303 in Chicago"
+},
+{
+"source": "chicagohouse",
+"target": "detroit",
+"note": "Chicago house crossed to Detroit"
+},
+{
+"source": "chicagohouse",
+"target": "garage",
+"note": "Chicago and New York house fed each other"
+},
+{
+"source": "chicagohouse",
+"target": "frenchtouch",
+"note": "Daft Punk's \"Teachers\" names the Chicago pioneers"
+},
+{
+"source": "acid",
+"target": "rave",
+"note": "Acid house started the British rave scene"
+},
+{
+"source": "acid",
+"target": "madchester",
+"note": "Acid house at the Haçienda met indie"
+},
+{
+"source": "acid",
+"target": "electroclash",
+"note": "Acid lines returned in electroclash"
+},
+{
+"source": "detroit",
+"target": "techno90",
+"note": "Detroit techno stripped down in Berlin and Windsor"
+},
+{
+"source": "detroit",
+"target": "rave",
+"note": "Detroit records on UK rave dancefloors"
+},
+{
+"source": "detroit",
+"target": "idm",
+"note": "Warp's electronica drew on Detroit"
+},
+{
+"source": "ebm",
+"target": "techno90",
+"note": "Harder European techno drew on EBM"
+},
+{
+"source": "ebm",
+"target": "electroclash",
+"note": "EBM's sequenced punk revived"
+},
+{
+"source": "garage",
+"target": "ukg",
+"note": "US garage sped up and syncopated in London"
+},
+{
+"source": "garage",
+"target": "frenchtouch",
+"note": "New York house filtered through Paris"
+},
+{
+"source": "rave",
+"target": "jungle",
+"note": "Breakbeat hardcore sped up into jungle"
+},
+{
+"source": "rave",
+"target": "bigbeat",
+"note": "Rave energy plus hip-hop breaks"
+},
+{
+"source": "rave",
+"target": "idm",
+"note": "After rave, \"electronic listening music\""
+},
+{
+"source": "rave",
+"target": "proghouse",
+"note": "UK rave matured into progressive house"
+},
+{
+"source": "rave",
+"target": "ambienthouse",
+"note": "The chill-out room"
+},
+{
+"source": "rave",
+"target": "psy",
+"note": "Goa trance grew alongside rave"
+},
+{
+"source": "techno90",
+"target": "techhouse",
+"note": "Minimal techno became Berlin and Cologne microhouse"
+},
+{
+"source": "proghouse",
+"target": "melodic",
+"note": "Border Community's melodic techno"
+},
+{
+"source": "proghouse",
+"target": "techhouse",
+"note": "Shared DJs and labels"
+},
+{
+"source": "frenchtouch",
+"target": "nudisco",
+"note": "Disco loops slowed and spaced out"
+},
+{
+"source": "frenchtouch",
+"target": "electroclash",
+"note": "Paris filter house went harder (Vitalic, Ed Banger)"
+},
+{
+"source": "techhouse",
+"target": "melodic",
+"note": "Melodic techno for albums"
+},
+{
+"source": "electroclash",
+"target": "nudisco",
+"note": "DFA and Glasgow's Optimo played both"
+},
+{
+"source": "jungle",
+"target": "dnb",
+"note": "Jungle refined into drum & bass"
+},
+{
+"source": "jungle",
+"target": "ukg",
+"note": "Shared pirate stations and MCs"
+},
+{
+"source": "dnb",
+"target": "dubstep",
+"note": "Half-time drum & bass patterns fed dubstep"
+},
+{
+"source": "dnb",
+"target": "nujazz",
+"note": "4 Hero went from jungle to nu-jazz"
+},
+{
+"source": "bigbeat",
+"target": "breaks",
+"note": "Big beat toughened into nu-skool breaks"
+},
+{
+"source": "ukg",
+"target": "dubstep",
+"note": "Dark 2-step B-sides became dubstep in Croydon"
+},
+{
+"source": "dubstep",
+"target": "melodic",
+"note": "Post-dubstep: Burial, Kode9 and the move to atmosphere"
+},
+{
+"source": "dubstep",
+"target": "globalbass",
+"note": "Bass music went global"
+},
+{
+"source": "ambienthouse",
+"target": "idm",
+"note": "Ambient techno: the same artists, different tempo"
+},
+{
+"source": "ambienthouse",
+"target": "downtempo",
+"note": "Chill-out compilations became downtempo"
+},
+{
+"source": "ambienthouse",
+"target": "psy",
+"note": "Psychill and ambient house shared the chill-out room"
+},
+{
+"source": "idm",
+"target": "melodic",
+"note": "Warp's electronica led to today's album electronica"
+},
+{
+"source": "idm",
+"target": "beatscene",
+"note": "Flying Lotus signed to Warp"
+},
+{
+"source": "triphop",
+"target": "downtempo",
+"note": "Trip-hop smoothed into downtempo and lounge"
+},
+{
+"source": "triphop",
+"target": "bigbeat",
+"note": "Mo' Wax and Skint shared DJs and breaks"
+},
+{
+"source": "triphop",
+"target": "melodic",
+"note": "Bonobo and Zero 7 bridged trip-hop to album electronica"
+},
+{
+"source": "downtempo",
+"target": "nordic",
+"note": "Röyksopp's Melody A.M. came out of chill-out"
+}
+]
+}

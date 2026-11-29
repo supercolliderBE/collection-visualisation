@@ -19,6 +19,7 @@ dash.draw('net', {
     const bar = root.append('div').attr('class', 'mc-zoombar');
     [['+', 1.6, 'Zoom in'], ['−', 1 / 1.6, 'Zoom out'], ['Reset', 0, 'Reset view']].forEach(([t, k, a]) => bar.append('button').attr('class', 'mc-btn').attr('type', 'button').attr('aria-label', a).text(t)
       .on('click', () => { if (k) svg.transition().duration(350).call(zoom.scaleBy, k); else if (MC.sel || MC.genre) mcSet({sel: null, genre: ''}); else svg.transition().duration(600).ease(d3.easeCubicInOut).call(zoom.transform, d3.zoomIdentity); }));
+    mcMaxButton(bar);
     svg.on('click', (e) => { if (e.target === svg.node()) mcSet({sel: null}); });
     return m;
   },
@@ -28,9 +29,10 @@ dash.draw('net', {
     el.classList.remove('dash-skeleton');
     if (R.status !== 'ok') { m.svg.attr('height', 0); m.tip.textContent = ''; return; }
     const calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const w = el.clientWidth || 800, sm = w < 640, h = sm ? Math.round(w * 1.7) : Math.max(580, Math.min(940, Math.round(w * (w > 900 ? 0.72 : 1.0)))), k = sm ? 0.7 : 1;
+    const max = !!el.closest('.mc-max'), w = el.clientWidth || 800, sm = w < 640, k = sm ? 0.7 : 1;
+    const h = max ? Math.max(420, Math.round(window.innerHeight - el.getBoundingClientRect().top - 16)) : sm ? Math.round(w * 1.7) : Math.max(580, Math.min(940, Math.round(w * (w > 900 ? 0.72 : 1.0))));
     const links0 = C.status === 'ok' ? C.data : [], meta = A.status === 'ok' ? A.data : {};
-    const key = R.data.length + '|' + links0.length + '|' + w + '|' + MC.ghosts;
+    const key = R.data.length + '|' + links0.length + '|' + w + '|' + h + '|' + MC.ghosts;
     const fresh = m.key !== key, first = m.key === null;
     if (fresh) {
       m.key = key; m.focus = null;

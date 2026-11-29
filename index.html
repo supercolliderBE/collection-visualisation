@@ -63,7 +63,7 @@ window.dash = {
 let failed = false;
 window.__boot = async () => {
   try {
-    for (const id of ['records', 'connections', 'artists', 'genres']) { const a = await (await fetch(id + '.json')).json(); store[id] = a; }
+    for (const id of ['records', 'connections', 'artists', 'history']) { const a = await (await fetch(id + '.json')).json(); store[id] = a; }
   } catch (e) { failed = true; console.error(e); }
   ver++;
   Object.keys(draws).forEach((n) => dash.draw(n));
@@ -136,7 +136,6 @@ window.__boot = async () => {
 .mc-table td.mc-num{font-variant-numeric:tabular-nums}
 .mc-table tr:hover td{background:var(--color-panel)}
 .mc-shape{display:inline-flex;gap:14px;flex-wrap:wrap;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-bottom:6px}
-.mc-notes summary{cursor:pointer;font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium)}
 .mc-ext{color:var(--color-fg);text-decoration:underline;text-decoration-color:var(--color-fg-muted);text-underline-offset:2px}
 .mc-ext:hover{text-decoration-color:var(--color-fg)}
 .mc-ext::after{content:" ↗";font-size:.85em;color:var(--color-fg-muted)}
@@ -147,12 +146,25 @@ window.__boot = async () => {
 .mc-key{margin-top:-4px}.mc-key span{display:inline-flex;gap:6px;align-items:center}
 .mc-nlabel.mc-ghost{font-style:italic;fill:var(--color-fg-muted)}
 .mc-table a.mc-ext{color:inherit}
-.mc-gwrap{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);align-items:stretch}
-.mc-gnet{flex:3 1 480px;min-width:0;position:relative;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);overflow:hidden}
-.mc-gnode{cursor:pointer}
-.mc-gname{font-size:11.5px;fill:var(--color-fg);font-weight:600;paint-order:stroke;stroke:var(--color-panel);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
-.mc-gname.mc-ghost{font-style:italic;font-weight:500;fill:var(--color-fg-muted)}
-.mc-notes p{font-size:var(--cds-font-size-body);color:var(--color-fg-muted);line-height:1.5;max-width:60rem}
+.mc-hwrap{position:relative}
+.mc-zoombar-bottom{top:auto;bottom:8px}
+.mc-hnet{position:relative;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);overflow:hidden;min-height:300px}
+.mc-hnode{cursor:pointer}
+.mc-hname{fill:var(--color-fg);font-weight:600;paint-order:stroke;stroke:var(--color-panel);stroke-width:3.5px;stroke-linejoin:round}
+.mc-hname.mc-ghost{font-style:italic;font-weight:500;fill:var(--color-fg-muted)}
+.mc-hlane{font-size:11px;font-weight:600;fill:var(--color-fg-muted);letter-spacing:.05em;text-transform:uppercase}
+.mc-hmeta{font-size:var(--cds-font-size-caption);margin:0 0 4px}
+.mc-habout{font-size:14px;line-height:1.5;margin:6px 0 0}
+.mc-hlist{font-size:var(--cds-font-size-caption);line-height:1.6;margin:6px 0 0}
+.mc-hchips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.mc-hchips .mc-chip{padding:3px 10px}
+@media(min-width:760px){#genre-detail{position:absolute;top:12px;right:12px;width:340px;max-height:min(720px,calc(100% - 24px));transition:top .35s ease,left .35s ease;box-shadow:var(--cds-shadow-popover);z-index:2;animation:mcin .35s ease-out}
+#genre-detail.mc-hint{display:none}}
+@media(max-width:759px){#genre-detail{margin-top:var(--cds-gap-md)}}
+.mc-max{position:fixed;inset:0;z-index:60;background:var(--color-bg);overflow:auto;padding:14px max(2vw,14px) 16px;margin:0}
+.mc-max .mc-sub{margin-bottom:8px}
+html.mc-locked,html.mc-locked body{overflow:hidden}
+.mc-maxbtn{font-weight:600}
 @media print{.mc-bar,.mc-zoombar{display:none}.mc-tablewrap{max-height:none}}
 </style>
 
@@ -201,11 +213,11 @@ window.__boot = async () => {
   </section>
 
   <section id="genre-lineage">
-    <h2 class="mc-h2">How the genres feed each other</h2>
-    <p class="mc-sub">The collection's genres sit on the inner ring, sized by record count. The outer ring holds the older roots they grew from, such as dub, krautrock and minimalism, drawn hollow because they are not genres of their own in the collection. Arrows run from the influence to the genre it shaped.</p>
-    <div class="mc-gwrap">
-      <div class="mc-gnet dash-skeleton" id="genre-map" data-draw="glin"></div>
-      <div class="mc-card mc-detail dash-skeleton" id="genre-detail" data-draw="gdetail">—</div>
+    <h2 class="mc-h2">Where the styles come from</h2>
+    <p class="mc-sub">A history of the styles in the collection and the traditions behind them, from Romantic piano to dubstep. Each lane is a musical tradition, and each style sits at roughly the year it emerged. Filled dots are styles represented in the collection, sized by record count; hollow dots are not. Arrows run from an influence to the style it shaped. Selecting a style traces its whole ancestry and legacy, and opens its history, key figures, landmark records and the artists in the collection.</p>
+    <div class="mc-hwrap">
+      <div class="mc-hnet dash-skeleton" id="genre-map" data-draw="glin"></div>
+      <div class="mc-card mc-detail mc-hint" id="genre-detail" data-draw="gdetail">—</div>
     </div>
   </section>
 
@@ -245,11 +257,6 @@ window.__boot = async () => {
     </div>
   </section>
 
-  <details class="mc-notes" id="notes">
-    <summary>How this was put together</summary>
-    <p>The records, titles, labels, formats and years come from a Discogs export of 25 November 2026. Medium and format are read from the Discogs format field: a vinyl edition with a bonus CD counts as vinyl. Collaborations come from the artist credits, split at "&amp;", "feat.", "/", "vs." and similar. Genres, the same-people links and the influence links are Claude's own tagging from general music knowledge, one genre per artist, so treat them as a starting point rather than fact.</p>
-    <p>The collaborations outside the Discogs credits (guest singers, producers, remixes, side projects) and the artists outside the collection were also added by Claude from general music knowledge. Where a collaboration appears on a record in the collection, it is marked "on a record in the collection" and links to that release. Everything else is marked "not in the collection". Wikipedia links go to the matching article where one exists and fall back to a Wikipedia search. Discogs artist and label links open a Discogs search, because the export has no artist or label IDs. Release links go to the exact pressing.</p>
-  </details>
 </div>
 
 <script>
@@ -283,6 +290,18 @@ window.mcTip = (tip, host, e, lines) => {
   tip.style.top = Math.max(4, y + 14) + 'px';
   tip.style.opacity = 1;
 };
+window.mcToggleMax = (sec) => {
+  const on = !sec.classList.contains('mc-max');
+  document.querySelectorAll('.mc-max').forEach((x) => x.classList.remove('mc-max'));
+  if (on) sec.classList.add('mc-max');
+  document.documentElement.classList.toggle('mc-locked', on);
+  document.querySelectorAll('[data-maxbtn]').forEach((b) => { const o = !!b.closest('.mc-max'); b.textContent = o ? 'Exit full screen' : 'Full screen'; b.setAttribute('aria-pressed', o ? 'true' : 'false'); });
+  if (on) sec.scrollTop = 0; else sec.scrollIntoView({block: 'start'});
+  requestAnimationFrame(() => { dash.draw('net'); dash.draw('glin'); });
+};
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const x = document.querySelector('.mc-max'); if (x) mcToggleMax(x); } });
+window.mcMaxButton = (bar) => bar.append('button').attr('class', 'mc-btn mc-maxbtn').attr('type', 'button').attr('data-maxbtn', '').attr('aria-pressed', 'false').text('Full screen')
+  .on('click', function () { mcToggleMax(this.closest('section')); });
 window.mcState = (el, status, label) => {
   if (status === 'loading') return true;
   el.classList.remove('dash-skeleton');
@@ -395,6 +414,7 @@ dash.draw('net', {
     const bar = root.append('div').attr('class', 'mc-zoombar');
     [['+', 1.6, 'Zoom in'], ['−', 1 / 1.6, 'Zoom out'], ['Reset', 0, 'Reset view']].forEach(([t, k, a]) => bar.append('button').attr('class', 'mc-btn').attr('type', 'button').attr('aria-label', a).text(t)
       .on('click', () => { if (k) svg.transition().duration(350).call(zoom.scaleBy, k); else if (MC.sel || MC.genre) mcSet({sel: null, genre: ''}); else svg.transition().duration(600).ease(d3.easeCubicInOut).call(zoom.transform, d3.zoomIdentity); }));
+    mcMaxButton(bar);
     svg.on('click', (e) => { if (e.target === svg.node()) mcSet({sel: null}); });
     return m;
   },
@@ -404,9 +424,10 @@ dash.draw('net', {
     el.classList.remove('dash-skeleton');
     if (R.status !== 'ok') { m.svg.attr('height', 0); m.tip.textContent = ''; return; }
     const calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const w = el.clientWidth || 800, sm = w < 640, h = sm ? Math.round(w * 1.7) : Math.max(580, Math.min(940, Math.round(w * (w > 900 ? 0.72 : 1.0)))), k = sm ? 0.7 : 1;
+    const max = !!el.closest('.mc-max'), w = el.clientWidth || 800, sm = w < 640, k = sm ? 0.7 : 1;
+    const h = max ? Math.max(420, Math.round(window.innerHeight - el.getBoundingClientRect().top - 16)) : sm ? Math.round(w * 1.7) : Math.max(580, Math.min(940, Math.round(w * (w > 900 ? 0.72 : 1.0))));
     const links0 = C.status === 'ok' ? C.data : [], meta = A.status === 'ok' ? A.data : {};
-    const key = R.data.length + '|' + links0.length + '|' + w + '|' + MC.ghosts;
+    const key = R.data.length + '|' + links0.length + '|' + w + '|' + h + '|' + MC.ghosts;
     const fresh = m.key !== key, first = m.key === null;
     if (fresh) {
       m.key = key; m.focus = null;
@@ -717,103 +738,150 @@ dash.draw('tbl', (tb) => {
 </script>
 
 <script>
+// Genre history: lanes by tradition, x = year a style emerged, arrows = influence
 dash.draw('glin', {
   mount(el) {
     el.replaceChildren();
     const root = d3.select(el);
-    const svg = root.append('svg').attr('class', 'mc-svg').attr('role', 'img').attr('aria-label', 'How genres influenced each other: arrows run from the older influence to the genre it shaped; hollow circles are roots outside the collection');
-    svg.append('defs').append('marker').attr('id', 'mc-garrow').attr('viewBox', '0 0 10 10').attr('refX', 9).attr('refY', 5).attr('markerWidth', 7).attr('markerHeight', 7).attr('orient', 'auto')
+    const svg = root.append('svg').attr('class', 'mc-svg').attr('role', 'img').attr('aria-label', 'Timeline of musical styles, one lane per tradition, with arrows from each influence to the style it shaped');
+    const defs = svg.append('defs');
+    defs.append('marker').attr('id', 'mc-harrow').attr('viewBox', '0 0 10 10').attr('refX', 9).attr('refY', 5).attr('markerWidth', 5).attr('markerHeight', 5).attr('orient', 'auto')
       .append('path').attr('d', 'M0,0 L10,5 L0,10 z').style('fill', 'var(--color-fg-muted)');
-    const lg = svg.append('g'), ng = svg.append('g');
+    const bands = svg.append('g'), axis = svg.append('g').attr('class', 'mc-axis'), lg = svg.append('g'), ng = svg.append('g');
     const tip = root.append('div').attr('class', 'mc-tip').node();
-    svg.on('click', (e) => { if (e.target === svg.node()) { MC.gsel = null; dash.draw('glin'); dash.draw('gdetail'); } });
-    return {svg, lg, ng, tip, key: null};
+    svg.on('click', (e) => { if (e.target === svg.node() || e.target.classList.contains('mc-hband')) mcHSel(null); });
+    mcMaxButton(root.append('div').attr('class', 'mc-zoombar mc-zoombar-bottom'));
+    return {svg, bands, axis, lg, ng, tip, key: null};
   },
   update(el, m) {
-    const G = dash.data('genres'), GM = dash.data('genre_media');
-    if (G.status === 'loading' || GM.status === 'loading') return;
+    const H = dash.data('history');
+    if (H.status === 'loading') return;
     el.classList.remove('dash-skeleton');
-    if (G.status !== 'ok') { m.svg.attr('height', 0); return; }
-    const w = el.clientWidth || 800, sm = w < 640, h = sm ? Math.round(w * 1.3) : Math.max(520, Math.min(780, Math.round(w * 0.88)));
-    const key = w;
+    if (H.status !== 'ok') { m.svg.attr('height', 0); return; }
+    const calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const w = el.clientWidth || 900, sm = w < 700, max = !!el.closest('.mc-max');
+    const avail = max ? Math.max(420, window.innerHeight - el.getBoundingClientRect().top - 20) : 0;
+    const key = w + '|' + avail;
     if (m.key !== key) {
       m.key = key;
-      const cnt = Object.fromEntries((GM.status === 'ok' ? GM.data : []).map((r) => [r.genre, r.records]));
-      const inner = MC_G.map((x) => x[0]).filter((g) => G.data.nodes.some((n) => n.id === g && !n.outside));
-      const outer = G.data.nodes.filter((n) => n.outside).map((n) => n.id);
-      const cx = w / 2, cy = h / 2, ri = Math.min(w, h) * (sm ? 0.27 : 0.27), rox = w * (sm ? 0.40 : 0.42), roy = h * 0.43;
-      const rs = d3.scaleSqrt().domain([0, d3.max(Object.values(cnt)) || 1]).range([6, sm ? 16 : 22]);
-      const pos = {};
-      inner.forEach((g, i) => { const a = i / inner.length * 2 * Math.PI - Math.PI / 2; pos[g] = {x: cx + Math.cos(a) * ri, y: cy + Math.sin(a) * ri, r: rs(cnt[g] || 0), a}; });
-      // place each outside root near the average angle of the genres it feeds
-      // evenly spaced slots on the outer ring, each root kept near the genres it feeds
-      const want = outer.map((g) => { const t = G.data.links.filter((l) => l.source === g && pos[l.target]).map((l) => pos[l.target].a);
-        return {g, a: t.length ? Math.atan2(d3.mean(t, Math.sin), d3.mean(t, Math.cos)) : 0}; }).sort((x, y) => x.a - y.a);
-      const N = want.length, step = 2 * Math.PI / N, dist = (x, y) => Math.abs(Math.atan2(Math.sin(x - y), Math.cos(x - y)));
-      let best = null;
-      for (let r = 0; r < N; r++) for (let o = 0; o < 12; o++) {
-        const off = -Math.PI + o / 12 * step; let c = 0;
-        want.forEach((wt, i) => { c += dist(wt.a, off + ((i + r) % N) * step) ** 2; });
-        if (!best || c < best.c) best = {c, r, off};
-      }
-      want.forEach((wt, i) => { const a = best.off + ((i + best.r) % N) * step;
-        pos[wt.g] = {x: cx + Math.cos(a) * rox, y: cy + Math.sin(a) * roy, r: sm ? 6 : 8, a, out: true}; });
-      // outside-to-outside links (e.g. Rave → DnB) need positions for derived roots too
-      const nodes = [...inner.map((g) => ({id: g, ...pos[g], n: cnt[g] || 0})), ...outer.map((g) => ({id: g, ...pos[g]}))];
-      const byId = Object.fromEntries(nodes.map((n) => [n.id, n]));
-      const links = G.data.links.filter((l) => byId[l.source] && byId[l.target]).map((l) => ({...l, s: byId[l.source], t: byId[l.target]}));
-      m.svg.attr('viewBox', `0 0 ${w} ${h}`).attr('height', h);
-      const path = (l) => { const {x: x1, y: y1} = l.s, {x: x2, y: y2} = l.t, dx = x2 - x1, dy = y2 - y1, d = Math.hypot(dx, dy) || 1;
-        const bend = 0.18, mx = (x1 + x2) / 2 - dy * bend, my = (y1 + y2) / 2 + dx * bend;
-        const ex = x2 - (x2 - mx) / Math.hypot(x2 - mx, y2 - my) * (l.t.r + 4), ey = y2 - (y2 - my) / Math.hypot(x2 - mx, y2 - my) * (l.t.r + 4);
-        return `M${x1},${y1} Q${mx},${my} ${ex},${ey}`; };
-      m.lsel = m.lg.selectAll('path').data(links).join('path').attr('d', path).style('fill', 'none')
-        .style('stroke', (l) => l.s.out ? 'var(--cds-chart-axis)' : mcColor(l.source)).attr('stroke-width', 1.6).attr('marker-end', 'url(#mc-garrow)')
-        .on('mouseenter mousemove', (e, l) => mcTip(m.tip, el, e, [l.source + ' → ' + l.target, l.note, 'e.g. ' + l.examples])).on('mouseleave', () => { m.tip.style.opacity = 0; });
-      const ng = m.ng.selectAll('g').data(nodes, (d) => d.id).join((en) => { const g = en.append('g').attr('class', 'mc-gnode'); g.append('circle'); g.append('text'); return g; })
-        .attr('transform', (d) => `translate(${d.x},${d.y})`)
-        .on('mouseenter mousemove', (e, d) => mcTip(m.tip, el, e, [d.id, d.out ? 'Root genre, not in the collection' : d.n + ' records in the collection', 'Click for how it connects']))
-        .on('mouseleave', () => { m.tip.style.opacity = 0; })
-        .on('click', (e, d) => { e.stopPropagation(); MC.gsel = MC.gsel === d.id ? null : d.id; dash.draw('glin'); dash.draw('gdetail'); });
-      ng.select('circle').attr('r', (d) => d.r).style('fill', (d) => d.out ? 'var(--color-panel)' : mcColor(d.id)).style('stroke', (d) => d.out ? 'var(--color-fg-muted)' : 'var(--color-panel)')
-        .attr('stroke-width', 1.5).attr('stroke-dasharray', (d) => d.out ? '3 2' : null);
-      ng.select('text').attr('class', (d) => 'mc-gname' + (d.out ? ' mc-ghost' : '')).style('font-size', sm ? '10px' : null)
-        .each(function (d) {
-          const t = d3.select(this).attr('text-anchor', 'middle').attr('x', 0), name = d.id;
-          const cut = name.length <= 11 ? -1 : [', ', ' & ', ' and '].map((sep) => [sep, name.indexOf(sep)]).filter(([, i]) => i > 0).sort((x, y) => Math.abs(x[1] - name.length / 2) - Math.abs(y[1] - name.length / 2))[0];
-          const lines = cut && cut !== -1 ? [name.slice(0, cut[1] + (cut[0] === ', ' ? 1 : cut[0].length - 1)).trim(), name.slice(cut[1] + cut[0].length).trim()] : [name];
-          if (lines.length === 2 && cut[0] !== ', ') lines[1] = cut[0].trim() + ' ' + lines[1];
-          if (lines.length === 2 && cut[0] !== ', ') lines[0] = name.slice(0, cut[1]).trim();
-          const up = Math.sin(d.a) < -0.25, lh = sm ? 11 : 13, y0 = up ? -d.r - 6 - (lines.length - 1) * lh : d.r + (sm ? 11 : 13);
-          t.text(null); lines.forEach((ln, i) => t.append('tspan').attr('x', 0).attr('y', y0 + i * lh).text(ln));
+      const gut = sm ? 0 : 150, top = 30, padR = 18;
+      const x = d3.scaleLinear().domain([1815, 1900, 1945, 1960, 1975, 1990, 2000, 2012]).range([0, 0.055, 0.165, 0.29, 0.46, 0.665, 0.8, 0.93].map((f) => gut + 10 + f * (w - gut - 10 - padR)));
+      const fs = sm ? 10.5 : 11.5, lw = (s) => s.length * fs * 0.56 + 8;
+      const nodes = H.data.genres.map((d) => ({...d, x: x(Math.max(1815, d.year)), r: d.records ? Math.min(13, 3.6 + Math.sqrt(d.records) * 1.15) : 4.2}));
+      const byId = new Map(nodes.map((n) => [n.id, n]));
+      // pack each lane into rows so no two labels overlap
+      let rowsTotal = 0;
+      const lanes = H.data.lanes.map((ln) => {
+        // each label goes right of its dot, or left when that packs tighter or the right edge is too close
+        const ns = nodes.filter((n) => n.lane === ln.id).sort((a, b) => a.x - b.x), rows = [];
+        const fits = (r, a, b) => rows[r].every(([c, d]) => b + 6 < c || a > d + 6);
+        ns.forEach((n) => {
+          const L = lw(n.name), R0 = [n.x - n.r - 3, n.x + n.r + 5 + L], L0 = [n.x - n.r - 5 - L, n.x + n.r + 3];
+          const rightOk = R0[1] < w - 6, leftOk = L0[0] > gut + 4;
+          let rr = rightOk ? rows.findIndex((_, i) => fits(i, ...R0)) : -1, rl = leftOk ? rows.findIndex((_, i) => fits(i, ...L0)) : -1;
+          if (rr < 0 && rightOk) rr = rows.length; if (rl < 0 && leftOk) rl = rows.length;
+          n.left = rr < 0 || (rl >= 0 && rl < rr);
+          const r = n.left ? rl : rr, iv = n.left ? L0 : R0;
+          if (r === rows.length) rows.push([]);
+          rows[r].push(iv); n.row = r;
         });
-      Object.assign(m, {ng, nodes});
+        rowsTotal += Math.max(1, rows.length);
+        return {...ln, rows: Math.max(1, rows.length), ns};
+      });
+      const gap = 14, rowH = max ? Math.max(24, Math.min(42, (avail - top - lanes.length * gap) / rowsTotal)) : (sm ? 24 : 27);
+      let y = top;
+      lanes.forEach((ln) => { ln.y0 = y; ln.h = ln.rows * rowH + gap; ln.ns.forEach((n) => { n.y = y + gap / 2 + rowH * (n.row + 0.5); }); y += ln.h; });
+      const h = y + 6;
+      m.svg.attr('viewBox', `0 0 ${w} ${h}`).attr('height', h);
+      Object.assign(m, {nodes, byId, w, h});
+      MC.hpos = new Map(nodes.map((n) => [n.id, {x: n.x / w, y: n.y, h}]));
+      const links = H.data.links.map((l) => ({...l, s: byId.get(l.source), t: byId.get(l.target)}));
+      m.links = links;
+      m.out = d3.group(links, (l) => l.source); m.in = d3.group(links, (l) => l.target);
+
+      m.bands.selectAll('*').remove();
+      lanes.forEach((ln, i) => {
+        m.bands.append('rect').attr('class', 'mc-hband').attr('x', 0).attr('y', ln.y0).attr('width', w).attr('height', ln.h).style('fill', i % 2 ? 'transparent' : 'var(--color-bg)').style('opacity', 0.55);
+        if (!sm) m.bands.append('text').attr('class', 'mc-hlane').attr('x', 10).attr('y', ln.y0 + 18).text(ln.name);
+        else m.bands.append('text').attr('class', 'mc-hlane').attr('x', w - 8).attr('text-anchor', 'end').attr('y', ln.y0 + 12).text(ln.name);
+      });
+      const ticks = [1820, 1900, 1920, 1940, 1960, 1970, 1980, 1990, 2000, 2010].filter((t) => !sm || [1900, 1940, 1960, 1980, 2000].includes(t));
+      m.axis.selectAll('*').remove();
+      ticks.forEach((t) => {
+        m.axis.append('line').attr('x1', x(t)).attr('x2', x(t)).attr('y1', top - 6).attr('y2', h).style('stroke', 'var(--cds-chart-axis)').style('stroke-dasharray', '2 4').style('opacity', 0.7);
+        m.axis.append('text').attr('x', x(t)).attr('y', top - 12).attr('text-anchor', 'middle').text(t === 1820 ? '19th c.' : t);
+      });
+
+      const path = (l) => { const {x: x1, y: y1} = l.s, x2 = l.t.x - l.t.r - 2, y2 = l.t.y, dx = Math.max(30, Math.abs(x2 - x1) * 0.5);
+        return `M${x1},${y1} C${x1 + dx},${y1} ${x2 - dx},${y2} ${x2},${y2}`; };
+      m.lsel = m.lg.selectAll('path').data(links).join('path').attr('d', path).style('fill', 'none')
+        .style('stroke', (l) => l.s.g ? mcColor(l.s.g) : 'var(--color-fg-muted)').attr('stroke-width', 1.2).attr('marker-end', 'url(#mc-harrow)')
+        .on('mousemove', (e, l) => mcTip(m.tip, el, e, [l.s.name + ' → ' + l.t.name, l.note]))
+        .on('mouseleave', () => { m.tip.style.opacity = 0; });
+      m.nsel = m.ng.selectAll('g').data(nodes, (d) => d.id).join((en) => { const g = en.append('g').attr('class', 'mc-hnode'); g.append('circle'); g.append('text'); return g; })
+        .attr('transform', (d) => `translate(${d.x},${d.y})`)
+        .on('mousemove', (e, d) => mcTip(m.tip, el, e, [d.name, d.year + ' · ' + d.place, d.records ? d.records + ' records in the collection' : 'Not in the collection']))
+        .on('mouseleave', () => { m.tip.style.opacity = 0; })
+        .on('click', (e, d) => { e.stopPropagation(); mcHSel(MC.hsel === d.id ? null : d.id); });
+      m.nsel.select('circle').attr('r', (d) => d.r)
+        .style('fill', (d) => d.records ? mcColor(d.g) : 'var(--color-panel)')
+        .style('stroke', (d) => d.records ? 'var(--color-panel)' : 'var(--color-fg-muted)').attr('stroke-width', 1.3).attr('stroke-dasharray', (d) => d.records ? null : '2 1.5');
+      m.nsel.select('text').attr('class', (d) => 'mc-hname' + (d.records ? '' : ' mc-ghost')).style('font-size', fs + 'px').attr('text-anchor', (d) => d.left ? 'end' : 'start').attr('x', (d) => d.left ? -d.r - 4 : d.r + 4).attr('y', 4).text((d) => d.name);
+      if (!calm && !m.shown) { m.shown = true; m.nsel.attr('opacity', 0).transition().delay((d) => (d.x / w) * 900).duration(400).attr('opacity', 1); m.lsel.style('opacity', 0).transition().delay(700).duration(800).style('opacity', 1); }
     }
-    const s = MC.gsel;
-    m.lsel.attr('opacity', (l) => !s ? 0.55 : (l.source === s || l.target === s ? 1 : 0.06)).attr('stroke-width', (l) => s && (l.source === s || l.target === s) ? 2.4 : 1.6);
-    m.ng.attr('opacity', (d) => !s || d.id === s || m.lsel.data().some((l) => (l.source === s && l.target === d.id) || (l.target === s && l.source === d.id)) ? 1 : 0.25);
-    m.ng.select('circle').style('stroke', (d) => d.id === s ? 'var(--color-fg)' : d.out ? 'var(--color-fg-muted)' : 'var(--color-panel)').attr('stroke-width', (d) => d.id === s ? 2.5 : 1.5);
+    // lineage: everything upstream and downstream of the selection
+    const s = MC.hsel && m.byId.has(MC.hsel) ? MC.hsel : null, up = new Set(), down = new Set();
+    if (s) {
+      const walk = (id, map, key, seen) => (map.get(id) || []).forEach((l) => { const o = l[key]; if (!seen.has(o)) { seen.add(o); walk(o, map, key, seen); } });
+      walk(s, m.in, 'source', up); walk(s, m.out, 'target', down);
+    }
+    const D = calm ? 0 : 350, lin = (id) => id === s || up.has(id) || down.has(id);
+    m.nsel.transition('h').duration(D).attr('opacity', (d) => !s || lin(d.id) ? 1 : 0.18);
+    m.nsel.select('circle').style('stroke', (d) => d.id === s ? 'var(--color-fg)' : d.records ? 'var(--color-panel)' : 'var(--color-fg-muted)').attr('stroke-width', (d) => d.id === s ? 2.5 : 1.3);
+    m.lsel.transition('h').duration(D)
+      .attr('opacity', (l) => !s ? 0.2 : (l.source === s || l.target === s) ? 0.95 : (lin(l.source) && lin(l.target) && (up.has(l.source) === up.has(l.target) || l.target === s || l.source === s)) ? 0.5 : 0.04)
+      .attr('stroke-width', (l) => s && (l.source === s || l.target === s) ? 2.4 : 1.2);
+    m.lsel.filter((l) => s && (l.source === s || l.target === s)).raise();
   }
 });
 
+window.mcHSel = (id) => { MC.hsel = id; dash.draw('glin'); dash.draw('gdetail'); };
+
 dash.draw('gdetail', (el) => {
-  const G = dash.data('genres');
-  if (mcState(el, G.status, 'the genre links')) return;
+  const H = dash.data('history');
+  if (mcState(el, H.status, 'the genre history')) return;
   el.replaceChildren();
   const mk = (tag, txt, cls) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; };
-  if (!MC.gsel) { el.append(mk('p', 'Click a genre to see what shaped it and what it went on to shape. Arrows run from the influence to the genre it fed. Hollow circles are roots not represented in the collection.', 'mc-muted')); return; }
-  const n = G.data.nodes.find((x) => x.id === MC.gsel) || {};
-  const h = mk('h3', MC.gsel); if (n.outside) h.append(mk('span', 'not in the collection', 'mc-badge mc-out')); el.append(h);
-  const lk = mk('div', null, 'mc-links');
-  if (n.wiki) lk.append(mcA('https://en.wikipedia.org/wiki/' + mcEnc(n.wiki.replace(/ /g, '_')), 'Wikipedia'));
-  if (!n.outside) { const b = mk('button', 'Filter the page to this genre', 'mc-link'); b.type = 'button'; b.onclick = () => { mcSet({genre: MC.gsel, sel: null}); document.querySelectorAll('#constellation').forEach((s) => s.scrollIntoView({behavior: 'smooth', block: 'start'})); }; lk.append(b); }
-  el.append(lk);
-  [['Shaped by', (l) => l.target === MC.gsel, 'source'], ['Went on to shape', (l) => l.source === MC.gsel, 'target']].forEach(([t, f, side]) => {
-    const ls = G.data.links.filter(f); if (!ls.length) return;
+  el.classList.toggle('mc-hint', !MC.hsel);
+  if (!MC.hsel) { el.append(mk('p', 'Select a style to trace where it came from and what it led to.', 'mc-muted')); return; }
+  const n = H.data.genres.find((x) => x.id === MC.hsel); if (!n) return;
+  const by = new Map(H.data.genres.map((x) => [x.id, x]));
+  const x = mk('button', '×', 'mc-btn mc-close'); x.type = 'button'; x.setAttribute('aria-label', 'Close'); x.onclick = () => mcHSel(null); el.append(x);
+  const h = mk('h3', n.name); if (!n.records) h.append(mk('span', 'not in the collection', 'mc-badge mc-out')); el.append(h);
+  el.append(mk('p', 'From about ' + n.year + ' · ' + n.place, 'mc-muted mc-hmeta'));
+  const lk = mk('div', null, 'mc-links'); lk.append(mcA(mcWikiUrl(n.name, n.wiki), n.wiki ? 'Wikipedia' : 'Search Wikipedia')); el.append(lk);
+  el.append(mk('p', n.about, 'mc-habout'));
+  if (n.pioneers.length) { el.append(mk('h4', 'Key figures')); const p = mk('p', null, 'mc-hlist'); n.pioneers.forEach((a, i) => { if (i) p.append(document.createTextNode(', ')); p.append(mcA(mcWikiUrl(a, a), a)); }); el.append(p); }
+  if (n.landmarks.length) { el.append(mk('h4', 'Landmark records')); const ul = mk('ul'); n.landmarks.forEach((t) => ul.append(mk('li', t))); el.append(ul); }
+  if (n.artists.length) {
+    el.append(mk('h4', 'In the collection · ' + n.records + (n.records === 1 ? ' record' : ' records')));
+    const p = mk('p', null, 'mc-hchips');
+    n.artists.forEach((a) => { const b = mk('button', a, 'mc-chip'); b.type = 'button'; b.title = 'Show in the constellation';
+      b.onclick = () => { mcSet({sel: a, genre: ''}); document.querySelectorAll('#constellation').forEach((s) => s.scrollIntoView({behavior: 'smooth', block: 'start'})); }; p.append(b); });
+    el.append(p);
+  }
+  [['Shaped by', (l) => l.target === n.id, 'source'], ['Went on to shape', (l) => l.source === n.id, 'target']].forEach(([t, f, side]) => {
+    const ls = H.data.links.filter(f).sort((a, b) => by.get(a[side]).year - by.get(b[side]).year); if (!ls.length) return;
     el.append(mk('h4', t)); const ul = mk('ul');
-    ls.forEach((l) => { const li = mk('li'); const b = mk('button', l[side], 'mc-link'); b.type = 'button'; b.onclick = () => { MC.gsel = l[side]; dash.draw('glin'); dash.draw('gdetail'); };
-      li.append(b, mk('br'), document.createTextNode(l.note), mk('br'), mk('span', 'e.g. ' + l.examples, 'mc-muted')); ul.append(li); });
+    ls.forEach((l) => { const o = by.get(l[side]), li = mk('li'), b = mk('button', o.name, 'mc-link'); b.type = 'button'; b.onclick = () => mcHSel(o.id);
+      li.append(b, document.createTextNode(' · ' + o.year), mk('br'), document.createTextNode(l.note)); ul.append(li); });
     el.append(ul);
+  });
+  // float the panel beside the selected style, on the side away from it
+  requestAnimationFrame(() => {
+    const p = MC.hpos && MC.hpos.get(n.id); if (!p || getComputedStyle(el).position !== 'absolute') return;
+    el.style.top = Math.max(12, Math.min(p.y - 80, p.h - el.offsetHeight - 12)) + 'px';
+    el.style.left = p.x > 0.55 ? '12px' : 'auto'; el.style.right = p.x > 0.55 ? 'auto' : '12px';
   });
 });
 </script>
