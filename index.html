@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Music Collection</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Archivo+Narrow:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a record collector's catalogue, confident and warm
+   IDEA: the page behaves like a record shop's wall chart of your shelves
+   PICTURE: the artist constellation, with a spinning-record hero mark
+   COLOUR and TYPE: ink-black hero band, paper ground, genre colours as the accents; Archivo
+   LAYOUT: hero band, sticky filters, then one full-width chart per section */
+:root{color-scheme:light dark;
+ --color-bg:light-dark(#f6f3ec,#121214);--color-panel:light-dark(#ffffff,#1b1b1f);--color-fg:light-dark(#18181b,#efece6);--color-fg-muted:light-dark(#5d5b57,#a7a39b);--color-border-line:light-dark(#e2ddd2,#2c2c31);
+ --font-anthropic-sans:"Archivo",system-ui,sans-serif;--font-anthropic-serif:"Archivo",system-ui,sans-serif;
+ --cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:14px;--cds-gap-lg:20px;--cds-gap-xl:40px;--cds-pad-sm:10px;--cds-pad-lg:18px;--cds-radius:10px;
+ --cds-font-size-caption:13px;--cds-font-size-body:16px;--cds-font-size-heading:22px;--cds-font-size-title:40px;--cds-font-weight-medium:600;
+ --cds-text-secondary:var(--color-fg-muted);--cds-chart-axis:light-dark(#cfc9bc,#3a3a40);--cds-surface-popover:var(--color-panel);--cds-border:var(--color-border-line);--cds-shadow-popover:0 6px 20px rgba(0,0,0,.18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font:16px/1.55 var(--font-anthropic-sans);overflow-x:clip}
+#dash-root{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px) 64px}
+.dash-select{font:inherit;font-size:15px;color:var(--color-fg);background-color:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:8px 10px;min-height:44px}
+.mc-search,.mc-btn{min-height:44px}
+.dash-skeleton{background:linear-gradient(90deg,var(--color-border-line),transparent,var(--color-border-line));background-size:200% 100%;color:transparent!important;border-radius:6px}
+.dash-skeleton>*{visibility:hidden}
+#intro{position:relative;margin:0 calc(50% - 50vw);padding:clamp(32px,5vw,64px) max(calc(50vw - 620px + max(4vw,16px)),max(4vw,16px));background:light-dark(#141416,#08080a);border-bottom:1px solid var(--color-border-line);color:#f4f1ea;overflow:hidden;min-height:220px}
+#intro .mc-title{color:#f4f1ea;font-weight:800;font-size:clamp(34px,6vw,56px);line-height:1.05;letter-spacing:-.01em;max-width:14ch;position:relative}
+#intro .mc-lede{color:#c9c4ba;font-size:18px;max-width:34rem;position:relative}
+#intro .mc-lede b{color:#fff}
+#intro .mc-lede .dash-skeleton{background:#333}
+.mc-disc{position:absolute;right:max(calc(50vw - 620px + max(4vw,16px)),max(4vw,16px));top:50%;width:clamp(150px,26vw,280px);transform:translateY(-50%);opacity:.95}
+@media (prefers-reduced-motion:no-preference){.mc-disc{animation:mcspin 9s linear infinite}@keyframes mcspin{to{transform:translateY(-50%) rotate(360deg)}}}
+@media(max-width:600px){.mc-disc{width:120px;top:24px;right:-30px;transform:none;opacity:.5;animation:none!important}}
+#tiles .mc-tile .mc-v{font-weight:800}
+:focus-visible{outline:2px solid #e14b3b;outline-offset:2px}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+{
+const store = {}, loaders = {}, calcs = {}, draws = {}, cache = {};
+let ver = 0;
+window.dash = {
+  colors: ['#2f6bd8', '#2a9d8f', '#e14b3b'],
+  loader(id, o) { loaders[id] = o.fn; },
+  calc(id, o) { calcs[id] = o; },
+  data(id) {
+    if (calcs[id]) {
+      const c = calcs[id], ins = c.inputs.map((i) => store[i]);
+      if (ins.some((x) => !x)) return {status: failed ? 'error' : 'loading', data: null};
+      if (!cache[id] || cache[id].v !== ver) { try { cache[id] = {v: ver, d: {status: 'ok', data: c.fn(...ins)}}; } catch (e) { console.error(e); cache[id] = {v: ver, d: {status: 'error', data: null}}; } }
+      return cache[id].d;
+    }
+    return store[id] ? {status: 'ok', data: store[id]} : {status: failed ? 'error' : 'loading', data: []};
+  },
+  draw(name, fn) {
+    if (fn) { draws[name] = {fn, made: new Map()}; return; }
+    const d = draws[name]; if (!d) return;
+    document.querySelectorAll('[data-draw="' + name + '"]').forEach((el) => {
+      try { if (typeof d.fn === 'function') d.fn(el); else { if (!d.made.has(el)) d.made.set(el, d.fn.mount(el)); d.fn.update(el, d.made.get(el)); } } catch (e) { console.error(name, e); }
+    });
+  },
+  params() { return {}; }, setParams() {}, setLink() {}
+};
+let failed = false;
+window.__boot = async () => {
+  try {
+    for (const id of ['records', 'connections', 'artists', 'genres']) { const a = await (await fetch(id + '.json')).json(); store[id] = a; }
+  } catch (e) { failed = true; console.error(e); }
+  ver++;
+  Object.keys(draws).forEach((n) => dash.draw(n));
+  let lastW = document.documentElement.clientWidth, t;
+  const ro = new ResizeObserver(() => { const w = document.documentElement.clientWidth; if (w === lastW) return; lastW = w; clearTimeout(t); t = setTimeout(() => Object.keys(draws).forEach((n) => dash.draw(n)), 150); });
+  ro.observe(document.documentElement);
+};
+}
+</script>
+</head><body><div id="dash-root">
+<style>
+.mc{font-family:var(--font-anthropic-sans);color:var(--color-fg);display:flex;flex-direction:column;gap:var(--cds-gap-xl)}
+.mc-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.mc-lede{font-size:var(--cds-font-size-body);color:var(--color-fg-muted);margin:var(--cds-gap-sm) 0 0;max-width:62rem;line-height:1.5}
+.mc-lede b{color:var(--color-fg);font-weight:var(--cds-font-weight-medium);font-variant-numeric:tabular-nums}
+.mc-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:var(--cds-gap-md)}
+.mc-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.mc-tile .mc-k{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.mc-tile .mc-v{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;margin-top:var(--cds-gap-xs);min-height:1.2em}
+.mc-tile .mc-n{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:var(--cds-gap-xs)}
+.mc-bar{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm);align-items:center;position:sticky;top:0;z-index:3;background:var(--color-bg);padding:var(--cds-pad-sm) 0;border-bottom:1px solid var(--color-border-line)}
+.mc-bar .dash-select{min-width:10rem}
+.mc-search{flex:1 1 12rem;min-width:9rem;font:inherit;font-size:var(--cds-font-size-body);color:var(--color-fg);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:6px 10px}
+.mc-btn{font:inherit;font-size:var(--cds-font-size-caption);color:var(--color-fg);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:5px 10px;cursor:pointer}
+.mc-btn:hover{border-color:var(--color-fg-muted)}
+.mc-h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0}
+.mc-sub{font-size:var(--cds-font-size-body);color:var(--color-fg-muted);margin:var(--cds-gap-xs) 0 var(--cds-gap-md);max-width:60rem;line-height:1.45}
+.mc-muted{color:var(--color-fg-muted);font-size:var(--cds-font-size-body)}
+.mc-legend{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:var(--cds-gap-sm);min-height:28px}
+.mc-chip{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:var(--cds-font-size-caption);color:var(--color-fg);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:999px;padding:3px 10px 3px 7px;cursor:pointer}
+.mc-chip[aria-pressed="true"]{border-color:var(--color-fg);box-shadow:inset 0 0 0 1px var(--color-fg)}
+.mc-chip.mc-off{opacity:.45}
+.mc-sw{width:10px;height:10px;border-radius:50%;flex:none;display:inline-block}
+.mc-edges{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-bottom:var(--cds-gap-sm);align-items:center}
+.mc-edges label{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+.mc-edges svg{vertical-align:middle}
+.mc-netwrap{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);align-items:stretch}
+.mc-net{flex:3 1 480px;min-width:0;min-height:460px;position:relative;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);overflow:hidden}
+.mc-detail{flex:1 1 240px;min-width:0;max-height:760px;overflow:auto}
+.mc-detail h3{margin:0 0 4px;font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium)}
+.mc-detail ul{list-style:none;padding:0;margin:var(--cds-gap-sm) 0 var(--cds-gap-md);display:flex;flex-direction:column;gap:6px}
+.mc-detail li{font-size:var(--cds-font-size-caption);line-height:1.4}
+.mc-detail li b{font-weight:var(--cds-font-weight-medium);font-size:var(--cds-font-size-body)}
+.mc-detail .mc-link{background:none;border:none;padding:0;font:inherit;color:var(--color-fg);text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+.mc-detail h4{font-size:var(--cds-font-size-caption);text-transform:uppercase;letter-spacing:.06em;color:var(--color-fg-muted);margin:var(--cds-gap-md) 0 0;font-weight:var(--cds-font-weight-medium)}
+.mc-svg{display:block;width:100%;touch-action:none}
+.mc-svg text{font-family:var(--font-anthropic-sans)}
+.mc-nlabel{font-size:11px;fill:var(--color-fg);paint-order:stroke;stroke:var(--color-panel);stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+.mc-glabel{font-size:12px;fill:var(--color-fg-muted);font-weight:600;letter-spacing:.04em;text-transform:uppercase;pointer-events:none;paint-order:stroke;stroke:var(--color-panel);stroke-width:4px}
+.mc-zoombar{position:absolute;right:8px;top:8px;display:flex;gap:4px;z-index:2}
+.mc-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:6px 9px;font-size:var(--cds-font-size-caption);color:var(--color-fg);max-width:260px;z-index:4;opacity:0;transition:opacity .1s}
+.mc-tip div{color:var(--cds-text-secondary)}
+.mc-chart{position:relative;min-height:200px}
+.mc-swarm{position:relative}.mc-swarm.dash-skeleton{min-height:320px}
+.mc-axis text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption)}
+.mc-axis line,.mc-axis path{stroke:var(--cds-chart-axis)}
+.mc-grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:var(--cds-gap-md)}
+.mc-card h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-sm)}
+.mc-bfly-head{display:flex;justify-content:space-between;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-bottom:4px}
+.mc-tablewrap{max-height:560px;overflow:auto;border:1px solid var(--color-border-line);border-radius:var(--cds-radius)}
+.mc-table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size-caption)}
+.mc-table th{position:sticky;top:0;background:var(--color-panel);text-align:left;font-weight:var(--cds-font-weight-medium);padding:8px;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.mc-table td{padding:6px 8px;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.mc-table td.mc-num{font-variant-numeric:tabular-nums}
+.mc-table tr:hover td{background:var(--color-panel)}
+.mc-shape{display:inline-flex;gap:14px;flex-wrap:wrap;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-bottom:6px}
+.mc-notes summary{cursor:pointer;font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium)}
+.mc-ext{color:var(--color-fg);text-decoration:underline;text-decoration-color:var(--color-fg-muted);text-underline-offset:2px}
+.mc-ext:hover{text-decoration-color:var(--color-fg)}
+.mc-ext::after{content:" ↗";font-size:.85em;color:var(--color-fg-muted)}
+.mc-links{display:flex;gap:12px;flex-wrap:wrap;font-size:var(--cds-font-size-caption);margin:2px 0 6px}
+.mc-badge{display:inline-block;font-size:11px;line-height:1.3;padding:1px 7px;border-radius:999px;border:1px solid var(--color-border-line);color:var(--color-fg-muted);margin-left:4px;vertical-align:1px;white-space:nowrap}
+.mc-badge.mc-out{border-color:#e0a458;color:light-dark(#9a5d14,#e0a458)}
+.mc-badge.mc-own{border-color:var(--color-fg-muted);color:var(--color-fg)}
+.mc-key{margin-top:-4px}.mc-key span{display:inline-flex;gap:6px;align-items:center}
+.mc-nlabel.mc-ghost{font-style:italic;fill:var(--color-fg-muted)}
+.mc-table a.mc-ext{color:inherit}
+.mc-gwrap{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);align-items:stretch}
+.mc-gnet{flex:3 1 480px;min-width:0;position:relative;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);overflow:hidden}
+.mc-gnode{cursor:pointer}
+.mc-gname{font-size:11.5px;fill:var(--color-fg);font-weight:600;paint-order:stroke;stroke:var(--color-panel);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.mc-gname.mc-ghost{font-style:italic;font-weight:500;fill:var(--color-fg-muted)}
+.mc-notes p{font-size:var(--cds-font-size-body);color:var(--color-fg-muted);line-height:1.5;max-width:60rem}
+@media print{.mc-bar,.mc-zoombar{display:none}.mc-tablewrap{max-height:none}}
+</style>
+
+<div class="mc" id="collection">
+  <header id="intro"><svg class="mc-disc" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98" fill="#111"/><g fill="none" stroke="#2a2a2e" stroke-width="1"><circle cx="100" cy="100" r="90"/><circle cx="100" cy="100" r="82"/><circle cx="100" cy="100" r="74"/><circle cx="100" cy="100" r="66"/><circle cx="100" cy="100" r="58"/><circle cx="100" cy="100" r="50"/><circle cx="100" cy="100" r="42"/></g><path d="M100 4 A96 96 0 0 1 190 70" stroke="#ffffff22" stroke-width="10" fill="none"/><circle cx="100" cy="100" r="32" fill="#e14b3b"/><circle cx="100" cy="100" r="3.5" fill="#f6f2ea"/></svg>
+    <h1 class="mc-title">My Music Collection</h1>
+    <p class="mc-lede"><b data-draw="kpi" data-source="totals" data-field="records" data-row="0" class="dash-skeleton">—</b> records by <b data-draw="kpi" data-source="totals" data-field="artists" data-row="0" class="dash-skeleton">—</b> artists across <b data-draw="kpi" data-source="totals" data-field="genres" data-row="0" class="dash-skeleton">—</b> genres. The biggest genre is <b data-draw="kpi" data-source="totals" data-field="top_genre" data-row="0" class="dash-skeleton">—</b>, with <b data-draw="kpi" data-source="totals" data-field="top_genre_records" data-row="0" class="dash-skeleton">—</b> records.</p>
+  </header>
+
+  <section class="mc-tiles" id="tiles">
+    <div class="mc-card mc-tile" id="tile-vinyl"><div class="mc-k">On vinyl</div><div class="mc-v dash-skeleton" data-draw="kpi" data-source="totals" data-field="vinyl" data-row="0">—</div><div class="mc-n"><span data-draw="kpi" data-source="totals" data-field="bonus_cd" data-row="0" class="dash-skeleton">—</span> of them come with a bonus CD</div></div>
+    <div class="mc-card mc-tile" id="tile-cd"><div class="mc-k">On CD</div><div class="mc-v dash-skeleton" data-draw="kpi" data-source="totals" data-field="cd" data-row="0">—</div><div class="mc-n">Including CD + DVD sets</div></div>
+    <div class="mc-card mc-tile" id="tile-other"><div class="mc-k">Tape &amp; video</div><div class="mc-v dash-skeleton" data-draw="kpi" data-source="totals" data-field="tape_video" data-row="0">—</div><div class="mc-n">Cassettes, DVDs and Blu-rays</div></div>
+    <div class="mc-card mc-tile" id="tile-labels"><div class="mc-k">Labels</div><div class="mc-v dash-skeleton" data-draw="kpi" data-source="totals" data-field="labels" data-row="0">—</div><div class="mc-n">By each record's first label</div></div>
+    <div class="mc-card mc-tile" id="tile-dupes"><div class="mc-k">Extra copies</div><div class="mc-v dash-skeleton" data-draw="kpi" data-source="totals" data-field="extra_copies" data-row="0">—</div><div class="mc-n">Same release logged more than once</div></div>
+  </section>
+
+  <div class="mc-bar" id="filters">
+    <select class="dash-select" id="mc-genre" data-draw="gsel" aria-label="Genre" data-source="genre_media"></select>
+    <select class="dash-select" id="mc-medium" aria-label="Medium">
+      <option value="">All media</option>
+      <option value="Vinyl">Vinyl</option>
+      <option value="CD">CD</option>
+      <option value="Cassette">Cassette</option>
+      <option value="DVD / Blu-ray">DVD / Blu-ray</option>
+    </select>
+    <input class="mc-search" id="mc-q" type="search" placeholder="Search artist, title or label" aria-label="Search">
+    <button class="mc-btn" id="mc-reset" type="button">Reset</button>
+  </div>
+
+  <section id="constellation">
+    <h2 class="mc-h2">The constellation: who connects to whom</h2>
+    <p class="mc-sub">Each dot is an artist, sized by how many records you own and grouped by genre. Lines show who worked together, who shares members or is the same person under another name, and who influenced whom. Hollow dots are artists outside your collection who link your artists together. Click a dot for its records, connections, and Wikipedia and Discogs links.</p>
+    <div class="mc-legend" data-draw="legend" data-source="genre_media"></div>
+    <div class="mc-edges" id="edge-toggles">
+      <span>Show:</span>
+      <label><input type="checkbox" class="mc-edge" value="Collaboration" checked><svg width="24" height="8" aria-hidden="true"><line x1="0" y1="4" x2="24" y2="4" stroke="currentColor" stroke-width="1.5"/></svg>Worked together</label>
+      <label><input type="checkbox" class="mc-edge" value="Same people" checked><svg width="24" height="8" aria-hidden="true"><line x1="0" y1="4" x2="24" y2="4" stroke="currentColor" stroke-width="2.5" stroke-dasharray="1 3" stroke-linecap="round"/></svg>Same people or members</label>
+      <label><input type="checkbox" class="mc-edge" value="Influence" checked><svg width="24" height="8" aria-hidden="true"><line x1="0" y1="4" x2="20" y2="4" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M19 1 L24 4 L19 7 Z" fill="currentColor"/></svg>Influenced</label>
+      <label><input type="checkbox" id="mc-ghosts" checked><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 1.5"/></svg>Artists and links outside my collection</label>
+    </div>
+    <div class="mc-edges mc-key"><span><svg width="24" height="8" aria-hidden="true"><line x1="0" y1="4" x2="24" y2="4" stroke="currentColor" stroke-width="2"/></svg>Dark line: it's on a record you own</span><span><svg width="24" height="8" aria-hidden="true"><line x1="0" y1="4" x2="24" y2="4" stroke="#e0a458" stroke-width="2"/></svg>Amber line: it happened outside your collection</span><span><svg width="14" height="14" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 1.5"/></svg>Hollow dot: an artist you don't own anything by</span></div>
+    <div class="mc-netwrap">
+      <div class="mc-net dash-skeleton" id="network" data-draw="net"></div>
+      <div class="mc-card mc-detail dash-skeleton" id="artist-detail" data-draw="detail" data-source="records connections">—</div>
+    </div>
+  </section>
+
+  <section id="genre-lineage">
+    <h2 class="mc-h2">How the genres feed each other</h2>
+    <p class="mc-sub">Your genres sit on the inner ring, sized by how many records you own. On the outer ring are the older roots they grew from, such as dub, krautrock and minimalism, shown hollow because they aren't on your shelf as genres of their own. Arrows run from the influence to the genre it shaped.</p>
+    <div class="mc-gwrap">
+      <div class="mc-gnet dash-skeleton" id="genre-map" data-draw="glin"></div>
+      <div class="mc-card mc-detail dash-skeleton" id="genre-detail" data-draw="gdetail">—</div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <h2 class="mc-h2">Every record, by release year</h2>
+    <p class="mc-sub">One dot per record, colored by genre. The year is when that pressing came out, so reissues of old albums land on the right. <span data-draw="kpi" data-source="totals" data-field="undated" data-row="0" class="dash-skeleton">—</span> records with no year in Discogs are left out.</p>
+    <div class="mc-shape"><span><svg width="10" height="10" aria-hidden="true"><circle cx="5" cy="5" r="4" fill="currentColor"/></svg> Vinyl</span><span><svg width="10" height="10" aria-hidden="true"><circle cx="5" cy="5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg> CD</span><span><svg width="10" height="10" aria-hidden="true"><rect x="1" y="1" width="8" height="8" fill="currentColor" opacity=".5"/></svg> Tape or video</span></div>
+    <div class="mc-card"><div class="mc-swarm dash-skeleton" id="swarm" data-draw="swarm" data-source="records"></div></div>
+  </section>
+
+  <section id="vinyl-vs-cd">
+    <h2 class="mc-h2">Vinyl versus CD, genre by genre</h2>
+    <p class="mc-sub">Records on vinyl extend to the left, CDs to the right. Click a bar to filter the page to that genre and medium.</p>
+    <div class="mc-card">
+      <div class="mc-bfly-head"><span>◀ Vinyl</span><span>CD ▶</span></div>
+      <div class="mc-chart dash-skeleton" id="butterfly" data-draw="gm" data-source="genre_media"></div>
+    </div>
+  </section>
+
+  <section id="shelf">
+    <h2 class="mc-h2">What's on the shelf</h2>
+    <div class="mc-grid2">
+      <div class="mc-card" id="formats-card"><h3>By format</h3><div class="mc-chart dash-skeleton" id="formats" data-draw="sizes" data-source="by_size"></div></div>
+      <div class="mc-card" id="kinds-card"><h3>By type of release</h3><div class="mc-chart dash-skeleton" id="kinds" data-draw="kinds" data-source="by_kind"></div></div>
+      <div class="mc-card" id="labels-card"><h3>Top labels, colored by their main genre in your collection</h3><div class="mc-chart dash-skeleton" id="labels" data-draw="labels" data-source="top_labels"></div></div>
+    </div>
+  </section>
+
+  <section id="all-records">
+    <h2 class="mc-h2">All records</h2>
+    <p class="mc-sub">Follows the filters above. Click an artist to find them in the constellation; titles open the exact release on Discogs and labels open the label's Discogs page.</p>
+    <div class="mc-tablewrap">
+      <table class="mc-table" id="records-table" data-source="records" data-row-key="n">
+        <thead><tr><th data-field="artist">Artist</th><th data-field="title">Title</th><th data-field="year">Year</th><th data-field="medium">Medium</th><th data-field="format">Format</th><th data-field="label">Label</th><th data-field="genre">Genre</th></tr></thead>
+        <tbody data-draw="tbl"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details class="mc-notes" id="notes">
+    <summary>How this was put together</summary>
+    <p>Built from the Discogs export of 25 November 2026. The records, titles, labels, formats and years come straight from your Discogs export of 25 November 2026. Medium and format are read from the Discogs format field: a vinyl edition with a bonus CD counts as vinyl. Collaborations come from the artist credits, split at "&amp;", "feat.", "/", "vs." and similar. Genres, the same-people links and the influence links are Claude's own tagging from general music knowledge, one genre per artist, so treat them as a starting point rather than fact.</p>
+    <p>The collaborations outside the Discogs credits (guest singers, producers, remixes, side projects) and the artists outside the collection were also added by Claude from general music knowledge. Where a collaboration sits on an album you own, it is marked "on a record you own" and links to that release. Everything else is marked "not in your collection". Wikipedia links go to the matching article where one exists and fall back to a Wikipedia search. Discogs artist and label links open a Discogs search, because the export has no artist or label IDs. Release links go to the exact pressing.</p>
+  </details>
+</div>
+
+<script>
+window.MC = window.MC || {genre:'', medium:'', q:'', sel:null, ghosts:true, gsel:null, show:{'Collaboration':true,'Same people':true,'Influence':true}};
+window.mcEnc = encodeURIComponent;
+window.mcWikiUrl = (name, title) => title ? 'https://en.wikipedia.org/wiki/Special:Search?search=' + mcEnc(title) + '&go=Go' : 'https://en.wikipedia.org/w/index.php?fulltext=1&search=' + mcEnc(name + ' musician');
+window.mcArtistWiki = (name) => { const A = dash.data('artists'); const a = A.status === 'ok' ? A.data[name] : null; return mcWikiUrl(name, a ? a.wiki : name); };
+window.mcDiscogsArtist = (name) => 'https://www.discogs.com/search/?q=' + mcEnc(name) + '&type=artist';
+window.mcDiscogsRelease = (id) => 'https://www.discogs.com/release/' + id;
+window.mcDiscogsLabel = (label) => 'https://www.discogs.com/search/?q=' + mcEnc(label) + '&type=label';
+window.mcA = (href, text, cls) => { const a = document.createElement('a'); a.href = href; a.target = '_blank'; a.rel = 'noopener'; a.textContent = text; a.className = cls || 'mc-ext'; return a; };
+window.MC_G = [['Big Beat & Breaks','#e14b3b'],['IDM & Electronica','#3d6fd8'],['Trip-Hop & Downtempo','#2a9d8f'],['House & Disco','#f2a541'],['Techno & Minimal','#8d6e63'],['Drum & Bass and Dubstep','#79b93a'],['Hip-Hop & Turntablism','#d9529a'],['Funk, Soul & Jazz','#c7b42c'],['Rock & Pop','#7a5cff'],['Film, TV & Spoken Word','#8fa1b3'],['Modern Classical','#c3a6e8'],['Ambient & Experimental','#5fb7e0'],['Unsorted','#a0a0a0']];
+window.MC_C = Object.fromEntries(MC_G);
+window.mcColor = (g) => MC_C[g] || '#a0a0a0';
+window.mcMatch = (r) => (!MC.genre || r.genre === MC.genre) && (!MC.medium || r.medium === MC.medium) && (!MC.q || (r.artist + ' ' + r.title + ' ' + r.label).toLowerCase().includes(MC.q));
+window.mcFiltered = () => !!(MC.genre || MC.medium || MC.q);
+window.mcRedraw = () => ['net', 'detail', 'swarm', 'tbl', 'legend', 'gm'].forEach((n) => dash.draw(n));
+window.mcSet = (patch) => {
+  Object.assign(MC, patch);
+  document.querySelectorAll('#mc-genre').forEach((s) => { s.value = MC.genre; });
+  document.querySelectorAll('#mc-medium').forEach((s) => { s.value = MC.medium; });
+  mcRedraw();
+};
+window.mcFmt = (v) => typeof v === 'number' ? d3.format(',')(v) : (v == null || v === '' ? '—' : String(v));
+window.mcTip = (tip, host, e, lines) => {
+  tip.replaceChildren();
+  lines.forEach((t, i) => { const d = document.createElement(i ? 'div' : 'b'); d.textContent = t; tip.append(d); if (!i) tip.append(document.createElement('br')); });
+  const [x, y] = d3.pointer(e, host);
+  const w = host.clientWidth, tw = Math.min(260, tip.offsetWidth || 200);
+  tip.style.left = Math.max(4, Math.min(w - tw - 4, x + 12)) + 'px';
+  tip.style.top = Math.max(4, y + 14) + 'px';
+  tip.style.opacity = 1;
+};
+window.mcState = (el, status, label) => {
+  if (status === 'loading') return true;
+  el.classList.remove('dash-skeleton');
+  if (status !== 'ok') { el.replaceChildren(); const p = document.createElement('p'); p.className = 'mc-muted'; p.textContent = status === 'error' ? 'Couldn’t load ' + label + '.' : '—'; el.append(p); return true; }
+  return false;
+};
+</script>
+
+<script>
+
+dash.calc('totals', {inputs: ['records'], title: 'Collection totals', description: 'Counts across every record in the export.', fn: (records) => {
+  const artists = new Set(), labels = new Set(), med = {}, gen = {}, ids = {};
+  for (const r of records) {
+    String(r.artists || '').split('|').filter(Boolean).forEach((a) => artists.add(a));
+    if (r.label && r.label !== 'Not On Label') labels.add(r.label);
+    med[r.medium] = (med[r.medium] || 0) + 1;
+    gen[r.genre] = (gen[r.genre] || 0) + 1;
+    ids[r.release_id] = (ids[r.release_id] || 0) + 1;
+  }
+  const top = Object.entries(gen).filter(([g]) => g !== 'Unsorted').sort((a, b) => b[1] - a[1])[0] || ['', 0];
+  return [{records: records.length, artists: artists.size, labels: labels.size, vinyl: med['Vinyl'] || 0, cd: med['CD'] || 0,
+    tape_video: (med['Cassette'] || 0) + (med['DVD / Blu-ray'] || 0), bonus_cd: records.filter((r) => r.medium === 'Vinyl' && r.has_cd === true).length,
+    undated: records.filter((r) => !r.year).length, extra_copies: Object.values(ids).reduce((s, n) => s + n - 1, 0),
+    genres: Object.keys(gen).filter((g) => g !== 'Unsorted').length, top_genre: top[0], top_genre_records: top[1]}];
+}});
+
+dash.calc('genre_media', {inputs: ['records'], title: 'Records by genre and medium', description: 'Vinyl, CD and other counts for each genre.', fn: (records) => {
+  const m = {};
+  for (const r of records) {
+    const g = m[r.genre] || (m[r.genre] = {genre: r.genre, vinyl: 0, cd: 0, other: 0, records: 0});
+    g.records++; if (r.medium === 'Vinyl') g.vinyl++; else if (r.medium === 'CD') g.cd++; else g.other++;
+  }
+  return Object.values(m).sort((a, b) => b.records - a.records);
+}});
+
+dash.calc('by_size', {inputs: ['records'], title: 'Records by format', description: 'Record count for each physical format.', fn: (records) => {
+  const order = ['12" / LP', 'CD', '7"', '10"', 'Cassette', 'DVD / Blu-ray'], m = {};
+  records.forEach((r) => { m[r.size] = (m[r.size] || 0) + 1; });
+  return order.filter((k) => m[k]).map((k) => ({size: k, records: m[k]}));
+}});
+
+dash.calc('by_kind', {inputs: ['records'], title: 'Records by type of release', description: 'Albums, compilations and mixes, singles and EPs, box sets.', fn: (records) => {
+  const m = {};
+  records.forEach((r) => { m[r.kind] = (m[r.kind] || 0) + 1; });
+  return Object.entries(m).map(([kind, n]) => ({kind, records: n})).sort((a, b) => b.records - a.records);
+}});
+
+dash.calc('top_labels', {inputs: ['records'], title: 'Top 15 labels', description: 'Labels with the most records, by each record’s first label, with the genre most of them fall in.', fn: (records) => {
+  const m = {};
+  records.forEach((r) => { if (!r.label || r.label === 'Not On Label') return; const l = m[r.label] || (m[r.label] = {label: r.label, records: 0, g: {}}); l.records++; l.g[r.genre] = (l.g[r.genre] || 0) + 1; });
+  return Object.values(m).sort((a, b) => b.records - a.records).slice(0, 15).map((l) => ({label: l.label, records: l.records, genre: Object.entries(l.g).sort((a, b) => b[1] - a[1])[0][0]}));
+}});
+</script>
+
+<script>
+dash.draw('kpi', (el) => {
+  const t = dash.data('totals');
+  if (t.status === 'loading') return;
+  el.classList.remove('dash-skeleton');
+  el.textContent = t.status === 'ok' && t.data && t.data[0] ? mcFmt(t.data[0][el.dataset.field]) : '—';
+});
+
+dash.draw('gsel', (sel) => {
+  const g = dash.data('genre_media');
+  sel.replaceChildren(new Option('All genres', ''), ...(g.status === 'ok' ? g.data : []).map((r) => new Option(r.genre, r.genre)));
+  sel.value = MC.genre;
+  sel.onchange = () => mcSet({genre: sel.value, sel: null});
+});
+
+dash.draw('legend', (el) => {
+  const g = dash.data('genre_media');
+  if (mcState(el, g.status, 'the genres')) return;
+  el.replaceChildren(...g.data.map((r) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'mc-chip' + (MC.genre && MC.genre !== r.genre ? ' mc-off' : '');
+    b.setAttribute('aria-pressed', MC.genre === r.genre ? 'true' : 'false');
+    const s = document.createElement('span'); s.className = 'mc-sw'; s.style.background = mcColor(r.genre);
+    const t = document.createElement('span'); t.textContent = r.genre;
+    b.append(s, t);
+    b.onclick = () => mcSet({genre: MC.genre === r.genre ? '' : r.genre, sel: null});
+    return b;
+  }));
+});
+
+document.querySelectorAll('#mc-medium').forEach((s) => s.addEventListener('change', () => mcSet({medium: s.value, sel: null})));
+document.querySelectorAll('#mc-q').forEach((s) => { let t; s.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => mcSet({q: s.value.trim().toLowerCase()}), 160); }); });
+document.querySelectorAll('#mc-reset').forEach((b) => b.addEventListener('click', () => { document.querySelectorAll('#mc-q').forEach((s) => { s.value = ''; }); mcSet({genre: '', medium: '', q: '', sel: null}); }));
+document.querySelectorAll('.mc-edge').forEach((c) => c.addEventListener('change', () => { MC.show[c.value] = c.checked; dash.draw('net'); }));
+document.querySelectorAll('#mc-ghosts').forEach((c) => c.addEventListener('change', () => { MC.ghosts = c.checked; mcRedraw(); }));
+</script>
+
+<script>
+dash.draw('net', {
+  mount(el) {
+    el.replaceChildren();
+    const root = d3.select(el);
+    const svg = root.append('svg').attr('class', 'mc-svg').attr('role', 'img').attr('aria-label', 'Network of the artists in the collection and related artists outside it, grouped by genre and joined by collaborations, shared members and influences');
+    const defs = svg.append('defs');
+    [['mc-arrow', 'var(--color-fg-muted)'], ['mc-arrow-out', '#e0a458']].forEach(([id, c]) => defs.append('marker').attr('id', id).attr('viewBox', '0 0 10 10').attr('refX', 10).attr('refY', 5).attr('markerWidth', 6).attr('markerHeight', 6).attr('orient', 'auto-start-reverse')
+      .append('path').attr('d', 'M0,0 L10,5 L0,10 z').style('fill', c));
+    const g = svg.append('g');
+    const gl = g.append('g'), lg = g.append('g'), ng = g.append('g'), tg = g.append('g');
+    const tip = root.append('div').attr('class', 'mc-tip').node();
+    const zoom = d3.zoom().scaleExtent([0.4, 8]).filter((e) => e.type !== 'wheel' && e.type !== 'dblclick' && !e.button).on('zoom', (e) => g.attr('transform', e.transform));
+    svg.call(zoom);
+    const bar = root.append('div').attr('class', 'mc-zoombar');
+    [['+', 1.6, 'Zoom in'], ['−', 1 / 1.6, 'Zoom out'], ['Reset', 0, 'Reset view']].forEach(([t, k, a]) => bar.append('button').attr('class', 'mc-btn').attr('type', 'button').attr('aria-label', a).text(t)
+      .on('click', () => { if (k) svg.transition().duration(250).call(zoom.scaleBy, k); else svg.transition().duration(250).call(zoom.transform, d3.zoomIdentity); }));
+    svg.on('click', (e) => { if (e.target === svg.node()) mcSet({sel: null}); });
+    return {svg, g, gl, lg, ng, tg, tip, key: null};
+  },
+  update(el, m) {
+    const R = dash.data('records'), C = dash.data('connections'), A = dash.data('artists');
+    if (R.status === 'loading') return;
+    el.classList.remove('dash-skeleton');
+    if (R.status !== 'ok') { m.svg.attr('height', 0); m.tip.textContent = ''; return; }
+    const w = el.clientWidth || 800, sm = w < 640, h = sm ? Math.round(w * 1.6) : Math.max(480, Math.min(820, Math.round(w * 0.75))), k = sm ? 0.7 : 1;
+    const links0 = C.status === 'ok' ? C.data : [], meta = A.status === 'ok' ? A.data : {};
+    const key = R.data.length + '|' + links0.length + '|' + w + '|' + MC.ghosts;
+    if (m.key !== key) {
+      m.key = key;
+      const nodes = new Map();
+      R.data.forEach((r) => String(r.artists || '').split('|').filter(Boolean).forEach((a) => {
+        let n = nodes.get(a);
+        if (!n) { n = {id: a, count: 0, g: {}, recs: []}; nodes.set(a, n); }
+        n.count++; n.g[r.genre] = (n.g[r.genre] || 0) + 1; n.recs.push(r);
+      }));
+      nodes.forEach((n) => { n.genre = Object.entries(n.g).sort((a, b) => b[1] - a[1])[0][0]; n.r = (2.4 + Math.sqrt(n.count) * 2.5) * k; });
+      const keep = (l) => MC.ghosts || l.where !== 'outside';
+      if (MC.ghosts) links0.forEach((l) => [l.source, l.target].forEach((a) => {
+        if (!nodes.has(a) && meta[a] && meta[a].outside) nodes.set(a, {id: a, count: 0, recs: [], ghost: true, genre: meta[a].genre, about: meta[a].about, r: 3.2 * k});
+      }));
+      const arr = [...nodes.values()];
+      const links = links0.filter((l) => keep(l) && nodes.has(l.source) && nodes.has(l.target) && l.source !== l.target).map((l) => ({...l, s: l.source, t: l.target}));
+      const adj = new Map(arr.map((n) => [n.id, new Set()]));
+      links.forEach((l) => { adj.get(l.s).add(l.t); adj.get(l.t).add(l.s); });
+      const gs = MC_G.map((x) => x[0]).filter((gname) => arr.some((n) => n.genre === gname));
+      const cx = {}, cy = {};
+      gs.forEach((gname, i) => { const a = i / gs.length * 2 * Math.PI - Math.PI / 2; cx[gname] = w / 2 + Math.cos(a) * w * 0.32; cy[gname] = h / 2 + 8 + Math.sin(a) * h * (sm ? 0.36 : 0.29); });
+      arr.forEach((n, i) => { n.x = (cx[n.genre] ?? w / 2) + ((i * 37) % 41) - 20; n.y = (cy[n.genre] ?? h / 2) + ((i * 53) % 41) - 20; });
+      const sim = d3.forceSimulation(arr)
+        .force('link', d3.forceLink(links).id((d) => d.id).distance((l) => l.type === 'Same people' ? 16 : 30).strength((l) => l.where === 'outside' ? 0.12 : 0.22))
+        .force('charge', d3.forceManyBody().strength((d) => -4 - d.r * 1.4).distanceMax(160))
+        .force('x', d3.forceX((d) => cx[d.genre] ?? w / 2).strength((d) => d.ghost ? 0.05 : 0.1))
+        .force('y', d3.forceY((d) => cy[d.genre] ?? h / 2).strength((d) => d.ghost ? 0.05 : 0.1))
+        .force('collide', d3.forceCollide((d) => d.r + 1.3).iterations(2)).stop();
+      for (let i = 0; i < 320; i++) sim.tick();
+      arr.forEach((n) => { n.x = Math.max(n.r + 2, Math.min(w - n.r - 2, n.x)); n.y = Math.max(n.r + 2, Math.min(h - n.r - 2, n.y)); });
+      Object.assign(m, {nodes: arr, links, adj});
+      m.svg.attr('viewBox', `0 0 ${w} ${h}`).attr('height', h);
+      const gpos = gs.map((d) => { const ms = arr.filter((n) => n.genre === d && !n.ghost); if (!ms.length) return null; const mx = d3.mean(ms, (n) => n.x), my = d3.mean(ms, (n) => n.y);
+        const rr = d3.quantile(ms.map((n) => Math.hypot(n.x - mx, n.y - my) + n.r).sort(d3.ascending), 0.9) || 10;
+        const dx = mx - w / 2, dy = my - h / 2, dd = Math.hypot(dx, dy) || 1, ux = dx / dd, uy = dy / dd;
+        const a = ux > 0.35 ? 'start' : ux < -0.35 ? 'end' : 'middle', tl = d.length * (sm ? 6.4 : 8.2);
+        let x = mx + ux * (rr + 10), y = Math.max(16, Math.min(h - 8, my + uy * (rr + 10) + 4));
+        x = a === 'end' ? Math.max(tl + 6, Math.min(w - 6, x)) : a === 'start' ? Math.max(6, Math.min(w - tl - 6, x)) : Math.max(tl / 2 + 6, Math.min(w - tl / 2 - 6, x));
+        if (y < 42 && x + (a === 'start' ? tl : a === 'middle' ? tl / 2 : 0) > w - 150) y = 46;
+        return {d, x, y, a}; }).filter(Boolean);
+      m.gl.selectAll('text').data(gpos, (p) => p.d).join('text').attr('class', 'mc-glabel').style('font-size', sm ? '9px' : null)
+        .attr('text-anchor', (p) => p.a).attr('x', (p) => p.x).attr('y', (p) => p.y)
+        .style('fill', (p) => mcColor(p.d)).text((p) => p.d);
+      const end = (l, c) => { const dx = l.target.x - l.source.x, dy = l.target.y - l.source.y, d = Math.hypot(dx, dy) || 1; return l.type === 'Influence' ? l.target[c] - (c === 'x' ? dx : dy) / d * (l.target.r + 2) : l.target[c]; };
+      m.lsel = m.lg.selectAll('line').data(links).join('line')
+        .attr('x1', (l) => l.source.x).attr('y1', (l) => l.source.y)
+        .attr('x2', (l) => end(l, 'x')).attr('y2', (l) => end(l, 'y'))
+        .style('stroke', (l) => l.where === 'outside' ? '#e0a458' : 'var(--color-fg-muted)')
+        .attr('stroke-width', (l) => l.type === 'Same people' ? 2.2 : 1.2)
+        .attr('stroke-linecap', 'round')
+        .attr('stroke-dasharray', (l) => l.type === 'Same people' ? '1 3.5' : l.type === 'Influence' ? '4 3' : null)
+        .attr('marker-end', (l) => l.type === 'Influence' ? (l.where === 'outside' ? 'url(#mc-arrow-out)' : 'url(#mc-arrow)') : null);
+      m.nsel = m.ng.selectAll('circle').data(arr, (d) => d.id).join('circle')
+        .attr('cx', (d) => d.x).attr('cy', (d) => d.y).attr('r', (d) => d.r)
+        .style('fill', (d) => d.ghost ? 'var(--color-panel)' : mcColor(d.genre)).style('cursor', 'pointer')
+        .attr('stroke-dasharray', (d) => d.ghost ? '2 1.5' : null)
+        .on('mouseenter mousemove', (e, d) => mcTip(m.tip, el, e, d.ghost ? [d.id, 'Not in your collection · ' + d.about, m.adj.get(d.id).size + ' connections to your artists'] : [d.id, d.genre + ' · ' + d.count + (d.count === 1 ? ' record' : ' records') + (m.adj.get(d.id).size ? ' · ' + m.adj.get(d.id).size + ' connections' : '')]))
+        .on('mouseleave', () => { m.tip.style.opacity = 0; })
+        .on('click', (e, d) => { e.stopPropagation(); mcSet({sel: MC.sel === d.id ? null : d.id}); });
+      m.tsel = m.tg.selectAll('text').data(arr, (d) => d.id).join('text').attr('class', (d) => 'mc-nlabel' + (d.ghost ? ' mc-ghost' : ''))
+        .attr('x', (d) => d.x).attr('y', (d) => d.y + d.r + 11).attr('text-anchor', 'middle').text((d) => d.id);
+    }
+    const sel = MC.sel && m.adj.has(MC.sel) ? MC.sel : null, nb = sel ? m.adj.get(sel) : null, filt = mcFiltered();
+    const match = new Set(m.nodes.filter((d) => !d.ghost && (!filt || d.recs.some(mcMatch))).map((d) => d.id));
+    const on = (d) => sel ? (d.id === sel || nb.has(d.id)) : (d.ghost ? (!filt || [...m.adj.get(d.id)].some((x) => match.has(x))) : match.has(d.id));
+    m.nsel.attr('opacity', (d) => on(d) ? 1 : 0.12)
+      .style('stroke', (d) => d.id === sel ? 'var(--color-fg)' : d.ghost ? mcColor(d.genre) : 'var(--color-panel)').attr('stroke-width', (d) => d.id === sel ? 2.5 : d.ghost ? 1.4 : 0.8);
+    m.lsel.style('display', (l) => MC.show[l.type] ? null : 'none')
+      .attr('opacity', (l) => sel ? (l.s === sel || l.t === sel ? 0.95 : 0.04) : (filt ? (on(l.source) && on(l.target) ? 0.6 : 0.04) : (l.where === 'outside' ? 0.38 : 0.45)));
+    const big = (d) => !d.ghost && (d.count >= 6 || m.adj.get(d.id).size >= 5);
+    const few = filt && m.nodes.filter(on).length <= 40;
+    m.tsel.style('display', (d) => (sel ? on(d) : (on(d) && (big(d) || few))) ? null : 'none');
+  }
+});
+
+dash.draw('detail', (el) => {
+  const R = dash.data('records'), C = dash.data('connections'), A = dash.data('artists');
+  if (mcState(el, R.status, 'the records')) return;
+  el.replaceChildren();
+  const mk = (tag, txt, cls) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; };
+  const p = (txt, cls) => mk('p', txt, cls || 'mc-muted');
+  if (!MC.sel) { el.append(p('Click a dot to see that artist’s records and connections, with links to Wikipedia and Discogs. Drag to pan, and use + and − to zoom.')); return; }
+  const meta = (A.status === 'ok' ? A.data : {}), me = meta[MC.sel] || {};
+  const recs = R.data.filter((r) => String(r.artists || '').split('|').includes(MC.sel)).sort((a, b) => (a.year || 9999) - (b.year || 9999));
+  const h = mk('h3', MC.sel); el.append(h);
+  if (me.outside) { h.append(mk('span', 'not in your collection', 'mc-badge mc-out')); el.append(p(me.about)); }
+  else { const g = {}; recs.forEach((r) => { g[r.genre] = (g[r.genre] || 0) + 1; }); el.append(p(Object.keys(g).join(' · '))); }
+  const lk = mk('div', null, 'mc-links'); lk.append(mcA(mcArtistWiki(MC.sel), me.wiki === null ? 'Search Wikipedia' : 'Wikipedia'), mcA(mcDiscogsArtist(MC.sel), 'Discogs')); el.append(lk);
+  if (recs.length) {
+    el.append(mk('h4', 'Your records'));
+    const ul = mk('ul');
+    recs.forEach((r) => { const li = mk('li'); const b = mk('b'); b.append(mcA(mcDiscogsRelease(r.release_id), r.title));
+      li.append(b, mk('br'), document.createTextNode([r.year || 'no year', r.medium + (r.medium === 'Vinyl' ? ' ' + r.size : '')].join(' · ') + ' · '));
+      if (r.label) li.append(r.label === 'Not On Label' ? document.createTextNode(r.label) : mcA(mcDiscogsLabel(r.label), r.label));
+      ul.append(li); });
+    el.append(ul);
+  }
+  const cons = (C.status === 'ok' ? C.data : []).filter((l) => (l.source === MC.sel || l.target === MC.sel) && (MC.ghosts || l.where !== 'outside'));
+  const groups = [['Worked with', (l) => l.type === 'Collaboration'], ['Same people', (l) => l.type === 'Same people'], ['Influenced by', (l) => l.type === 'Influence' && l.target === MC.sel], ['Influenced', (l) => l.type === 'Influence' && l.source === MC.sel]];
+  const order = {credited: 0, owned: 1, in: 2, outside: 3};
+  groups.forEach(([title, f]) => {
+    const ls = cons.filter(f).sort((a, b) => order[a.where] - order[b.where]);
+    if (!ls.length) return;
+    el.append(mk('h4', title));
+    const u2 = mk('ul');
+    ls.forEach((l) => {
+      const other = l.source === MC.sel ? l.target : l.source, om = meta[other] || {};
+      const li = mk('li'); const b = mk('button', other, 'mc-link'); b.type = 'button';
+      b.onclick = () => mcSet({sel: other});
+      li.append(b);
+      if (om.outside) li.append(mk('span', 'not in your collection', 'mc-badge mc-out'));
+      li.append(document.createTextNode(' '), mcA(mcArtistWiki(other), 'wiki'));
+      li.append(mk('br'), document.createTextNode(l.note));
+      if (l.type === 'Collaboration') {
+        li.append(mk('br'));
+        if (l.release_id) { li.append(mk('span', l.where === 'credited' ? 'credited together, on your shelf' : 'on a record you own', 'mc-badge mc-own')); li.append(document.createTextNode(' '), mcA(mcDiscogsRelease(l.release_id), l.release)); }
+        else li.append(mk('span', 'not in your collection', 'mc-badge mc-out'));
+      }
+      u2.append(li);
+    });
+    el.append(u2);
+  });
+});
+</script>
+
+<script>
+dash.draw('swarm', {
+  mount(el) {
+    el.replaceChildren();
+    const root = d3.select(el);
+    const svg = root.append('svg').attr('class', 'mc-svg').attr('role', 'img').attr('aria-label', 'Every record as a dot along its release year, colored by genre');
+    const g = svg.append('g'), ax = svg.append('g').attr('class', 'mc-axis');
+    const tip = root.append('div').attr('class', 'mc-tip').node();
+    return {svg, g, ax, tip, key: null};
+  },
+  update(el, m) {
+    const R = dash.data('records');
+    if (R.status === 'loading') return;
+    el.classList.remove('dash-skeleton');
+    if (R.status !== 'ok') { m.svg.attr('height', 0); return; }
+    const w = el.clientWidth || 800, rad = w < 560 ? 2.1 : w < 900 ? 2.7 : 3.2;
+    const key = R.data.length + '|' + w;
+    if (m.key !== key) {
+      m.key = key;
+      const pts = R.data.filter((r) => r.year).map((r) => ({r}));
+      const x = d3.scaleLinear().domain([d3.min(pts, (p) => p.r.year) - 1, Math.max(2027, d3.max(pts, (p) => p.r.year) + 1)]).range([12, w - 12]);
+      pts.forEach((p, i) => { p.x = x(p.r.year); p.y = ((i * 29) % 21) - 10; });
+      const sim = d3.forceSimulation(pts).force('x', d3.forceX((p) => x(p.r.year)).strength(0.35)).force('y', d3.forceY(0).strength(0.05)).force('c', d3.forceCollide(rad + 0.45).iterations(2)).stop();
+      for (let i = 0; i < 320; i++) sim.tick();
+      const y0 = d3.min(pts, (p) => p.y) - rad - 4, y1 = d3.max(pts, (p) => p.y) + rad + 4, H = Math.ceil(y1 - y0) + 30;
+      m.svg.attr('viewBox', `0 0 ${w} ${H}`).attr('height', H);
+      m.g.attr('transform', `translate(0,${-y0})`);
+      m.ax.attr('transform', `translate(0,${H - 24})`).call(d3.axisBottom(x).ticks(Math.max(3, Math.floor(w / 80))).tickFormat(d3.format('d')).tickSizeOuter(0));
+      m.sel = m.g.selectAll('.mc-dot').data(pts).join((en) => en.append('path').attr('class', 'mc-dot'))
+        .attr('d', (p) => p.r.medium === 'Vinyl' || p.r.medium === 'CD' ? d3.symbol(d3.symbolCircle, Math.PI * (rad - (p.r.medium === 'CD' ? 0.6 : 0)) ** 2)() : d3.symbol(d3.symbolSquare, (rad * 1.7) ** 2)())
+        .attr('transform', (p) => `translate(${p.x},${p.y})`)
+        .style('fill', (p) => p.r.medium === 'CD' ? 'var(--color-panel)' : mcColor(p.r.genre))
+        .style('fill-opacity', (p) => p.r.medium === 'Vinyl' || p.r.medium === 'CD' ? 1 : 0.55)
+        .style('stroke', (p) => p.r.medium === 'CD' ? mcColor(p.r.genre) : 'none').attr('stroke-width', 1.3).style('cursor', 'pointer')
+        .on('mouseenter mousemove', (e, p) => mcTip(m.tip, el, e, [p.r.artist + ' – ' + p.r.title, [p.r.year, p.r.medium, p.r.genre].join(' · ')]))
+        .on('mouseleave', () => { m.tip.style.opacity = 0; })
+        .on('click', (e, p) => { const a = String(p.r.artists || '').split('|')[0]; if (a) { mcSet({sel: a}); document.querySelectorAll('#constellation').forEach((s) => s.scrollIntoView({behavior: 'smooth', block: 'start'})); } });
+    }
+    const filt = mcFiltered(), sel = MC.sel;
+    m.sel.attr('opacity', (p) => sel ? (String(p.r.artists).split('|').includes(sel) ? 1 : 0.1) : (!filt || mcMatch(p.r) ? 1 : 0.1));
+  }
+});
+
+window.mcHbar = (el, rows, lab, val, color, onClick, tipFn) => {
+  el.replaceChildren();
+  const w = el.clientWidth || 400, bh = 18, gap = 6, H = rows.length * (bh + gap);
+  const svg = d3.select(el).append('svg').attr('class', 'mc-svg').attr('viewBox', `0 0 ${w} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', rows.map((r) => r[lab] + ' ' + r[val]).join(', '));
+  const meas = svg.append('text').style('font-size', '12px');
+  let lw = 0; rows.forEach((r) => { meas.text(r[lab]); lw = Math.max(lw, meas.node().getComputedTextLength()); }); meas.remove();
+  lw = Math.min(lw + 10, w * 0.45);
+  const vw = 40, x = d3.scaleLinear().domain([0, d3.max(rows, (r) => r[val]) || 1]).range([0, Math.max(20, w - lw - vw)]);
+  const tip = d3.select(el).append('div').attr('class', 'mc-tip').node();
+  const g = svg.selectAll('g').data(rows).join('g').attr('transform', (r, i) => `translate(0,${i * (bh + gap)})`).style('cursor', onClick ? 'pointer' : null)
+    .on('click', (e, r) => onClick && onClick(r))
+    .on('mouseenter mousemove', (e, r) => mcTip(tip, el, e, tipFn(r))).on('mouseleave', () => { tip.style.opacity = 0; });
+  g.append('text').attr('x', lw - 8).attr('y', bh / 2).attr('dy', '0.35em').attr('text-anchor', 'end').style('font-size', '12px').style('fill', 'var(--color-fg)').text((r) => { const s = String(r[lab]); return s.length > 34 ? s.slice(0, 33) + '…' : s; });
+  g.append('rect').attr('x', lw).attr('width', (r) => Math.max(1, x(r[val]))).attr('height', bh).attr('rx', 3).style('fill', (r) => color(r));
+  g.append('text').attr('x', (r) => lw + x(r[val]) + 5).attr('y', bh / 2).attr('dy', '0.35em').style('font-size', '12px').style('fill', 'var(--cds-text-secondary)').style('font-variant-numeric', 'tabular-nums').text((r) => d3.format(',')(r[val]));
+};
+
+dash.draw('sizes', (el) => { const d = dash.data('by_size'); if (mcState(el, d.status, 'the formats')) return;
+  const med = {'12" / LP': 'Vinyl', '7"': 'Vinyl', '10"': 'Vinyl', CD: 'CD', Cassette: 'Cassette', 'DVD / Blu-ray': 'DVD / Blu-ray'};
+  mcHbar(el, d.data, 'size', 'records', () => dash.colors[0], (r) => mcSet({medium: MC.medium === med[r.size] ? '' : med[r.size], sel: null}), (r) => [r.size, d3.format(',')(r.records) + ' records · click to filter by ' + med[r.size]]); });
+dash.draw('kinds', (el) => { const d = dash.data('by_kind'); if (mcState(el, d.status, 'the release types')) return;
+  mcHbar(el, d.data, 'kind', 'records', () => dash.colors[1] || dash.colors[0], null, (r) => [r.kind, d3.format(',')(r.records) + ' records']); });
+dash.draw('labels', (el) => { const d = dash.data('top_labels'); if (mcState(el, d.status, 'the labels')) return;
+  mcHbar(el, d.data, 'label', 'records', (r) => mcColor(r.genre), (r) => { document.querySelectorAll('#mc-q').forEach((s) => { s.value = r.label; }); mcSet({q: r.label.toLowerCase(), sel: null}); }, (r) => [r.label, d3.format(',')(r.records) + ' records · mostly ' + r.genre + ' · click to filter']); });
+
+dash.draw('gm', (el) => {
+  const d = dash.data('genre_media');
+  if (mcState(el, d.status, 'the genres')) return;
+  el.replaceChildren();
+  const rows = d.data, w = el.clientWidth || 600, narrow = w < 560, bh = 18, gap = narrow ? 20 : 6, H = rows.length * (bh + gap);
+  const svg = d3.select(el).append('svg').attr('class', 'mc-svg').attr('viewBox', `0 0 ${w} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', 'Vinyl and CD counts per genre: ' + rows.map((r) => `${r.genre} ${r.vinyl} vinyl, ${r.cd} CD`).join('; '));
+  const tip = d3.select(el).append('div').attr('class', 'mc-tip').node();
+  const lw = narrow ? 0 : 170, mid = lw + (w - lw) / 2, half = (w - lw) / 2 - 34;
+  const x = d3.scaleLinear().domain([0, d3.max(rows, (r) => Math.max(r.vinyl, r.cd)) || 1]).range([0, Math.max(10, half)]);
+  const g = svg.selectAll('g').data(rows).join('g').attr('transform', (r, i) => `translate(0,${i * (bh + gap)})`)
+    .attr('opacity', (r) => !MC.genre || MC.genre === r.genre ? 1 : 0.35);
+  if (!narrow) g.append('text').attr('x', 0).attr('y', bh / 2).attr('dy', '0.35em').style('font-size', '12px').style('fill', 'var(--color-fg)').text((r) => r.genre);
+  const bar = (side, field, op) => g.append('rect').attr('x', (r) => side < 0 ? mid - x(r[field]) - 1 : mid + 1).attr('width', (r) => Math.max(r[field] ? 1 : 0, x(r[field]))).attr('height', bh).attr('rx', 3)
+    .style('fill', (r) => mcColor(r.genre)).style('fill-opacity', op).style('cursor', 'pointer')
+    .on('click', (e, r) => mcSet({genre: r.genre, medium: field === 'vinyl' ? 'Vinyl' : 'CD', sel: null}))
+    .on('mouseenter mousemove', (e, r) => mcTip(tip, el, e, [r.genre, `${r.vinyl} on vinyl · ${r.cd} on CD` + (r.other ? ` · ${r.other} other` : '')])).on('mouseleave', () => { tip.style.opacity = 0; });
+  bar(-1, 'vinyl', 1); bar(1, 'cd', 0.55);
+  const num = (side, field) => g.append('text').attr('x', (r) => side < 0 ? mid - x(r[field]) - 5 : mid + x(r[field]) + 5).attr('y', bh / 2).attr('dy', '0.35em').attr('text-anchor', side < 0 ? 'end' : 'start')
+    .style('font-size', '12px').style('fill', 'var(--cds-text-secondary)').style('font-variant-numeric', 'tabular-nums').text((r) => r[field]);
+  num(-1, 'vinyl'); num(1, 'cd');
+  if (narrow) g.append('text').attr('x', mid).attr('y', -4).attr('text-anchor', 'middle').style('font-size', '11px').style('fill', 'var(--cds-text-secondary)').text((r) => r.genre);
+  if (narrow) svg.attr('viewBox', `0 -16 ${w} ${H + 16}`).attr('height', H + 16);
+  svg.append('line').attr('x1', mid).attr('x2', mid).attr('y1', 0).attr('y2', H).style('stroke', 'var(--cds-chart-axis)');
+});
+
+dash.draw('tbl', (tb) => {
+  const R = dash.data('records');
+  if (R.status !== 'ok') { tb.replaceChildren(); return; }
+  const rows = R.data.filter((r) => MC.sel ? String(r.artists).split('|').includes(MC.sel) : mcMatch(r))
+    .sort((a, b) => a.artist.localeCompare(b.artist) || (a.year || 0) - (b.year || 0));
+  if (!rows.length) { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = 7; td.className = 'mc-muted'; td.textContent = 'No records match these filters.'; tr.append(td); tb.replaceChildren(tr); return; }
+  tb.replaceChildren(...rows.map((r) => {
+    const tr = document.createElement('tr'); tr.dataset.key = r.n;
+    const td = (t, cls) => { const c = document.createElement('td'); if (cls) c.className = cls; c.textContent = t == null ? '' : String(t); tr.append(c); return c; };
+    const a = document.createElement('td'); const b = document.createElement('button'); b.type = 'button'; b.className = 'mc-link'; b.style.cssText = 'background:none;border:none;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:left'; b.textContent = r.artist;
+    b.onclick = () => { const x = String(r.artists || '').split('|')[0]; if (x) { mcSet({sel: x}); document.querySelectorAll('#constellation').forEach((s) => s.scrollIntoView({behavior: 'smooth', block: 'start'})); } };
+    a.append(b); tr.append(a);
+    const tt = td(''); tt.append(mcA(mcDiscogsRelease(r.release_id), r.title)); td(r.year, 'mc-num'); td(r.medium); td(r.format);
+    const lc = td(''); if (r.label && r.label !== 'Not On Label') lc.append(mcA(mcDiscogsLabel(r.label), r.label)); else lc.textContent = r.label || '';
+    const gc = td(''); const sw = document.createElement('span'); sw.className = 'mc-sw'; sw.style.background = mcColor(r.genre); sw.style.marginRight = '6px'; gc.append(sw, document.createTextNode(r.genre));
+    return tr;
+  }));
+});
+</script>
+
+<script>
+dash.draw('glin', {
+  mount(el) {
+    el.replaceChildren();
+    const root = d3.select(el);
+    const svg = root.append('svg').attr('class', 'mc-svg').attr('role', 'img').attr('aria-label', 'How genres influenced each other: arrows run from the older influence to the genre it shaped; hollow circles are roots outside the collection');
+    svg.append('defs').append('marker').attr('id', 'mc-garrow').attr('viewBox', '0 0 10 10').attr('refX', 9).attr('refY', 5).attr('markerWidth', 7).attr('markerHeight', 7).attr('orient', 'auto')
+      .append('path').attr('d', 'M0,0 L10,5 L0,10 z').style('fill', 'var(--color-fg-muted)');
+    const lg = svg.append('g'), ng = svg.append('g');
+    const tip = root.append('div').attr('class', 'mc-tip').node();
+    svg.on('click', (e) => { if (e.target === svg.node()) { MC.gsel = null; dash.draw('glin'); dash.draw('gdetail'); } });
+    return {svg, lg, ng, tip, key: null};
+  },
+  update(el, m) {
+    const G = dash.data('genres'), GM = dash.data('genre_media');
+    if (G.status === 'loading' || GM.status === 'loading') return;
+    el.classList.remove('dash-skeleton');
+    if (G.status !== 'ok') { m.svg.attr('height', 0); return; }
+    const w = el.clientWidth || 800, sm = w < 640, h = sm ? Math.round(w * 1.3) : Math.max(520, Math.min(780, Math.round(w * 0.88)));
+    const key = w;
+    if (m.key !== key) {
+      m.key = key;
+      const cnt = Object.fromEntries((GM.status === 'ok' ? GM.data : []).map((r) => [r.genre, r.records]));
+      const inner = MC_G.map((x) => x[0]).filter((g) => G.data.nodes.some((n) => n.id === g && !n.outside));
+      const outer = G.data.nodes.filter((n) => n.outside).map((n) => n.id);
+      const cx = w / 2, cy = h / 2, ri = Math.min(w, h) * (sm ? 0.27 : 0.27), rox = w * (sm ? 0.40 : 0.42), roy = h * 0.43;
+      const rs = d3.scaleSqrt().domain([0, d3.max(Object.values(cnt)) || 1]).range([6, sm ? 16 : 22]);
+      const pos = {};
+      inner.forEach((g, i) => { const a = i / inner.length * 2 * Math.PI - Math.PI / 2; pos[g] = {x: cx + Math.cos(a) * ri, y: cy + Math.sin(a) * ri, r: rs(cnt[g] || 0), a}; });
+      // place each outside root near the average angle of the genres it feeds
+      // evenly spaced slots on the outer ring, each root kept near the genres it feeds
+      const want = outer.map((g) => { const t = G.data.links.filter((l) => l.source === g && pos[l.target]).map((l) => pos[l.target].a);
+        return {g, a: t.length ? Math.atan2(d3.mean(t, Math.sin), d3.mean(t, Math.cos)) : 0}; }).sort((x, y) => x.a - y.a);
+      const N = want.length, step = 2 * Math.PI / N, dist = (x, y) => Math.abs(Math.atan2(Math.sin(x - y), Math.cos(x - y)));
+      let best = null;
+      for (let r = 0; r < N; r++) for (let o = 0; o < 12; o++) {
+        const off = -Math.PI + o / 12 * step; let c = 0;
+        want.forEach((wt, i) => { c += dist(wt.a, off + ((i + r) % N) * step) ** 2; });
+        if (!best || c < best.c) best = {c, r, off};
+      }
+      want.forEach((wt, i) => { const a = best.off + ((i + best.r) % N) * step;
+        pos[wt.g] = {x: cx + Math.cos(a) * rox, y: cy + Math.sin(a) * roy, r: sm ? 6 : 8, a, out: true}; });
+      // outside-to-outside links (e.g. Rave → DnB) need positions for derived roots too
+      const nodes = [...inner.map((g) => ({id: g, ...pos[g], n: cnt[g] || 0})), ...outer.map((g) => ({id: g, ...pos[g]}))];
+      const byId = Object.fromEntries(nodes.map((n) => [n.id, n]));
+      const links = G.data.links.filter((l) => byId[l.source] && byId[l.target]).map((l) => ({...l, s: byId[l.source], t: byId[l.target]}));
+      m.svg.attr('viewBox', `0 0 ${w} ${h}`).attr('height', h);
+      const path = (l) => { const {x: x1, y: y1} = l.s, {x: x2, y: y2} = l.t, dx = x2 - x1, dy = y2 - y1, d = Math.hypot(dx, dy) || 1;
+        const bend = 0.18, mx = (x1 + x2) / 2 - dy * bend, my = (y1 + y2) / 2 + dx * bend;
+        const ex = x2 - (x2 - mx) / Math.hypot(x2 - mx, y2 - my) * (l.t.r + 4), ey = y2 - (y2 - my) / Math.hypot(x2 - mx, y2 - my) * (l.t.r + 4);
+        return `M${x1},${y1} Q${mx},${my} ${ex},${ey}`; };
+      m.lsel = m.lg.selectAll('path').data(links).join('path').attr('d', path).style('fill', 'none')
+        .style('stroke', (l) => l.s.out ? 'var(--cds-chart-axis)' : mcColor(l.source)).attr('stroke-width', 1.6).attr('marker-end', 'url(#mc-garrow)')
+        .on('mouseenter mousemove', (e, l) => mcTip(m.tip, el, e, [l.source + ' → ' + l.target, l.note, 'e.g. ' + l.examples])).on('mouseleave', () => { m.tip.style.opacity = 0; });
+      const ng = m.ng.selectAll('g').data(nodes, (d) => d.id).join((en) => { const g = en.append('g').attr('class', 'mc-gnode'); g.append('circle'); g.append('text'); return g; })
+        .attr('transform', (d) => `translate(${d.x},${d.y})`)
+        .on('mouseenter mousemove', (e, d) => mcTip(m.tip, el, e, [d.id, d.out ? 'Root outside your collection' : d.n + ' of your records', 'Click for how it connects']))
+        .on('mouseleave', () => { m.tip.style.opacity = 0; })
+        .on('click', (e, d) => { e.stopPropagation(); MC.gsel = MC.gsel === d.id ? null : d.id; dash.draw('glin'); dash.draw('gdetail'); });
+      ng.select('circle').attr('r', (d) => d.r).style('fill', (d) => d.out ? 'var(--color-panel)' : mcColor(d.id)).style('stroke', (d) => d.out ? 'var(--color-fg-muted)' : 'var(--color-panel)')
+        .attr('stroke-width', 1.5).attr('stroke-dasharray', (d) => d.out ? '3 2' : null);
+      ng.select('text').attr('class', (d) => 'mc-gname' + (d.out ? ' mc-ghost' : '')).style('font-size', sm ? '10px' : null)
+        .each(function (d) {
+          const t = d3.select(this).attr('text-anchor', 'middle').attr('x', 0), name = d.id;
+          const cut = name.length <= 11 ? -1 : [', ', ' & ', ' and '].map((sep) => [sep, name.indexOf(sep)]).filter(([, i]) => i > 0).sort((x, y) => Math.abs(x[1] - name.length / 2) - Math.abs(y[1] - name.length / 2))[0];
+          const lines = cut && cut !== -1 ? [name.slice(0, cut[1] + (cut[0] === ', ' ? 1 : cut[0].length - 1)).trim(), name.slice(cut[1] + cut[0].length).trim()] : [name];
+          if (lines.length === 2 && cut[0] !== ', ') lines[1] = cut[0].trim() + ' ' + lines[1];
+          if (lines.length === 2 && cut[0] !== ', ') lines[0] = name.slice(0, cut[1]).trim();
+          const up = Math.sin(d.a) < -0.25, lh = sm ? 11 : 13, y0 = up ? -d.r - 6 - (lines.length - 1) * lh : d.r + (sm ? 11 : 13);
+          t.text(null); lines.forEach((ln, i) => t.append('tspan').attr('x', 0).attr('y', y0 + i * lh).text(ln));
+        });
+      Object.assign(m, {ng, nodes});
+    }
+    const s = MC.gsel;
+    m.lsel.attr('opacity', (l) => !s ? 0.55 : (l.source === s || l.target === s ? 1 : 0.06)).attr('stroke-width', (l) => s && (l.source === s || l.target === s) ? 2.4 : 1.6);
+    m.ng.attr('opacity', (d) => !s || d.id === s || m.lsel.data().some((l) => (l.source === s && l.target === d.id) || (l.target === s && l.source === d.id)) ? 1 : 0.25);
+    m.ng.select('circle').style('stroke', (d) => d.id === s ? 'var(--color-fg)' : d.out ? 'var(--color-fg-muted)' : 'var(--color-panel)').attr('stroke-width', (d) => d.id === s ? 2.5 : 1.5);
+  }
+});
+
+dash.draw('gdetail', (el) => {
+  const G = dash.data('genres');
+  if (mcState(el, G.status, 'the genre links')) return;
+  el.replaceChildren();
+  const mk = (tag, txt, cls) => { const x = document.createElement(tag); if (cls) x.className = cls; if (txt != null) x.textContent = txt; return x; };
+  if (!MC.gsel) { el.append(mk('p', 'Click a genre to see what shaped it and what it went on to shape. Arrows run from the influence to the genre it fed. Hollow circles are roots you don’t have on the shelf yet.', 'mc-muted')); return; }
+  const n = G.data.nodes.find((x) => x.id === MC.gsel) || {};
+  const h = mk('h3', MC.gsel); if (n.outside) h.append(mk('span', 'not in your collection', 'mc-badge mc-out')); el.append(h);
+  const lk = mk('div', null, 'mc-links');
+  if (n.wiki) lk.append(mcA('https://en.wikipedia.org/wiki/' + mcEnc(n.wiki.replace(/ /g, '_')), 'Wikipedia'));
+  if (!n.outside) { const b = mk('button', 'Filter the page to this genre', 'mc-link'); b.type = 'button'; b.onclick = () => { mcSet({genre: MC.gsel, sel: null}); document.querySelectorAll('#constellation').forEach((s) => s.scrollIntoView({behavior: 'smooth', block: 'start'})); }; lk.append(b); }
+  el.append(lk);
+  [['Shaped by', (l) => l.target === MC.gsel, 'source'], ['Went on to shape', (l) => l.source === MC.gsel, 'target']].forEach(([t, f, side]) => {
+    const ls = G.data.links.filter(f); if (!ls.length) return;
+    el.append(mk('h4', t)); const ul = mk('ul');
+    ls.forEach((l) => { const li = mk('li'); const b = mk('button', l[side], 'mc-link'); b.type = 'button'; b.onclick = () => { MC.gsel = l[side]; dash.draw('glin'); dash.draw('gdetail'); };
+      li.append(b, mk('br'), document.createTextNode(l.note), mk('br'), mk('span', 'e.g. ' + l.examples, 'mc-muted')); ul.append(li); });
+    el.append(ul);
+  });
+});
+</script>
+
+<script>__boot();</script>
+</div></body></html>
