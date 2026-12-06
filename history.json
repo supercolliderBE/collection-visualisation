@@ -212,9 +212,14 @@
 "Mary Lattimore",
 "Walls",
 "Rothko",
-"Susumu Yokota"
+"Susumu Yokota",
+"Gas",
+"Klimek",
+"Colleen",
+"The Sight Below",
+"Christopher Willits"
 ],
-"records": 27
+"records": 37
 },
 {
 "id": "filmscore",
@@ -248,9 +253,10 @@
 "Clint Mansell",
 "Studio Ghibli",
 "Abigail Mead",
-"Shirley Bassey"
+"Shirley Bassey",
+"Thomas Newman"
 ],
-"records": 14
+"records": 15
 },
 {
 "id": "synthscore",
@@ -316,9 +322,11 @@
 "Talos",
 "Sages",
 "F.S. Blumm",
-"Vanessa Wagner"
+"Vanessa Wagner",
+"Hauschka",
+"Anne Müller"
 ],
-"records": 63
+"records": 69
 },
 {
 "id": "ragtime",
@@ -372,9 +380,12 @@
 "Traditional Jazz Studio",
 "Diane Schuur & Count Basie Orchestra",
 "Jools Holland And His Rhythm & Blues Orchestra",
-"Crispian Steele-Perkins"
+"Crispian Steele-Perkins",
+"Frank Sinatra",
+"Count Basie Orchestra",
+"Duke Ellington"
 ],
-"records": 7
+"records": 87
 },
 {
 "id": "bebop",
@@ -399,9 +410,13 @@
 "Charlie Parker",
 "Dizzy Gillespie",
 "Sonny Stitt",
-"Sonny Rollins"
+"Sonny Rollins",
+"Thelonious Monk",
+"Thelonious Monk Septet",
+"The Thelonious Monk Orchestra",
+"Ernie Henry And Clark Terry"
 ],
-"records": 3
+"records": 19
 },
 {
 "id": "cool",
@@ -428,9 +443,11 @@
 "Chet Baker",
 "Chet Baker Quartet",
 "Stan Getz",
-"The Oscar Peterson Trio"
+"The Oscar Peterson Trio",
+"Gerry Mulligan",
+"Dudley Moore Trio"
 ],
-"records": 9
+"records": 11
 },
 {
 "id": "spiritual",
@@ -457,9 +474,10 @@
 "Pharoah Sanders",
 "Byard Lancaster",
 "Steve Reid",
-"Lloyd Miller"
+"Lloyd Miller",
+"McCoy Tyner Trio"
 ],
-"records": 6
+"records": 8
 },
 {
 "id": "fusion",
@@ -483,9 +501,11 @@
 ],
 "artists": [
 "Roy Ayers",
-"Henri Texier Strada Sextet"
+"Henri Texier Strada Sextet",
+"Ramsey Lewis",
+"Dorothy Ashby"
 ],
-"records": 5
+"records": 14
 },
 {
 "id": "acidjazz",
@@ -549,9 +569,11 @@
 "King Britt",
 "Julien Dyne",
 "Portico Quartet",
-"Lizzy Parks"
+"Lizzy Parks",
+"Bugz In The Attic",
+"Atjazz"
 ],
-"records": 27
+"records": 32
 },
 {
 "id": "blues",
@@ -653,9 +675,11 @@
 "Chaka Khan",
 "Rufus",
 "Charles Walker",
-"Simone Jay"
+"Simone Jay",
+"Otis Redding",
+"Carla Thomas"
 ],
-"records": 9
+"records": 23
 },
 {
 "id": "northern",
@@ -820,9 +844,10 @@
 ],
 "artists": [
 "Sérgio Mendes",
-"Brasil '66"
+"Brasil '66",
+"Antonio Carlos Jobim"
 ],
-"records": 1
+"records": 3
 },
 {
 "id": "tango",
@@ -846,7 +871,7 @@
 "Gotan Project",
 "Tanghetto"
 ],
-"records": 6
+"records": 7
 },
 {
 "id": "ska",
@@ -897,9 +922,10 @@
 "Bob Marley & The Wailers",
 "The Congos",
 "Sly & Robbie",
-"Devon Russell"
+"Devon Russell",
+"Horace Andy"
 ],
-"records": 4
+"records": 6
 },
 {
 "id": "dub",
@@ -924,9 +950,10 @@
 "The Congos",
 "Sly & Robbie",
 "Fat Freddy's Drop",
-"Bedouin Soundclash"
+"Bedouin Soundclash",
+"King Tubby"
 ],
-"records": 6
+"records": 7
 },
 {
 "id": "soundsystem",
@@ -970,9 +997,11 @@
 "Major Lazer – Guns Don't Kill People... Lazers Do (2009)"
 ],
 "artists": [
-"Major Lazer"
+"Major Lazer",
+"Dawn Penn",
+"Yellowman"
 ],
-"records": 1
+"records": 3
 },
 {
 "id": "afrobeat",
@@ -995,9 +1024,11 @@
 "artists": [
 "Tony Allen",
 "Jimi Tenor",
-"Lafayette Afro Rock Band"
+"Lafayette Afro Rock Band",
+"Ebo Taylor",
+"Hugh Masekela"
 ],
-"records": 2
+"records": 4
 },
 {
 "id": "ethiojazz",
@@ -1141,9 +1172,10 @@
 "The Rolling Stones",
 "The Who",
 "Them",
-"The Spencer Davis Group"
+"The Spencer Davis Group",
+"Small Faces"
 ],
-"records": 10
+"records": 11
 },
 {
 "id": "psych",
@@ -1232,7 +1264,7 @@
 "Kraftwerk",
 "Tangerine Dream"
 ],
-"records": 2
+"records": 12
 },
 {
 "id": "prog",
@@ -1278,9 +1310,10 @@
 "David Bowie – Low (1977)"
 ],
 "artists": [
-"David Bowie"
+"David Bowie",
+"Elton John"
 ],
-"records": 3
+"records": 64
 },
 {
 "id": "punk",
@@ -1309,7 +1342,7 @@
 "The Jam",
 "Green Day"
 ],
-"records": 6
+"records": 12
 },
 {
 "id": "postpunk",
@@ -1333,9 +1366,10 @@
 "artists": [
 "Joy Division",
 "The Pogues",
-"U2"
+"U2",
+"Talking Heads"
 ],
-"records": 3
+"records": 6
 },
 {
 "id": "synthpop",
@@ -1365,7 +1399,7 @@
 "Marsheaux",
 "Saint Etienne"
 ],
-"records": 11
+"records": 12
 },
 {
 "id": "usalt",
@@ -1399,7 +1433,7 @@
 "Sarah McLachlan",
 "Howie Beck"
 ],
-"records": 15
+"records": 16
 },
 {
 "id": "madchester",
@@ -1453,9 +1487,10 @@
 "Catatonia",
 "The Verve",
 "Manic Street Preachers",
-"Gomez"
+"Gomez",
+"Blur"
 ],
-"records": 16
+"records": 17
 },
 {
 "id": "indie2000",
@@ -1510,9 +1545,12 @@
 "Erlend Øye",
 "The Whitest Boy Alive",
 "Gold Panda",
-"William Tyler"
+"William Tyler",
+"Caribou",
+"Animal Collective",
+"Efterklang"
 ],
-"records": 23
+"records": 34
 },
 {
 "id": "nordic",
@@ -1541,7 +1579,7 @@
 "Kiasmos",
 "Loreen"
 ],
-"records": 10
+"records": 24
 },
 {
 "id": "hiphop",
@@ -1563,9 +1601,10 @@
 "Grandmaster Flash – The Adventures Of Grandmaster Flash On The Wheels Of Steel (1981)"
 ],
 "artists": [
-"Sugarhill Gang"
+"Sugarhill Gang",
+"Grandmaster Flash"
 ],
-"records": 1
+"records": 2
 },
 {
 "id": "electro",
@@ -1627,9 +1666,10 @@
 "Fugees",
 "Eminem",
 "InI",
-"Deda"
+"Deda",
+"Snoop Dogg"
 ],
-"records": 15
+"records": 18
 },
 {
 "id": "turntablism",
@@ -1698,9 +1738,11 @@
 "Mr. Scruff",
 "DJ Spinna",
 "Blue Boy",
-"Dobie"
+"Dobie",
+"Dabrye",
+"Samiyam"
 ],
-"records": 28
+"records": 46
 },
 {
 "id": "underground",
@@ -1735,7 +1777,7 @@
 "Roots Manuva",
 "Abdominal"
 ],
-"records": 10
+"records": 12
 },
 {
 "id": "beatscene",
@@ -1761,9 +1803,10 @@
 "J Dilla",
 "Jay Dee",
 "Flying Lotus",
-"Robot Koch"
+"Robot Koch",
+"Samiyam"
 ],
-"records": 8
+"records": 13
 },
 {
 "id": "grime",
@@ -1782,8 +1825,14 @@
 "landmarks": [
 "Dizzee Rascal – Boy In Da Corner (2003)"
 ],
-"artists": [],
-"records": 0
+"artists": [
+"Terror Danjah",
+"D1",
+"Kano",
+"Dub War",
+"J:Kenzo"
+],
+"records": 9
 },
 {
 "id": "globalbass",
@@ -1805,9 +1854,10 @@
 ],
 "artists": [
 "M.I.A.",
-"Major Lazer"
+"Major Lazer",
+"Spoek Mathambo"
 ],
-"records": 2
+"records": 3
 },
 {
 "id": "disco",
@@ -1843,7 +1893,7 @@
 "Studio 54",
 "Brooklyn Express"
 ],
-"records": 12
+"records": 13
 },
 {
 "id": "postdisco",
@@ -1870,7 +1920,7 @@
 "Madonna",
 "Ray Parker Jr."
 ],
-"records": 4
+"records": 15
 },
 {
 "id": "chicagohouse",
@@ -1891,8 +1941,12 @@
 "Jesse Saunders – On And On (1984)",
 "Marshall Jefferson – Move Your Body (1986)"
 ],
-"artists": [],
-"records": 0
+"artists": [
+"Derrick Carter",
+"Green Velvet",
+"Robert Owens"
+],
+"records": 3
 },
 {
 "id": "acid",
@@ -1914,9 +1968,10 @@
 ],
 "artists": [
 "A Guy Called Gerald",
-"Luke Vibert"
+"Luke Vibert",
+"808 State"
 ],
-"records": 6
+"records": 19
 },
 {
 "id": "garage",
@@ -1946,9 +2001,17 @@
 "Joey Negro",
 "Nick Holder",
 "Louise Clare Marshall",
-"Silicone Soul"
+"Silicone Soul",
+"Larry Levan",
+"Osunlade",
+"Jerome Sydenham",
+"Derrick Carter",
+"Robert Owens",
+"Âme",
+"Dixon",
+"Tokyo Black Star"
 ],
-"records": 15
+"records": 43
 },
 {
 "id": "detroit",
@@ -1973,9 +2036,13 @@
 "artists": [
 "Carl Craig",
 "Kelli Hand",
-"Sean Deason"
+"Sean Deason",
+"Moodymann",
+"Recloose",
+"James T. Cotton",
+"Detroit Grand Pubahs"
 ],
-"records": 3
+"records": 9
 },
 {
 "id": "ebm",
@@ -2024,9 +2091,12 @@
 "Orbital",
 "Moby",
 "Gez Varley",
-"Xpansions"
+"Xpansions",
+"808 State",
+"The KLF",
+"The Justified Ancients Of Mu Mu"
 ],
-"records": 17
+"records": 41
 },
 {
 "id": "proghouse",
@@ -2065,9 +2135,12 @@
 "Luke Abbott",
 "Gui Boratto",
 "Camilo Tirado",
-"The Animal Spirits"
+"The Animal Spirits",
+"Fairmont",
+"James Zabiela",
+"Ricardo Tobar"
 ],
-"records": 57
+"records": 129
 },
 {
 "id": "techno90",
@@ -2097,9 +2170,24 @@
 "Laurent Garnier",
 "Adam Beyer",
 "Marco Carola",
-"Heidi"
+"Heidi",
+"Marcel Dettmann",
+"Ben Klock",
+"Planetary Assault Systems",
+"Slam",
+"Technasia",
+"Ricardo Villalobos",
+"Len Faki",
+"Shed",
+"Perc",
+"Umek",
+"Ken Ishii",
+"Gaetano Parisio",
+"Dubfire",
+"Marcel Fengler",
+"Norman Nodge"
 ],
-"records": 9
+"records": 66
 },
 {
 "id": "frenchtouch",
@@ -2132,7 +2220,7 @@
 "The Supermen Lovers",
 "DJ Deep"
 ],
-"records": 15
+"records": 18
 },
 {
 "id": "techhouse",
@@ -2170,9 +2258,27 @@
 "Modeselektor",
 "Siriusmo",
 "Harry Axt",
-"Kate Wax"
+"Kate Wax",
+"Michael Mayer",
+"Superpitcher",
+"Kaito",
+"Thomas Fehlmann",
+"Tobias Thomas",
+"Paul Kalkbrenner",
+"Ellen Allien",
+"Dominik Eulberg",
+"Steve Bug",
+"Märtini Brös.",
+"Isolée",
+"DJ Koze",
+"Robag Wruhme",
+"Matias Aguayo",
+"Extrawelt",
+"Nick Höppner",
+"Justus Köhncke",
+"Reinhard Voigt"
 ],
-"records": 25
+"records": 175
 },
 {
 "id": "electroclash",
@@ -2209,9 +2315,14 @@
 "Vitalic",
 "Ewan Pearson",
 "Tocadisco",
-"Black Devil"
+"Black Devil",
+"Mr. Oizo",
+"SebastiAn",
+"Gaspard Augé",
+"Felix Da Housecat",
+"Kill Memory Crash"
 ],
-"records": 26
+"records": 49
 },
 {
 "id": "nudisco",
@@ -2237,9 +2348,15 @@
 "Mako",
 "Mr. Bristow",
 "Prosper",
-"Badboe"
+"Badboe",
+"Lindstrøm",
+"Tensnake",
+"Aeroplane",
+"Tornado Wallace",
+"Jacques Renault",
+"Daniel Wang"
 ],
-"records": 6
+"records": 15
 },
 {
 "id": "jungle",
@@ -2263,9 +2380,15 @@
 "artists": [
 "Shy FX",
 "T Power",
-"4 Hero"
+"4 Hero",
+"Studio Pressure",
+"Goldie",
+"Origin Unknown",
+"Doc Scott",
+"Ram Trilogy",
+"Aquarius"
 ],
-"records": 2
+"records": 16
 },
 {
 "id": "dnb",
@@ -2297,9 +2420,27 @@
 "Nu:Tone",
 "John B",
 "Kosheen",
-"DYL"
+"DYL",
+"Photek",
+"Logistics",
+"Sub Focus",
+"Chase & Status",
+"Camo & Krooked",
+"Netsky",
+"Calibre",
+"Noisia",
+"Black Sun Empire",
+"Commix",
+"Wilkinson",
+"Lomax",
+"Xample",
+"Makoto",
+"Fanu",
+"Icicle",
+"SpectraSoul",
+"Pendulum"
 ],
-"records": 13
+"records": 72
 },
 {
 "id": "bigbeat",
@@ -2333,7 +2474,7 @@
 "The Crystal Method",
 "Death In Vegas"
 ],
-"records": 50
+"records": 51
 },
 {
 "id": "breaks",
@@ -2364,7 +2505,7 @@
 "Soul Of Man",
 "Phantom Beats"
 ],
-"records": 17
+"records": 19
 },
 {
 "id": "ukg",
@@ -2384,8 +2525,13 @@
 "landmarks": [
 "MJ Cole – Sincere (1998)"
 ],
-"artists": [],
-"records": 0
+"artists": [
+"Horsepower Productions",
+"El-B",
+"TRG",
+"The Streets"
+],
+"records": 11
 },
 {
 "id": "dubstep",
@@ -2415,9 +2561,32 @@
 "Youngsta",
 "Zomby",
 "Ramadanman",
-"Martyn"
+"Martyn",
+"Benga",
+"Coki",
+"Pinch",
+"Shackleton",
+"Appleblim",
+"Pearson Sound",
+"Joker",
+"Rusko",
+"Caspa",
+"Magnetic Man",
+"Ikonika",
+"Darkstar",
+"Scuba",
+"Joy Orbison",
+"Addison Groove",
+"King Midas Sound",
+"Cooly G",
+"DVA",
+"Doctor P",
+"Trolley Snatcha",
+"Headhunter",
+"DJ Distance",
+"Ben UFO"
 ],
-"records": 12
+"records": 86
 },
 {
 "id": "ambienthouse",
@@ -2445,9 +2614,11 @@
 "Biosphere",
 "Tom Middleton",
 "Lemon Jelly",
-"Fred Deakin"
+"Fred Deakin",
+"The Orb",
+"The KLF"
 ],
-"records": 22
+"records": 29
 },
 {
 "id": "psy",
@@ -2471,9 +2642,10 @@
 "artists": [
 "Hallucinogen",
 "Shpongle",
-"Ott"
+"Ott",
+"Son Kite"
 ],
-"records": 4
+"records": 5
 },
 {
 "id": "idm",
@@ -2508,9 +2680,15 @@
 "Oneohtrix Point Never",
 "Aardvarck",
 "Murcof",
-"Dub Tractor"
+"Dub Tractor",
+"Seefeel",
+"Kid606",
+"Telefon Tel Aviv",
+"The Flashbulb",
+"Proem",
+"Tadd Mullinix"
 ],
-"records": 37
+"records": 60
 },
 {
 "id": "triphop",
@@ -2544,7 +2722,7 @@
 "Bomb The Bass",
 "Rae & Christian"
 ],
-"records": 26
+"records": 37
 },
 {
 "id": "downtempo",
@@ -2582,7 +2760,7 @@
 "Beth Hirsch",
 "Moby"
 ],
-"records": 40
+"records": 41
 },
 {
 "id": "melodic",
@@ -2614,9 +2792,12 @@
 "Tomora",
 "Purity Ring",
 "Bicep",
-"Floating Points"
+"Floating Points",
+"Tycho",
+"Shigeto",
+"Nathan Fake"
 ],
-"records": 28
+"records": 51
 }
 ],
 "links": [
