@@ -1,4 +1,4 @@
-# Record Collection
+# Music Collection
 
 An interactive map of a record collection: who connects to whom, where the styles come from, every record by year, and the full catalogue with links to Discogs and Wikipedia.
 

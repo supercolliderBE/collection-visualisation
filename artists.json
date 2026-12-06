@@ -48,10 +48,7 @@
 "about": "Talking Heads frontman"
 },
 "Talking Heads": {
-"outside": true,
-"genre": "Rock & Pop",
-"wiki": "Talking Heads",
-"about": "New York new-wave band"
+"wiki": "Talking Heads"
 },
 "Roxy Music": {
 "outside": true,
@@ -78,10 +75,7 @@
 "about": "British band"
 },
 "Thom Yorke": {
-"outside": true,
-"genre": "Rock & Pop",
-"wiki": "Thom Yorke",
-"about": "Radiohead singer"
+"wiki": "Thom Yorke"
 },
 "Atoms For Peace": {
 "outside": true,
@@ -90,10 +84,7 @@
 "about": "Thom Yorke, Flea and Nigel Godrich"
 },
 "Ellen Allien": {
-"outside": true,
-"genre": "Techno & Minimal",
-"wiki": "Ellen Allien",
-"about": "Berlin DJ and BPitch Control founder"
+"wiki": "Ellen Allien"
 },
 "Tricky": {
 "outside": true,
@@ -102,10 +93,7 @@
 "about": "Bristol rapper, early Massive Attack"
 },
 "Horace Andy": {
-"outside": true,
-"genre": "Funk, Soul & Jazz",
-"wiki": "Horace Andy",
-"about": "Jamaican reggae singer"
+"wiki": "Horace Andy"
 },
 "Elizabeth Fraser": {
 "outside": true,
@@ -264,10 +252,7 @@
 "about": "Rod Stewart and Ron Wood's band"
 },
 "The Orb": {
-"outside": true,
-"genre": "Ambient & Experimental",
-"wiki": "The Orb",
-"about": "Ambient house pioneers"
+"wiki": "The Orb"
 },
 "David Gilmour": {
 "outside": true,
@@ -402,16 +387,10 @@
 "about": "Erlend Øye's folk duo"
 },
 "Lindstrøm": {
-"outside": true,
-"genre": "House & Disco",
-"wiki": "Lindstrøm (musician)",
-"about": "Norwegian space-disco producer"
+"wiki": "Lindstrøm"
 },
 "Magnetic Man": {
-"outside": true,
-"genre": "Drum & Bass and Dubstep",
-"wiki": "Magnetic Man",
-"about": "Skream, Benga and Artwork"
+"wiki": "Magnetic Man"
 },
 "Talkin' Loud": {
 "outside": true,
@@ -426,10 +405,7 @@
 "about": "Masters At Work's live project"
 },
 "Quincy Jones": {
-"outside": true,
-"genre": "Funk, Soul & Jazz",
-"wiki": "Quincy Jones",
-"about": "Producer of Thriller and Bad"
+"wiki": "Quincy Jones"
 },
 "Paul McCartney": {
 "outside": true,
@@ -653,1508 +629,3767 @@
 "wiki": "Skrillex",
 "about": "American producer"
 },
-"Mavis": {
-"wiki": null
-},
-"Flevans": {
-"wiki": "Flevans"
-},
-"United Future Organization": {
-"wiki": "United Future Organization"
-},
-"Lazy Fat People": {
-"wiki": null
-},
-"The Congos": {
-"wiki": "The Congos"
-},
-"X-Press 2": {
-"wiki": "X-Press 2"
-},
-"The Clash": {
-"wiki": "The Clash"
-},
-"Loreen": {
-"wiki": "Loreen (singer)"
-},
-"Luke Abbott": {
-"wiki": "Luke Abbott"
-},
-"King Creosote": {
-"wiki": "King Creosote"
-},
-"The Prodigy": {
-"wiki": "The Prodigy"
-},
-"Stardust": {
-"wiki": "Stardust (band)"
-},
-"De La Soul": {
-"wiki": "De La Soul"
-},
-"A Dog Named Rodriguez a.k.a. DJ MCD": {
-"wiki": "A Dog Named Rodriguez a.k.a. DJ MCD"
-},
-"Kosheen": {
-"wiki": "Kosheen"
-},
-"The Chap": {
-"wiki": null
-},
-"Sugarhill Gang": {
-"wiki": "Sugarhill Gang"
-},
-"PopChop": {
-"wiki": "PopChop"
-},
-"Depeche Mode": {
-"wiki": "Depeche Mode"
-},
-"Kieran Hebden": {
-"wiki": "Four Tet"
-},
-"R.E.M.": {
-"wiki": "R.E.M."
-},
-"The White Stripes": {
-"wiki": "The White Stripes"
-},
-"Mr. Bristow": {
-"wiki": "Mr. Bristow"
-},
-"Murcof": {
-"wiki": "Murcof"
-},
-"T Power": {
-"wiki": "T Power"
-},
-"Red Hot Chili Peppers": {
-"wiki": "Red Hot Chili Peppers"
-},
-"The Temptations": {
-"wiki": "The Temptations"
-},
-"Ray Parker Jr.": {
-"wiki": "Ray Parker Jr."
-},
-"Nils Frahm": {
-"wiki": "Nils Frahm"
-},
-"Dave Clarke": {
-"wiki": "Dave Clarke"
-},
-"Lamb": {
-"wiki": "Lamb (band)"
-},
-"Jay Dee": {
-"wiki": "J Dilla"
-},
-"Fred Falke": {
-"wiki": "Fred Falke"
-},
-"SST": {
-"wiki": null
-},
-"Rufus Thomas": {
-"wiki": "Rufus Thomas"
-},
-"Skream": {
-"wiki": "Skream"
-},
-"The Pogues": {
-"wiki": "The Pogues"
+"Tish": {
+"wiki": "Tish"
 },
 "Marvin Gaye": {
 "wiki": "Marvin Gaye"
 },
-"DJ Hyper": {
-"wiki": "DJ Hyper"
-},
-"Lafayette Afro Rock Band": {
-"wiki": "Lafayette Afro Rock Band"
-},
-"Annie": {
-"wiki": "Annie (singer)"
-},
-"Brian Eno": {
-"wiki": "Brian Eno"
-},
-"Vanessa Wagner": {
-"wiki": "Vanessa Wagner"
-},
-"London Symphony Orchestra": {
-"wiki": "London Symphony Orchestra"
-},
-"Joe Hisaishi": {
-"wiki": "Joe Hisaishi"
-},
-"The Avalanches": {
-"wiki": "The Avalanches"
-},
-"AC/DC": {
-"wiki": "AC/DC"
-},
-"Hu Vibrational": {
-"wiki": "Hu Vibrational"
-},
-"Kruder & Dorfmeister": {
-"wiki": "Kruder & Dorfmeister"
-},
-"Mako": {
-"wiki": null
-},
-"Greg Wilson": {
-"wiki": "Greg Wilson"
-},
-"UNKLE": {
-"wiki": "UNKLE"
-},
-"Boards Of Canada": {
-"wiki": "Boards Of Canada"
-},
-"Henrik Schwarz": {
-"wiki": "Henrik Schwarz"
-},
-"Jean-Michel Jarre": {
-"wiki": "Jean-Michel Jarre"
-},
-"William Tyler": {
-"wiki": "William Tyler"
-},
-"Jerome Derradji": {
-"wiki": "Jerome Derradji"
-},
-"Tomora": {
-"wiki": null
-},
-"Osymyso": {
-"wiki": "Osymyso"
-},
-"Clint Mansell": {
-"wiki": "Clint Mansell"
-},
-"Legends Of The Underground": {
-"wiki": "Legends Of The Underground"
-},
-"Sages": {
-"wiki": null
-},
-"The Meters": {
-"wiki": "The Meters"
-},
-"Boba Fettucini": {
-"wiki": "Boba Fettucini"
-},
-"Meat Katie": {
-"wiki": "Meat Katie"
-},
-"Mono": {
-"wiki": "Mono (British band)"
-},
-"Mantaray": {
-"wiki": null
-},
-"Howie Beck": {
-"wiki": "Howie Beck"
-},
-"Roger Sanchez": {
-"wiki": "Roger Sanchez"
-},
-"Richie Hawtin": {
-"wiki": "Richie Hawtin"
-},
-"Mac Quayle": {
-"wiki": "Mac Quayle"
-},
-"Kylie Auldist": {
-"wiki": "Kylie Auldist"
-},
-"Elite Force": {
-"wiki": null
-},
-"DYL": {
-"wiki": null
-},
-"Lloyd Miller": {
-"wiki": "Lloyd Miller"
-},
-"Todd Terje": {
-"wiki": "Todd Terje"
-},
-"Jimmy Edgar": {
-"wiki": "Jimmy Edgar"
-},
-"Xpansions": {
-"wiki": "Xpansions"
-},
-"Rob Clouth": {
-"wiki": "Rob Clouth"
-},
-"Daft Punk": {
-"wiki": "Daft Punk"
-},
-"Lemon Jelly": {
-"wiki": "Lemon Jelly"
-},
-"Julianna Barwick": {
-"wiki": "Julianna Barwick"
-},
-"Christian Prommer's Drumlesson": {
-"wiki": "Christian Prommer's Drumlesson"
-},
-"The Pharcyde": {
-"wiki": "The Pharcyde"
-},
-"Erlend Øye": {
-"wiki": "Erlend Øye"
-},
-"Dizzy Gillespie": {
-"wiki": "Dizzy Gillespie"
-},
-"Mathew Jonson": {
-"wiki": "Mathew Jonson"
-},
-"The Who": {
-"wiki": "The Who"
-},
-"Nick Holder": {
-"wiki": "Nick Holder"
-},
-"Booka Shade": {
-"wiki": "Booka Shade"
-},
-"CK": {
-"wiki": null
-},
-"DJ Bootsie": {
-"wiki": "DJ Bootsie"
-},
-"Cobblestone Jazz": {
-"wiki": "Cobblestone Jazz"
-},
-"The Dynamites": {
-"wiki": "The Dynamites"
-},
-"Brasil '66": {
-"wiki": "Brasil '66"
-},
-"Charles Walker": {
-"wiki": "Charles Walker"
-},
-"M.A.N.D.Y.": {
-"wiki": "M.A.N.D.Y."
-},
-"Sidney Bechet": {
-"wiki": "Sidney Bechet"
-},
-"Little Man Tate": {
-"wiki": "Little Man Tate"
-},
-"The Herbaliser": {
-"wiki": "The Herbaliser"
-},
-"Tokyo Ska Paradise Orchestra": {
-"wiki": "Tokyo Ska Paradise Orchestra"
-},
-"Sebastian Plano": {
-"wiki": "Sebastian Plano"
-},
-"Massive Attack": {
-"wiki": "Massive Attack"
-},
-"Rival Consoles": {
-"wiki": "Rival Consoles"
-},
-"Meat Loaf": {
-"wiki": "Meat Loaf"
-},
-"Basement Jaxx": {
-"wiki": "Basement Jaxx"
-},
-"Autechre": {
-"wiki": "Autechre"
-},
-"Sly & Robbie": {
-"wiki": "Sly & Robbie"
-},
-"Jazzanova": {
-"wiki": "Jazzanova"
-},
-"Flying Lotus": {
-"wiki": "Flying Lotus"
-},
-"Groove Armada": {
-"wiki": "Groove Armada"
-},
-"Tocadisco": {
-"wiki": "Tocadisco"
-},
-"New Order": {
-"wiki": "New Order"
-},
-"David Holmes": {
-"wiki": "David Holmes"
-},
-"Fugees": {
-"wiki": "Fugees"
-},
-"Soul Of Man": {
-"wiki": "Soul Of Man"
-},
-"DJ Jazzy Jeff": {
-"wiki": "DJ Jazzy Jeff"
-},
-"Miles Davis": {
-"wiki": "Miles Davis"
-},
-"The Stone Roses": {
-"wiki": "The Stone Roses"
-},
-"Maceo Parker": {
-"wiki": "Maceo Parker"
-},
-"The Reflex": {
-"wiki": "The Reflex"
-},
-"Lo-Fidelity Allstars": {
-"wiki": "Lo-Fidelity Allstars"
-},
-"Alanis Morissette": {
-"wiki": "Alanis Morissette"
-},
-"Fred Deakin": {
-"wiki": "Fred Deakin"
-},
-"Lee Hazlewood": {
-"wiki": "Lee Hazlewood"
-},
-"Funkadelic": {
-"wiki": "Funkadelic"
-},
-"Minus 8": {
-"wiki": "Minus 8"
-},
-"Leftfield": {
-"wiki": "Leftfield"
-},
-"Stan Getz": {
-"wiki": "Stan Getz"
-},
-"Wesley Matsell": {
-"wiki": "Wesley Matsell"
-},
-"Keiichi Sokabe": {
-"wiki": "Keiichi Sokabe"
-},
-"Trentemøller": {
-"wiki": "Trentemøller"
-},
-"DJ Yoda": {
-"wiki": "DJ Yoda"
-},
-"Natural-Self": {
-"wiki": null
-},
-"The Spencer Davis Group": {
-"wiki": "The Spencer Davis Group"
-},
-"Underworld": {
-"wiki": "Underworld"
-},
-"DJ Vadim": {
-"wiki": "DJ Vadim"
-},
-"MFSB": {
-"wiki": "MFSB"
-},
-"Youngsta": {
-"wiki": "Youngsta"
-},
-"Four Tet": {
-"wiki": "Four Tet"
-},
-"Propellerheads": {
-"wiki": "Propellerheads"
-},
-"Shy FX": {
-"wiki": "Shy FX"
-},
-"Milosh": {
-"wiki": "Milosh"
-},
-"Hybrid": {
-"wiki": "Hybrid (British band)"
-},
-"Laurent Garnier": {
-"wiki": "Laurent Garnier"
-},
-"Black Devil": {
-"wiki": "Black Devil"
-},
-"Walls": {
-"wiki": null
-},
-"⣎⡇ꉺლ༽இ•̛)ྀ◞ ༎ຶ ༽ৣৢ؞ৢ؞ؖ ꉺლ": {
-"wiki": "⣎⡇ꉺლ༽இ•̛)ྀ◞ ༎ຶ ༽ৣৢ؞ৢ؞ؖ ꉺლ"
-},
-"The Fratellis": {
-"wiki": "The Fratellis"
-},
-"Stereo MC's": {
-"wiki": "Stereo MC's"
-},
-"Michael Jackson": {
-"wiki": "Michael Jackson"
-},
-"Green Day": {
-"wiki": "Green Day"
-},
-"Radiohead": {
-"wiki": "Radiohead"
-},
-"Kerri Chandler": {
-"wiki": "Kerri Chandler"
-},
-"Them": {
-"wiki": "Them (band)"
-},
-"Chaka Khan": {
-"wiki": "Chaka Khan"
-},
-"Penguin Cafe Orchestra": {
-"wiki": "Penguin Cafe Orchestra"
-},
-"James Brown": {
-"wiki": "James Brown"
-},
-"Larry Gold": {
-"wiki": "Larry Gold"
-},
-"Mike Oldfield": {
-"wiki": "Mike Oldfield"
-},
-"J-Live": {
-"wiki": "J-Live"
-},
-"Talos": {
-"wiki": null
-},
-"A Guy Called Gerald": {
-"wiki": "A Guy Called Gerald"
-},
-"Alloy Mental": {
-"wiki": "Alloy Mental"
-},
-"Sonny Rollins": {
-"wiki": "Sonny Rollins"
-},
-"Superdefekt": {
-"wiki": "Superdefekt"
-},
-"Fat Freddy's Drop": {
-"wiki": "Fat Freddy's Drop"
-},
-"Zomby": {
-"wiki": "Zomby"
-},
-"Nu:Tone": {
-"wiki": "Nu:Tone"
-},
-"Studio 54": {
-"wiki": "Studio 54"
-},
-"Phantom Beats": {
-"wiki": "Phantom Beats"
-},
-"Cliff Martinez": {
-"wiki": "Cliff Martinez"
-},
-"The Beatles": {
-"wiki": "The Beatles"
-},
-"RY X": {
-"wiki": "RY X"
-},
-"Da Damn Phreak Noize Phunk": {
-"wiki": "Da Damn Phreak Noize Phunk"
-},
-"AIR": {
-"wiki": "Air (French band)"
-},
-"DJ Food": {
-"wiki": "DJ Food"
-},
-"Tanghetto": {
-"wiki": "Tanghetto"
-},
-"Shantel": {
-"wiki": "Shantel"
-},
-"Johnny Cash": {
-"wiki": "Johnny Cash"
-},
-"Mr. Thing": {
-"wiki": "Mr. Thing"
-},
-"Gablé": {
-"wiki": null
-},
-"Trüby Trio": {
-"wiki": "Trüby Trio"
-},
-"Pharoah Sanders": {
-"wiki": "Pharoah Sanders"
-},
-"David Bowie": {
-"wiki": "David Bowie"
-},
-"Timo Maas": {
-"wiki": "Timo Maas"
-},
-"Avus": {
-"wiki": null
-},
-"Frankie Feliciano": {
-"wiki": "Frankie Feliciano"
-},
-"Tony Allen": {
-"wiki": "Tony Allen"
-},
-"The Three Degrees": {
-"wiki": "The Three Degrees"
-},
-"Funky Bijou": {
-"wiki": "Funky Bijou"
-},
-"Ella Fitzgerald": {
-"wiki": "Ella Fitzgerald"
-},
-"Diane Schuur & Count Basie Orchestra": {
-"wiki": "Diane Schuur & Count Basie Orchestra"
-},
-"Oneohtrix Point Never": {
-"wiki": "Oneohtrix Point Never"
-},
-"Bedouin Soundclash": {
-"wiki": "Bedouin Soundclash"
-},
-"Cyantific": {
-"wiki": "Cyantific"
-},
-"Freq Nasty": {
-"wiki": "Freq Nasty"
-},
-"Julien Dyne": {
-"wiki": "Julien Dyne"
-},
-"The MFA": {
-"wiki": "The MFA"
-},
-"Stanton Warriors": {
-"wiki": "Stanton Warriors"
-},
-"Alter Ego": {
-"wiki": "Alter Ego (German band)"
-},
-"Rae & Christian": {
-"wiki": "Rae & Christian"
-},
-"DJ Format": {
-"wiki": "DJ Format"
-},
-"Ramadanman": {
-"wiki": "Ramadanman"
-},
-"Burial": {
-"wiki": "Burial (musician)"
-},
-"Henri Texier Strada Sextet": {
-"wiki": "Henri Texier Strada Sextet"
-},
-"DJ Hatcha": {
-"wiki": "DJ Hatcha"
-},
-"Breakestra": {
-"wiki": "Breakestra"
-},
-"St Germain": {
-"wiki": "St Germain"
-},
-"Mint Royale": {
-"wiki": "Mint Royale"
-},
-"Studio Ghibli": {
-"wiki": "Studio Ghibli"
-},
-"Muro": {
-"wiki": null
-},
-"Susumu Yokota": {
-"wiki": "Susumu Yokota"
-},
-"Jools Holland And His Rhythm & Blues Orchestra": {
-"wiki": "Jools Holland And His Rhythm & Blues Orchestra"
-},
-"Ron Wood": {
-"wiki": "Ron Wood"
-},
-"Beth Hirsch": {
-"wiki": "Beth Hirsch"
-},
-"Rufus": {
-"wiki": "Rufus (band)"
-},
-"Garbage": {
-"wiki": "Garbage (band)"
-},
-"Mary Lattimore": {
-"wiki": "Mary Lattimore"
-},
-"The Higher Intelligence Agency": {
-"wiki": "The Higher Intelligence Agency"
-},
-"Dani Siciliano": {
-"wiki": "Dani Siciliano"
-},
-"Bentley Rhythm Ace": {
-"wiki": "Bentley Rhythm Ace"
-},
-"Rod Stewart": {
-"wiki": "Rod Stewart"
-},
-"2 Many DJ's": {
-"wiki": "2 Many DJ's"
-},
-"Jean-Jacques Perrey": {
-"wiki": "Jean-Jacques Perrey"
-},
-"Cypress Hill": {
-"wiki": "Cypress Hill"
-},
-"Kate Wax": {
-"wiki": "Kate Wax"
-},
-"Bob Blank": {
-"wiki": "Bob Blank"
-},
-"Evil Nine": {
-"wiki": "Evil Nine"
-},
-"Minilogue": {
-"wiki": "Minilogue"
-},
-"Volume All*Star": {
-"wiki": "Volume All*Star"
-},
-"Sonny Stitt": {
-"wiki": "Sonny Stitt"
-},
-"Miss Kittin": {
-"wiki": "Miss Kittin"
-},
-"Kaos": {
-"wiki": null
-},
-"Lonnie Donegan": {
-"wiki": "Lonnie Donegan"
-},
-"Purity Ring": {
-"wiki": "Purity Ring"
-},
-"King Britt": {
-"wiki": "King Britt"
-},
-"Erol Alkan": {
-"wiki": "Erol Alkan"
-},
-"The Herbaliser Band": {
-"wiki": "The Herbaliser Band"
-},
-"DJ Rum": {
-"wiki": "DJ Rum"
-},
-"RZA": {
-"wiki": "RZA"
-},
-"Sugar Cane": {
-"wiki": null
-},
-"Floating Points": {
-"wiki": "Floating Points"
-},
-"Monty Python": {
-"wiki": "Monty Python"
-},
-"Mental Blox": {
-"wiki": null
-},
-"Apparat": {
-"wiki": "Apparat (musician)"
-},
-"Marley Marl": {
-"wiki": "Marley Marl"
-},
-"Faithless": {
-"wiki": "Faithless"
-},
-"Silicone Soul": {
-"wiki": "Silicone Soul"
-},
-"Ali B": {
-"wiki": null
-},
-"Walter Gibbons": {
-"wiki": "Walter Gibbons"
-},
-"Sofi Paez": {
-"wiki": "Sofi Paez"
-},
-"Etta James": {
-"wiki": "Etta James"
-},
-"Ghost Cauldron": {
-"wiki": "Ghost Cauldron"
-},
-"Aphex Twin": {
-"wiki": "Aphex Twin"
-},
-"Bobbito": {
-"wiki": "Bobbito"
-},
-"Ed Côrtes": {
-"wiki": "Ed Côrtes"
-},
-"Tangerine Dream": {
-"wiki": "Tangerine Dream"
-},
-"Etten": {
-"wiki": null
-},
-"Soulwax": {
-"wiki": "Soulwax"
-},
-"Donna Summer": {
-"wiki": "Donna Summer"
-},
-"Grandbrothers": {
-"wiki": "Grandbrothers"
-},
-"The Misterons": {
-"wiki": "The Misterons"
-},
-"YĪN YĪN": {
-"wiki": "YĪN YĪN"
-},
-"John B": {
-"wiki": "John B"
-},
-"High Contrast": {
-"wiki": "High Contrast"
-},
-"Conway Twitty": {
-"wiki": "Conway Twitty"
-},
-"Quiet Village": {
-"wiki": "Quiet Village"
-},
-"The Jam": {
-"wiki": "The Jam"
-},
-"Hans Zimmer": {
-"wiki": "Hans Zimmer"
-},
-"Simone Jay": {
-"wiki": null
-},
-"Robot Koch": {
-"wiki": "Robot Koch"
-},
-"Saint Etienne": {
-"wiki": "Saint Etienne"
-},
-"Brooklyn Express": {
-"wiki": "Brooklyn Express"
-},
-"Hiroshi Yoshimura": {
-"wiki": "Hiroshi Yoshimura"
-},
-"Orbital": {
-"wiki": "Orbital (band)"
-},
-"Adam Beyer": {
-"wiki": "Adam Beyer"
-},
-"London Elektricity": {
-"wiki": "London Elektricity"
-},
-"The Present": {
-"wiki": null
-},
-"The Souljazz Orchestra": {
-"wiki": "The Souljazz Orchestra"
-},
-"Mylo": {
-"wiki": "Mylo"
-},
-"Optimo": {
-"wiki": "Optimo"
+"Inokasira Rangers": {
+"wiki": "Inokasira Rangers"
+},
+"SCSI-9": {
+"wiki": "SCSI-9"
 },
 "Nigel Goulding": {
 "wiki": "Nigel Goulding"
 },
-"Kiasmos": {
-"wiki": "Kiasmos"
+"The Space Ape": {
+"wiki": "The Space Ape"
 },
-"Dimitri From Paris": {
-"wiki": "Dimitri From Paris"
+"Culoe De Song": {
+"wiki": "Culoe De Song"
 },
-"InI": {
-"wiki": null
+"Red Norvo Quintet": {
+"wiki": "Red Norvo Quintet"
 },
-"Amon Tobin": {
-"wiki": "Amon Tobin"
+"Telefon Tel Aviv": {
+"wiki": "Telefon Tel Aviv"
 },
-"Modeselektor": {
-"wiki": "Modeselektor"
-},
-"Lionrock": {
-"wiki": "Lionrock"
-},
-"Chet Baker Quartet": {
-"wiki": "Chet Baker Quartet"
-},
-"Kid Koala": {
-"wiki": "Kid Koala"
-},
-"Coldcut": {
-"wiki": "Coldcut"
-},
-"Second Hand Audio": {
-"wiki": "Second Hand Audio"
-},
-"U2": {
-"wiki": "U2"
-},
-"Moderat": {
-"wiki": "Moderat"
-},
-"The Verve": {
-"wiki": "The Verve"
-},
-"Solvent": {
-"wiki": null
-},
-"James Lavelle": {
-"wiki": "James Lavelle"
-},
-"P.S. Stamps Back": {
-"wiki": "P.S. Stamps Back"
-},
-"Harry Axt": {
-"wiki": "Harry Axt"
-},
-"Gramophone Soul": {
-"wiki": "Gramophone Soul"
-},
-"Michael Kapp": {
-"wiki": "Michael Kapp"
-},
-"Marsheaux": {
-"wiki": "Marsheaux"
-},
-"Matthew Herbert": {
-"wiki": "Matthew Herbert"
-},
-"The Crystal Method": {
-"wiki": "The Crystal Method"
-},
-"Charlie Parker": {
-"wiki": "Charlie Parker"
-},
-"Kelli Hand": {
-"wiki": "Kelli Hand"
-},
-"L'usine": {
-"wiki": "L'usine"
-},
-"Jon Hopkins": {
-"wiki": "Jon Hopkins"
-},
-"Steve Reid": {
-"wiki": "Steve Reid"
-},
-"Deda": {
-"wiki": null
-},
-"Ursula Rucker": {
-"wiki": "Ursula Rucker"
-},
-"Heidi": {
-"wiki": "Heidi (DJ)"
-},
-"Gomez": {
-"wiki": "Gomez (band)"
-},
-"Boozoo Bajou": {
-"wiki": "Boozoo Bajou"
-},
-"Parliament": {
-"wiki": "Parliament (band)"
-},
-"The Doors": {
-"wiki": "The Doors"
-},
-"The Stranglers": {
-"wiki": "The Stranglers"
-},
-"EL-P": {
-"wiki": "EL-P"
-},
-"Ludwig Göransson": {
-"wiki": "Ludwig Göransson"
-},
-"The Flaming Lips": {
-"wiki": "The Flaming Lips"
-},
-"Gold Panda": {
-"wiki": "Gold Panda"
-},
-"Ian Simmonds": {
-"wiki": "Ian Simmonds"
-},
-"Sarah McLachlan": {
-"wiki": "Sarah McLachlan"
-},
-"Samim": {
-"wiki": "Samim"
-},
-"Vikter Duplaix": {
-"wiki": "Vikter Duplaix"
-},
-"Queen": {
-"wiki": "Queen (band)"
-},
-"Ben Lukas Boysen": {
-"wiki": "Ben Lukas Boysen"
-},
-"Andrea Echeverri": {
-"wiki": "Andrea Echeverri"
-},
-"Chet Baker": {
-"wiki": "Chet Baker"
-},
-"Daniel Lanois": {
-"wiki": "Daniel Lanois"
-},
-"B.T. Express": {
-"wiki": "B.T. Express"
-},
-"Thievery Corporation": {
-"wiki": "Thievery Corporation"
-},
-"Smith & Mighty": {
-"wiki": "Smith & Mighty"
-},
-"Red Snapper": {
-"wiki": "Red Snapper"
-},
-"DJ Shadow": {
-"wiki": "DJ Shadow"
-},
-"Tom Findlay": {
-"wiki": "Tom Findlay"
-},
-"Ott": {
-"wiki": "Ott (musician)"
-},
-"Karl Böhm Und Berliner Philharmoniker": {
-"wiki": "Karl Böhm Und Berliner Philharmoniker"
-},
-"Mozez": {
-"wiki": null
-},
-"J Dilla": {
-"wiki": "J Dilla"
-},
-"Gotan Project": {
-"wiki": "Gotan Project"
-},
-"Vitalic": {
-"wiki": "Vitalic"
-},
-"Ocean Colour Scene": {
-"wiki": "Ocean Colour Scene"
-},
-"Lizzy Parks": {
-"wiki": "Lizzy Parks"
-},
-"Abigail Mead": {
-"wiki": "Abigail Mead"
-},
-"Led Zeppelin": {
-"wiki": "Led Zeppelin"
-},
-"Joy Division": {
-"wiki": "Joy Division"
-},
-"B.B. King": {
-"wiki": "B.B. King"
-},
-"Gez Varley": {
-"wiki": "Gez Varley"
-},
-"Fred again..": {
-"wiki": "Fred Again"
-},
-"Hania Rani": {
-"wiki": "Hania Rani"
-},
-"Death In Vegas": {
-"wiki": "Death In Vegas"
-},
-"Lostep": {
-"wiki": "Lostep"
-},
-"Plump DJs": {
-"wiki": "Plump DJs"
-},
-"Shpongle": {
-"wiki": "Shpongle"
-},
-"Kode9": {
-"wiki": "Kode9"
-},
-"Roy Ayers": {
-"wiki": "Roy Ayers"
-},
-"Mulatu Astatke": {
-"wiki": "Mulatu Astatke"
-},
-"Blue Boy": {
-"wiki": "Blue Boy (musician)"
-},
-"The Antlers": {
-"wiki": "The Antlers"
-},
-"Jimi Tenor": {
-"wiki": "Jimi Tenor"
-},
-"Sly & The Family Stone": {
-"wiki": "Sly & The Family Stone"
-},
-"Slow Meadow": {
-"wiki": "Slow Meadow"
-},
-"Camilo Tirado": {
-"wiki": "Camilo Tirado"
-},
-"Paul Weller": {
-"wiki": "Paul Weller"
-},
-"Shirley Bassey": {
-"wiki": "Shirley Bassey"
-},
-"Byard Lancaster": {
-"wiki": "Byard Lancaster"
-},
-"Rothko": {
-"wiki": "Rothko"
-},
-"Olive": {
-"wiki": "Olive (band)"
-},
-"The Supermen Lovers": {
-"wiki": "The Supermen Lovers"
-},
-"Simon & Garfunkel": {
-"wiki": "Simon & Garfunkel"
-},
-"DJ Spinna": {
-"wiki": "DJ Spinna"
-},
-"Abdominal": {
-"wiki": "Abdominal"
-},
-"Christian Prommer": {
-"wiki": "Christian Prommer"
-},
-"Bob Dylan": {
-"wiki": "Bob Dylan"
-},
-"The Chemical Brothers": {
-"wiki": "The Chemical Brothers"
-},
-"Tosca": {
-"wiki": "Tosca (band)"
-},
-"BT": {
-"wiki": "BT (musician)"
-},
-"Luke Vibert": {
-"wiki": "Luke Vibert"
-},
-"El-P": {
-"wiki": "El-P"
-},
-"Nathan Fake": {
-"wiki": "Nathan Fake"
-},
-"Inokasira Rangers": {
-"wiki": "Inokasira Rangers"
+"Ripperton": {
+"wiki": "Ripperton"
 },
 "Martyn": {
 "wiki": "Martyn (musician)"
 },
-"Funkin Basstards": {
-"wiki": "Funkin Basstards"
+"Olive": {
+"wiki": "Olive (band)"
 },
-"Happy Mondays": {
-"wiki": "Happy Mondays"
+"Trei": {
+"wiki": "Trei"
 },
-"Masters Of Illusion": {
+"HEAVy": {
+"wiki": "HEAVy"
+},
+"Mavis": {
 "wiki": null
 },
-"Bob Marley & The Wailers": {
-"wiki": "Bob Marley & The Wailers"
+"Alex Niggemann": {
+"wiki": "Alex Niggemann"
 },
-"Pete Rock": {
-"wiki": "Pete Rock"
+"Gordon Jenkins": {
+"wiki": "Gordon Jenkins"
 },
-"Juan MacLean": {
-"wiki": "Juan MacLean"
+"Airbus Modular": {
+"wiki": "Airbus Modular"
 },
-"Layo & Bushwacka!": {
-"wiki": "Layo & Bushwacka!"
+"Hugo": {
+"wiki": "Hugo"
 },
-"DJ Marky": {
-"wiki": "DJ Marky"
+"The Prodigy": {
+"wiki": "The Prodigy"
 },
-"Madonna": {
-"wiki": "Madonna"
+"Gotan Project": {
+"wiki": "Gotan Project"
 },
-"Prosper": {
-"wiki": null
+"Yvonne Newman": {
+"wiki": "Yvonne Newman"
 },
-"Robert Miles": {
-"wiki": "Robert Miles"
+"Frankie Feliciano": {
+"wiki": "Frankie Feliciano"
 },
-"The New American Orchestra": {
-"wiki": "The New American Orchestra"
-},
-"The Animal Spirits": {
-"wiki": "The Animal Spirits"
-},
-"Bill Withers": {
-"wiki": "Bill Withers"
-},
-"James Holden": {
-"wiki": "James Holden"
-},
-"Jamiroquai": {
-"wiki": "Jamiroquai"
-},
-"Mr. Scruff": {
-"wiki": "Mr. Scruff"
-},
-"Sérgio Mendes": {
-"wiki": "Sérgio Mendes"
-},
-"Rex The Dog": {
-"wiki": "Rex The Dog"
-},
-"Bee Gees": {
-"wiki": "Bee Gees"
-},
-"Billie Holiday": {
-"wiki": "Billie Holiday"
-},
-"Fischerspooner": {
-"wiki": "Fischerspooner"
-},
-"Luisito Quintero": {
-"wiki": "Luisito Quintero"
-},
-"Nouvelle Vague": {
-"wiki": "Nouvelle Vague"
-},
-"Janis Joplin": {
-"wiki": "Janis Joplin"
-},
-"Muse": {
-"wiki": "Muse (band)"
-},
-"Two Lone Swordsmen": {
-"wiki": "Two Lone Swordsmen"
-},
-"Dub Tractor": {
-"wiki": "Dub Tractor"
-},
-"The Heliocentrics": {
-"wiki": "The Heliocentrics"
-},
-"Monoposto": {
-"wiki": null
-},
-"The Boomtown Rats": {
-"wiki": "The Boomtown Rats"
-},
-"Eminem": {
-"wiki": "Eminem"
-},
-"LTJ Bukem": {
-"wiki": "LTJ Bukem"
-},
-"Kraftwerk": {
-"wiki": "Kraftwerk"
-},
-"Masters At Work": {
-"wiki": "Masters At Work"
-},
-"Antonio Pinto": {
-"wiki": "Antonio Pinto"
-},
-"The Velvet Underground": {
-"wiki": "The Velvet Underground"
-},
-"Petter": {
-"wiki": null
+"Leftfield": {
+"wiki": "Leftfield"
 },
 "Oasis": {
 "wiki": "Oasis"
 },
-"Louie Vega": {
-"wiki": "Louie Vega"
+"Butch & Julie Marghilano": {
+"wiki": "Butch & Julie Marghilano"
 },
-"Amp Fiddler": {
-"wiki": "Amp Fiddler"
+"Fugees": {
+"wiki": "Fugees"
 },
-"Kyle Dixon": {
-"wiki": "Kyle Dixon"
+"Harry Axt": {
+"wiki": "Harry Axt"
 },
-"Koop": {
-"wiki": "Koop (band)"
+"Tony Allen": {
+"wiki": "Tony Allen"
 },
-"Kut Masta Kurt": {
-"wiki": "KutMasta Kurt"
+"Notes To Self": {
+"wiki": "Notes To Self"
 },
-"Biosphere": {
-"wiki": "Biosphere"
+"André Galluzzi ": {
+"wiki": "André Galluzzi "
 },
-"Swayzak": {
-"wiki": "Swayzak"
+"Applescal": {
+"wiki": "Applescal"
 },
-"Keb Darge": {
-"wiki": "Keb Darge"
+"Holy Other": {
+"wiki": "Holy Other"
 },
-"Jurassic 5": {
-"wiki": "Jurassic 5"
+"Bob Marley & The Wailers": {
+"wiki": "Bob Marley & The Wailers"
 },
-"Dire Straits": {
-"wiki": "Dire Straits"
+"Hebdo": {
+"wiki": "Hebdo"
 },
-"Impulse": {
-"wiki": null
+"Apparat": {
+"wiki": "Apparat (musician)"
 },
-"Cut Chemist": {
-"wiki": "Cut Chemist"
+"Casino Versus Japan": {
+"wiki": "Casino Versus Japan"
 },
-"Crispian Steele-Perkins": {
-"wiki": "Crispian Steele-Perkins"
+"Jean-Jacques Perrey": {
+"wiki": "Jean-Jacques Perrey"
 },
-"Joey Negro": {
-"wiki": "Joey Negro"
+"Depeche Mode": {
+"wiki": "Depeche Mode"
 },
-"Choir Of Young Believers": {
-"wiki": "Choir Of Young Believers"
+"B.B. King": {
+"wiki": "B.B. King"
 },
-"Gilles Peterson": {
-"wiki": "Gilles Peterson"
+"Icicle": {
+"wiki": "Icicle"
 },
-"Catatonia": {
-"wiki": "Catatonia"
+"The Misterons": {
+"wiki": "The Misterons"
 },
-"Beastie Boys": {
-"wiki": "Beastie Boys"
+"Kerri Chandler": {
+"wiki": "Kerri Chandler"
 },
-"The Beach Boys": {
-"wiki": "The Beach Boys"
-},
-"Eels": {
-"wiki": "Eels (band)"
-},
-"Quantic": {
-"wiki": "Quantic"
+"Elton John Vs Pnau": {
+"wiki": "Elton John Vs Pnau"
 },
 "Nina Simone": {
 "wiki": "Nina Simone"
 },
-"Aaron Jerome": {
-"wiki": "Aaron Jerome"
+"DJ Food": {
+"wiki": "DJ Food"
 },
-"Playgroup": {
+"Alex Flatner & Lopazz": {
+"wiki": "Alex Flatner & Lopazz"
+},
+"Ulf Lohmann": {
+"wiki": "Ulf Lohmann"
+},
+"Mental Blox": {
 "wiki": null
 },
-"Manic Street Preachers": {
-"wiki": "Manic Street Preachers"
+"Dosem": {
+"wiki": "Dosem"
 },
-"Matthew Dear": {
-"wiki": "Matthew Dear"
+"Estroe": {
+"wiki": "Estroe"
 },
-"Funkstörung": {
-"wiki": "Funkstörung"
+"Tosca": {
+"wiki": "Tosca (band)"
 },
-"Zero 7": {
-"wiki": "Zero 7"
+"Al Kent Presents Million Dollar Orchestra": {
+"wiki": "Al Kent Presents Million Dollar Orchestra"
 },
-"Tom Middleton": {
-"wiki": "Tom Middleton"
+"Floris": {
+"wiki": null
 },
-"Soft Cell": {
-"wiki": "Soft Cell"
+"Vincenzo Presents The Phantom Image": {
+"wiki": "Vincenzo Presents The Phantom Image"
 },
-"Portishead": {
-"wiki": "Portishead"
+"Christopher Rau": {
+"wiki": "Christopher Rau"
 },
-"Leo Abrahams": {
-"wiki": "Leo Abrahams"
+"Ben Klock": {
+"wiki": "Ben Klock"
 },
-"Max Richter": {
-"wiki": "Max Richter"
+"Agnes Obel": {
+"wiki": "Agnes Obel"
 },
-"The Whitest Boy Alive": {
-"wiki": "The Whitest Boy Alive"
+"DJ Pippi vs. Willie Graff": {
+"wiki": "DJ Pippi vs. Willie Graff"
 },
-"Kelly Lee Owens": {
-"wiki": "Kelly Lee Owens"
+"Ernie Henry And Clark Terry": {
+"wiki": "Ernie Henry And Clark Terry"
 },
-"Alan Braxe": {
-"wiki": "Alan Braxe"
+"Darkstar": {
+"wiki": "Darkstar"
 },
-"The Quantic Soul Orchestra": {
-"wiki": "The Quantic Soul Orchestra"
+"Billy Joel": {
+"wiki": "Billy Joel"
 },
-"Benjamin Diamond": {
-"wiki": "Benjamin Diamond"
+"Cliff Martinez": {
+"wiki": "Cliff Martinez"
 },
-"Peace Orchestra": {
-"wiki": "Peace Orchestra"
+"Fred again..": {
+"wiki": "Fred Again"
 },
-"DJ Deep": {
-"wiki": "DJ Deep"
+"DYL": {
+"wiki": null
 },
-"LCD Soundsystem": {
-"wiki": "LCD Soundsystem"
+"Atjazz": {
+"wiki": "Atjazz"
 },
-"Bomb The Bass": {
-"wiki": "Bomb The Bass"
+"Ludwig Göransson": {
+"wiki": "Ludwig Göransson"
+},
+"Janis Joplin": {
+"wiki": "Janis Joplin"
+},
+"Thomas Bjerring": {
+"wiki": "Thomas Bjerring"
+},
+"June Miller": {
+"wiki": "June Miller"
+},
+"Mux Mool": {
+"wiki": "Mux Mool"
+},
+"Mulatu Astatke": {
+"wiki": "Mulatu Astatke"
+},
+"Jacques Renault": {
+"wiki": "Jacques Renault"
+},
+"Roland Appel": {
+"wiki": "Roland Appel"
+},
+"Gablé": {
+"wiki": null
+},
+"Catatonia": {
+"wiki": "Catatonia"
+},
+"Drums Of Death": {
+"wiki": "Drums Of Death"
+},
+"Amp Fiddler": {
+"wiki": "Amp Fiddler"
+},
+"360": {
+"wiki": "360"
+},
+"Kriss Dior": {
+"wiki": "Kriss Dior"
+},
+"Exium": {
+"wiki": "Exium"
+},
+"Camo & Krooked": {
+"wiki": "Camo & Krooked"
+},
+"Yellowman": {
+"wiki": "Yellowman"
+},
+"Pol_On": {
+"wiki": "Pol_On"
+},
+"Marcus Worgull": {
+"wiki": "Marcus Worgull"
+},
+"Vengeanze": {
+"wiki": "Vengeanze"
+},
+"Portable": {
+"wiki": "Portable"
+},
+"Lostep": {
+"wiki": "Lostep"
+},
+"Pendulum": {
+"wiki": "Pendulum"
+},
+"Martin Brothers": {
+"wiki": "Martin Brothers"
+},
+"Caribou": {
+"wiki": "Caribou"
+},
+"Prosper": {
+"wiki": null
+},
+"The Gasman": {
+"wiki": "The Gasman"
+},
+"Culture Shock": {
+"wiki": "Culture Shock"
+},
+"David Holmes": {
+"wiki": "David Holmes"
+},
+"MF Doom": {
+"wiki": "MF Doom"
+},
+"Martin Eyerer": {
+"wiki": "Martin Eyerer"
+},
+"The Dynamites": {
+"wiki": "The Dynamites"
+},
+"Kiki Dee": {
+"wiki": "Kiki Dee"
+},
+"Lionrock": {
+"wiki": "Lionrock"
+},
+"Tycho": {
+"wiki": "Tycho"
+},
+"Bubble Club": {
+"wiki": "Bubble Club"
+},
+"Slam": {
+"wiki": "Slam"
+},
+"La Scalars": {
+"wiki": "La Scalars"
+},
+"Gamal Sebastian Kabar": {
+"wiki": "Gamal Sebastian Kabar"
+},
+"SebastiAn": {
+"wiki": "SebastiAn"
+},
+"Arthur Richards": {
+"wiki": "Arthur Richards"
+},
+"Bob Dylan": {
+"wiki": "Bob Dylan"
+},
+"DJ Friction": {
+"wiki": "DJ Friction"
+},
+"Märtini Brös.": {
+"wiki": "Märtini Brös."
+},
+"Jay Dee": {
+"wiki": "J Dilla"
+},
+"Klimek": {
+"wiki": "Klimek"
+},
+"Broadway Project": {
+"wiki": "Broadway Project"
+},
+"Pole": {
+"wiki": "Pole"
+},
+"Simon Baker": {
+"wiki": "Simon Baker"
+},
+"Tyke": {
+"wiki": "Tyke"
+},
+"Zomby": {
+"wiki": "Zomby"
+},
+"Wouter De Moor & Gideon Bouwens": {
+"wiki": "Wouter De Moor & Gideon Bouwens"
+},
+"Sérgio Mendes": {
+"wiki": "Sérgio Mendes"
+},
+"Justus Köhncke": {
+"wiki": "Justus Köhncke"
+},
+"Oriol": {
+"wiki": "Oriol"
+},
+"Skeletons": {
+"wiki": "Skeletons"
+},
+"LX ONE": {
+"wiki": "LX ONE"
+},
+"Sarah McLachlan": {
+"wiki": "Sarah McLachlan"
+},
+"Christian Prommer": {
+"wiki": "Christian Prommer"
+},
+"Coki": {
+"wiki": "Coki"
+},
+"Manitoba": {
+"wiki": "Manitoba"
+},
+"Yann Tiersen": {
+"wiki": "Yann Tiersen"
+},
+"Martyn Green": {
+"wiki": "Martyn Green"
+},
+"Petter": {
+"wiki": null
+},
+"Alex Bau": {
+"wiki": "Alex Bau"
+},
+"The Spencer Davis Group": {
+"wiki": "The Spencer Davis Group"
+},
+"Horace Andy & Ashley Beedle": {
+"wiki": "Horace Andy & Ashley Beedle"
+},
+"De La Soul": {
+"wiki": "De La Soul"
+},
+"Etten": {
+"wiki": null
+},
+"NuBreed & Luke Chable": {
+"wiki": "NuBreed & Luke Chable"
+},
+"Radiohead": {
+"wiki": "Radiohead"
+},
+"Ram Trilogy": {
+"wiki": "Ram Trilogy"
+},
+"Tom Findlay": {
+"wiki": "Tom Findlay"
+},
+"Miss Kittin": {
+"wiki": "Miss Kittin"
+},
+"Franklin De Costa": {
+"wiki": "Franklin De Costa"
+},
+"Lazy Fat People": {
+"wiki": null
+},
+"Dabrye Feat. MF Doom": {
+"wiki": "Dabrye Feat. MF Doom"
+},
+"Benoit & Sergio": {
+"wiki": "Benoit & Sergio"
+},
+"Author": {
+"wiki": "Author"
+},
+"RY X": {
+"wiki": "RY X"
+},
+"ZoëXenia": {
+"wiki": "ZoëXenia"
+},
+"Happy Mondays": {
+"wiki": "Happy Mondays"
+},
+"Erol Alkan": {
+"wiki": "Erol Alkan"
+},
+"Smith & Mighty": {
+"wiki": "Smith & Mighty"
+},
+"Charles Walker": {
+"wiki": "Charles Walker"
+},
+"Queen": {
+"wiki": "Queen (band)"
+},
+"Quiet Village": {
+"wiki": "Quiet Village"
+},
+"Kasper Bjørke & His Friendly Ghost": {
+"wiki": "Kasper Bjørke & His Friendly Ghost"
+},
+"Louie Vega": {
+"wiki": "Louie Vega"
+},
+"Death In Vegas": {
+"wiki": "Death In Vegas"
+},
+"Dani Siciliano": {
+"wiki": "Dani Siciliano"
+},
+"Black Sun Empire": {
+"wiki": "Black Sun Empire"
+},
+"Nick Harris": {
+"wiki": "Nick Harris"
+},
+"The Herbaliser": {
+"wiki": "The Herbaliser"
+},
+"Lloyd Miller": {
+"wiki": "Lloyd Miller"
+},
+"AIR": {
+"wiki": "Air (French band)"
+},
+"Shawn Lee": {
+"wiki": "Shawn Lee"
+},
+"Calibre": {
+"wiki": "Calibre"
+},
+"Inch-time": {
+"wiki": "Inch-time"
+},
+"Ben Lukas Boysen": {
+"wiki": "Ben Lukas Boysen"
+},
+"The Reflex": {
+"wiki": "The Reflex"
+},
+"Moonbeam": {
+"wiki": "Moonbeam"
+},
+"Mac Quayle": {
+"wiki": "Mac Quayle"
+},
+"Steve Bug": {
+"wiki": "Steve Bug"
 },
 "DJ T.": {
 "wiki": "DJ T."
 },
-"The Rolling Stones": {
-"wiki": "The Rolling Stones"
+"Dave Shokh": {
+"wiki": "Dave Shokh"
 },
-"Major Lazer": {
-"wiki": "Major Lazer"
+"Sugar Cane": {
+"wiki": null
 },
-"Cutmaster Swift": {
-"wiki": "Cutmaster Swift"
+"DJ Koze": {
+"wiki": "DJ Koze"
 },
-"Scott Joplin": {
-"wiki": "Scott Joplin"
-},
-"Freestylers": {
-"wiki": "Freestylers"
-},
-"BBE Soundsystem": {
-"wiki": "BBE Soundsystem"
-},
-"Hallucinogen": {
-"wiki": "Hallucinogen (musician)"
-},
-"Van McCoy & The Soul City Symphony": {
-"wiki": "Van McCoy & The Soul City Symphony"
-},
-"Sean Deason": {
-"wiki": "Sean Deason"
-},
-"Benjamin Wallfisch": {
-"wiki": "Benjamin Wallfisch"
-},
-"Madness": {
-"wiki": "Madness (band)"
-},
-"M.I.A.": {
-"wiki": "M.I.A."
-},
-"AURORA": {
-"wiki": "Aurora (singer)"
-},
-"Millie Small": {
-"wiki": "Millie Small"
+"Ray Okpara": {
+"wiki": "Ray Okpara"
 },
 "The Chicharones": {
 "wiki": "The Chicharones"
 },
-"Paragon": {
-"wiki": null
+"February & Mars": {
+"wiki": "February & Mars"
 },
-"Devon Russell": {
-"wiki": "Devon Russell"
+"Annie": {
+"wiki": "Annie (singer)"
 },
-"Danny Krivit": {
-"wiki": "Danny Krivit"
+"The Jam": {
+"wiki": "The Jam"
 },
-"Part Time Heroes": {
-"wiki": "Part Time Heroes"
+"Flatliner": {
+"wiki": "Flatliner"
 },
-"John Coltrane": {
-"wiki": "John Coltrane"
+"Hallucinogen": {
+"wiki": "Hallucinogen (musician)"
 },
-"Roots Manuva": {
-"wiki": "Roots Manuva"
+"Kruder & Dorfmeister": {
+"wiki": "Kruder & Dorfmeister"
 },
-"Aardvarck": {
-"wiki": "Aardvarck"
+"Kollektiv Turmstrasse": {
+"wiki": "Kollektiv Turmstrasse"
 },
-"Marco Carola": {
-"wiki": "Marco Carola"
+"Addison Groove": {
+"wiki": "Addison Groove"
 },
-"Midfield General": {
-"wiki": "Midfield General"
+"Adam Kroll": {
+"wiki": "Adam Kroll"
 },
-"Fatboy Slim": {
-"wiki": "Fatboy Slim"
+"Gold Panda": {
+"wiki": "Gold Panda"
 },
-"Michael Stein": {
-"wiki": "Michael Stein"
+"Greg Wilson": {
+"wiki": "Greg Wilson"
 },
-"Traditional Jazz Studio": {
-"wiki": "Traditional Jazz Studio"
+"Die Vögel": {
+"wiki": "Die Vögel"
+},
+"Deymare": {
+"wiki": "Deymare"
+},
+"Aquasky": {
+"wiki": "Aquasky"
+},
+"Polar Bear": {
+"wiki": "Polar Bear"
+},
+"Frank Sinatra - Count Basie": {
+"wiki": "Frank Sinatra - Count Basie"
+},
+"Hybrid Featuring Peter Hook": {
+"wiki": "Hybrid Featuring Peter Hook"
+},
+"Benjamin Diamond": {
+"wiki": "Benjamin Diamond"
+},
+"Show-B": {
+"wiki": "Show-B"
+},
+"Doc Scott": {
+"wiki": "Doc Scott"
+},
+"BCee": {
+"wiki": "BCee"
+},
+"Billy May": {
+"wiki": "Billy May"
+},
+"Margaret Dygas": {
+"wiki": "Margaret Dygas"
+},
+"Russ Gabriel": {
+"wiki": "Russ Gabriel"
+},
+"Chet Baker Quartet": {
+"wiki": "Chet Baker Quartet"
+},
+"Sly & The Family Stone": {
+"wiki": "Sly & The Family Stone"
+},
+"Smokin' Jo": {
+"wiki": "Smokin' Jo"
+},
+"Technasia": {
+"wiki": "Technasia"
+},
+"Noisia": {
+"wiki": "Noisia"
+},
+"Geoff White": {
+"wiki": "Geoff White"
+},
+"Agoria Feat. Sylvie Marks": {
+"wiki": "Agoria Feat. Sylvie Marks"
+},
+"Youngsta": {
+"wiki": "Youngsta"
+},
+"COOH": {
+"wiki": "COOH"
+},
+"Bern": {
+"wiki": "Bern"
+},
+"Gerry Mulligan": {
+"wiki": "Gerry Mulligan"
+},
+"Simon Flower": {
+"wiki": "Simon Flower"
+},
+"Leo Anibaldi": {
+"wiki": "Leo Anibaldi"
+},
+"Odd Parents": {
+"wiki": "Odd Parents"
+},
+"Herbert Gollini & Helmut Wolfgruber": {
+"wiki": "Herbert Gollini & Helmut Wolfgruber"
+},
+"Jools Holland And His Rhythm & Blues Orchestra": {
+"wiki": "Jools Holland And His Rhythm & Blues Orchestra"
+},
+"Silicone Soul": {
+"wiki": "Silicone Soul"
+},
+"The Boomtown Rats": {
+"wiki": "The Boomtown Rats"
 },
 "Portico Quartet": {
 "wiki": "Portico Quartet"
 },
-"Carl Craig": {
-"wiki": "Carl Craig"
+"Philippe Cam": {
+"wiki": "Philippe Cam"
 },
-"Stevie Wonder": {
-"wiki": "Stevie Wonder"
+"Kon & Amir": {
+"wiki": "Kon & Amir"
 },
-"The Knife": {
-"wiki": "The Knife"
+"Nero": {
+"wiki": "Nero"
 },
-"F.S. Blumm": {
-"wiki": "F.S. Blumm"
+"Efterklang": {
+"wiki": "Efterklang"
 },
-"RJD2": {
-"wiki": "RJD2"
+"Freq Nasty": {
+"wiki": "Freq Nasty"
+},
+"C.A.2K": {
+"wiki": "C.A.2K"
+},
+"The White Stripes": {
+"wiki": "The White Stripes"
+},
+"Aeroplane": {
+"wiki": "Aeroplane"
+},
+"Monty Python": {
+"wiki": "Monty Python"
+},
+"Jenny Wilson": {
+"wiki": "Jenny Wilson"
+},
+"Ardalan": {
+"wiki": "Ardalan"
+},
+"Survival": {
+"wiki": "Survival"
+},
+"Thomas Fehlmann": {
+"wiki": "Thomas Fehlmann"
+},
+"Noah D": {
+"wiki": "Noah D"
+},
+"Gramophone Soul": {
+"wiki": "Gramophone Soul"
+},
+"Mobius Band": {
+"wiki": "Mobius Band"
+},
+"NumberNin6": {
+"wiki": "NumberNin6"
+},
+"Pépé Bradock": {
+"wiki": "Pépé Bradock"
+},
+"Boris Werner": {
+"wiki": "Boris Werner"
+},
+"Bomb The Bass": {
+"wiki": "Bomb The Bass"
+},
+"Adam Beyer": {
+"wiki": "Adam Beyer"
+},
+"The Timewriter": {
+"wiki": "The Timewriter"
+},
+"Pele": {
+"wiki": "Pele"
+},
+"Garbage": {
+"wiki": "Garbage (band)"
+},
+"Aaron Spectre": {
+"wiki": "Aaron Spectre"
+},
+"Grandmaster Flash": {
+"wiki": "Grandmaster Flash"
+},
+"Zombie Disco Squad": {
+"wiki": "Zombie Disco Squad"
+},
+"Shackleton": {
+"wiki": "Shackleton"
+},
+"Deastro": {
+"wiki": "Deastro"
+},
+"Red Hot Chili Peppers": {
+"wiki": "Red Hot Chili Peppers"
+},
+"AK1200": {
+"wiki": "AK1200"
+},
+"Heidi": {
+"wiki": "Heidi (DJ)"
+},
+"Keiichi Sokabe": {
+"wiki": "Keiichi Sokabe"
+},
+"Studio Pressure": {
+"wiki": "Studio Pressure"
+},
+"Kid Koala": {
+"wiki": "Kid Koala"
+},
+" Dana Ruh": {
+"wiki": " Dana Ruh"
+},
+"Skream": {
+"wiki": "Skream"
+},
+"Abigail Mead": {
+"wiki": "Abigail Mead"
+},
+"DJ Rolando": {
+"wiki": "DJ Rolando"
+},
+"Twine": {
+"wiki": "Twine"
+},
+"The Quantic Soul Orchestra": {
+"wiki": "The Quantic Soul Orchestra"
+},
+"Ray Parker Jr.": {
+"wiki": "Ray Parker Jr."
+},
+"Bension": {
+"wiki": "Bension"
+},
+"Lady Daisey": {
+"wiki": "Lady Daisey"
+},
+"Philip Bader": {
+"wiki": "Philip Bader"
+},
+"Cardopusher": {
+"wiki": "Cardopusher"
+},
+"UNKLE": {
+"wiki": "UNKLE"
+},
+"Cepia": {
+"wiki": "Cepia"
+},
+"Mako": {
+"wiki": null
+},
+"Funkystepz": {
+"wiki": "Funkystepz"
+},
+"Steffi": {
+"wiki": "Steffi"
+},
+"Ed Côrtes": {
+"wiki": "Ed Côrtes"
+},
+"Onno": {
+"wiki": "Onno"
+},
+"Stardust": {
+"wiki": "Stardust (band)"
+},
+"Johnny Cash": {
+"wiki": "Johnny Cash"
+},
+"Tomora": {
+"wiki": null
+},
+"KOAN Sound": {
+"wiki": "KOAN Sound"
+},
+"V": {
+"wiki": "V"
+},
+"Frank Sinatra • Count Basie Orchestra": {
+"wiki": "Frank Sinatra • Count Basie Orchestra"
+},
+"Cassetteboy": {
+"wiki": "Cassetteboy"
+},
+"Fenin": {
+"wiki": "Fenin"
+},
+"James T. Cotton": {
+"wiki": "James T. Cotton"
+},
+"Howie Beck": {
+"wiki": "Howie Beck"
+},
+"Kode9": {
+"wiki": "Kode9"
+},
+"Leon Russell": {
+"wiki": "Leon Russell"
+},
+"Dan Berkson": {
+"wiki": "Dan Berkson"
+},
+"Cobblestone Jazz": {
+"wiki": "Cobblestone Jazz"
+},
+"DJ Marky": {
+"wiki": "DJ Marky"
+},
+"Hiroshi Yoshimura": {
+"wiki": "Hiroshi Yoshimura"
+},
+"Sofi Paez": {
+"wiki": "Sofi Paez"
+},
+"Matt John": {
+"wiki": "Matt John"
+},
+"Georg Levin": {
+"wiki": "Georg Levin"
+},
+"Arado": {
+"wiki": "Arado"
+},
+"Dizzy Gillespie": {
+"wiki": "Dizzy Gillespie"
+},
+"DJ Distance": {
+"wiki": "DJ Distance"
+},
+"London Symphony Orchestra": {
+"wiki": "London Symphony Orchestra"
+},
+"Massive Music": {
+"wiki": "Massive Music"
+},
+"Forbidden Society & Dub Elements": {
+"wiki": "Forbidden Society & Dub Elements"
+},
+"Safety Scissors": {
+"wiki": "Safety Scissors"
+},
+"Lee Coombs": {
+"wiki": "Lee Coombs"
+},
+"Van McCoy & The Soul City Symphony": {
+"wiki": "Van McCoy & The Soul City Symphony"
+},
+"Butch & Virginia": {
+"wiki": "Butch & Virginia"
+},
+"Robot Koch": {
+"wiki": "Robot Koch"
+},
+"Bucky Jonson": {
+"wiki": "Bucky Jonson"
+},
+"Mozez": {
+"wiki": null
+},
+"Frank Sinatra Arranged And Conducted By Neal Hefti": {
+"wiki": "Frank Sinatra Arranged And Conducted By Neal Hefti"
+},
+"Visioneers": {
+"wiki": "Visioneers"
+},
+"Detalles": {
+"wiki": "Detalles"
+},
+"Proem": {
+"wiki": "Proem"
 },
 "Coco Love Alcorn": {
 "wiki": "Coco Love Alcorn"
 },
+"Trillbass": {
+"wiki": "Trillbass"
+},
+"Pete Rock": {
+"wiki": "Pete Rock"
+},
+"Forteba": {
+"wiki": "Forteba"
+},
+"Kid Culture & Thomas Robson": {
+"wiki": "Kid Culture & Thomas Robson"
+},
+"Faithless": {
+"wiki": "Faithless"
+},
+"Al Kent": {
+"wiki": "Al Kent"
+},
+"Super Flu": {
+"wiki": "Super Flu"
+},
+"M.A.N.D.Y. Vs. Booka Shade": {
+"wiki": "M.A.N.D.Y. Vs. Booka Shade"
+},
+"F.S. Blumm": {
+"wiki": "F.S. Blumm"
+},
+"Ólafur Arnalds": {
+"wiki": "Ólafur Arnalds"
+},
+"Fourward": {
+"wiki": "Fourward"
+},
+"Traditional Jazz Studio": {
+"wiki": "Traditional Jazz Studio"
+},
+"Databoy78": {
+"wiki": "Databoy78"
+},
+"Mono": {
+"wiki": "Mono (British band)"
+},
+"Marjorie Avis": {
+"wiki": "Marjorie Avis"
+},
+"Chase & Status": {
+"wiki": "Chase & Status"
+},
+"Morgan Zarate": {
+"wiki": "Morgan Zarate"
+},
+"Matrix & Futurebound": {
+"wiki": "Matrix & Futurebound"
+},
+"Kieran Hebden": {
+"wiki": "Four Tet"
+},
+"Cooly G": {
+"wiki": "Cooly G"
+},
+"Stenchman": {
+"wiki": "Stenchman"
+},
+"Sages": {
+"wiki": null
+},
+"Richard Liapin": {
+"wiki": "Richard Liapin"
+},
+"Funkin Basstards": {
+"wiki": "Funkin Basstards"
+},
+"Recloose": {
+"wiki": "Recloose"
+},
+"SST": {
+"wiki": null
+},
+"Siji": {
+"wiki": "Siji"
+},
+"D. Kay": {
+"wiki": "D. Kay"
+},
+"Orbital": {
+"wiki": "Orbital (band)"
+},
+"Nicolay": {
+"wiki": "Nicolay"
+},
+"Misstress Barbara": {
+"wiki": "Misstress Barbara"
+},
+"Skism": {
+"wiki": "Skism"
+},
+"Jupiter Jazz": {
+"wiki": "Jupiter Jazz"
+},
+"Samiyam": {
+"wiki": "Samiyam"
+},
+"Doomwork": {
+"wiki": "Doomwork"
+},
+"Midland": {
+"wiki": "Midland"
+},
+"Michel Cleis": {
+"wiki": "Michel Cleis"
+},
+"Move D & Benjamin Brunn": {
+"wiki": "Move D & Benjamin Brunn"
+},
+"Sven Tasnadi": {
+"wiki": "Sven Tasnadi"
+},
+"Impulse": {
+"wiki": null
+},
+"Dorothy Ashby": {
+"wiki": "Dorothy Ashby"
+},
+"Ocean Colour Scene": {
+"wiki": "Ocean Colour Scene"
+},
+"Vangelis": {
+"wiki": "Vangelis"
+},
+"Blur": {
+"wiki": "Blur"
+},
+"The Doors": {
+"wiki": "The Doors"
+},
+"Rival Consoles": {
+"wiki": "Rival Consoles"
+},
+"Louise Clare Marshall": {
+"wiki": "Louise Clare Marshall"
+},
+"Freestylers": {
+"wiki": "Freestylers"
+},
+"⣎⡇ꉺლ༽இ•̛)ྀ◞ ༎ຶ ༽ৣৢ؞ৢ؞ؖ ꉺლ": {
+"wiki": "⣎⡇ꉺლ༽இ•̛)ྀ◞ ༎ຶ ༽ৣৢ؞ৢ؞ؖ ꉺლ"
+},
+"Booka Shade": {
+"wiki": "Booka Shade"
+},
+"Mr. Bristow": {
+"wiki": "Mr. Bristow"
+},
+"Bicep": {
+"wiki": "Bicep"
+},
+"DJ Devastate": {
+"wiki": "DJ Devastate"
+},
+"Richy Pitch": {
+"wiki": "Richy Pitch"
+},
+"Guido Schneider": {
+"wiki": "Guido Schneider"
+},
+"Langenberg": {
+"wiki": "Langenberg"
+},
+"Walter Gibbons": {
+"wiki": "Walter Gibbons"
+},
+"Terry Lee Brown Jr.": {
+"wiki": "Terry Lee Brown Jr."
+},
+"Odissi": {
+"wiki": "Odissi"
+},
+"A Hawk And A Hacksaw": {
+"wiki": "A Hawk And A Hacksaw"
+},
+"Slakah The Beatchild": {
+"wiki": "Slakah The Beatchild"
+},
+"Samuli Kemppi": {
+"wiki": "Samuli Kemppi"
+},
+"Robert Miles": {
+"wiki": "Robert Miles"
+},
+"L.A.O.S.": {
+"wiki": "L.A.O.S."
+},
+"Jay Dee Aka J Dilla": {
+"wiki": "Jay Dee Aka J Dilla"
+},
+"Maceo Parker": {
+"wiki": "Maceo Parker"
+},
+"R.E.M.": {
+"wiki": "R.E.M."
+},
+"Maceo Plex": {
+"wiki": "Maceo Plex"
+},
+"Paul Weller": {
+"wiki": "Paul Weller"
+},
+"16 Bit": {
+"wiki": "16 Bit"
+},
+"Lauhaus": {
+"wiki": "Lauhaus"
+},
+"Foam And Sand": {
+"wiki": "Foam And Sand"
+},
+"The Chap": {
+"wiki": null
+},
+"Steffi (8) Feat. Elif Biçer": {
+"wiki": "Steffi (8) Feat. Elif Biçer"
+},
+"Aquarius": {
+"wiki": "Aquarius"
+},
+"Sébastien Bouchet": {
+"wiki": "Sébastien Bouchet"
+},
+"Benny Rodrigues": {
+"wiki": "Benny Rodrigues"
+},
+"Drumattic Twins": {
+"wiki": "Drumattic Twins"
+},
+"Roy Ayers": {
+"wiki": "Roy Ayers"
+},
+"Michael Jackson": {
+"wiki": "Michael Jackson"
+},
+"Ferenc": {
+"wiki": "Ferenc"
+},
+"Umek": {
+"wiki": "Umek"
+},
+"Andy C": {
+"wiki": "Andy C"
+},
+"Tokyo Black Star": {
+"wiki": "Tokyo Black Star"
+},
+"Pitto": {
+"wiki": "Pitto"
+},
+"Midwest Product": {
+"wiki": "Midwest Product"
+},
+"Rex The Dog": {
+"wiki": "Rex The Dog"
+},
+"Bonobo": {
+"wiki": "Bonobo (musician)"
+},
+"Tanghetto": {
+"wiki": "Tanghetto"
+},
+"Tom Middleton": {
+"wiki": "Tom Middleton"
+},
+"Sascha Dive": {
+"wiki": "Sascha Dive"
+},
+"Soft Cell": {
+"wiki": "Soft Cell"
+},
+"Silent Witness": {
+"wiki": "Silent Witness"
+},
+"The Flashbulb": {
+"wiki": "The Flashbulb"
+},
+"The Congos": {
+"wiki": "The Congos"
+},
+"Counterstrike": {
+"wiki": "Counterstrike"
+},
+"Madness": {
+"wiki": "Madness (band)"
+},
+"Röyksopp": {
+"wiki": "Röyksopp"
+},
+"Plastikman": {
+"wiki": "Richie Hawtin"
+},
+"St Germain": {
+"wiki": "St Germain"
+},
+"Diane Schuur & Count Basie Orchestra": {
+"wiki": "Diane Schuur & Count Basie Orchestra"
+},
+"Gerd": {
+"wiki": "Gerd"
+},
+"The Traveller": {
+"wiki": "The Traveller"
+},
+"Rod Stewart": {
+"wiki": "Rod Stewart"
+},
+"Wilkinson": {
+"wiki": "Wilkinson"
+},
+"Shimon": {
+"wiki": "Shimon"
+},
+"Rae & Christian": {
+"wiki": "Rae & Christian"
+},
+"Spoek Mathambo": {
+"wiki": "Spoek Mathambo"
+},
+"Glowing Glisses": {
+"wiki": "Glowing Glisses"
+},
+"Paul Kalkbrenner": {
+"wiki": "Paul Kalkbrenner"
+},
+"Elite Force": {
+"wiki": null
+},
+"Ron Wood": {
+"wiki": "Ron Wood"
+},
+"Loadstar": {
+"wiki": "Loadstar"
+},
 "Erik Truffaz": {
 "wiki": "Erik Truffaz"
+},
+"The Flaming Lips": {
+"wiki": "The Flaming Lips"
+},
+"The Knife": {
+"wiki": "The Knife"
+},
+"2 Many DJ's": {
+"wiki": "2 Many DJ's"
+},
+"D'Nell": {
+"wiki": "D'Nell"
+},
+"Count Basie Orchestra": {
+"wiki": "Count Basie Orchestra"
+},
+"Cosmin TRG": {
+"wiki": "Cosmin TRG"
+},
+"Modeselektor": {
+"wiki": "Modeselektor"
+},
+"Andy Stott": {
+"wiki": "Andy Stott"
+},
+"Stakka & K.Tee": {
+"wiki": "Stakka & K.Tee"
+},
+"Gridlok & Jamal": {
+"wiki": "Gridlok & Jamal"
+},
+"Christian Burkhardt": {
+"wiki": "Christian Burkhardt"
+},
+"Ali B": {
+"wiki": null
+},
+"LTJ Bukem": {
+"wiki": "LTJ Bukem"
+},
+"Luisito Quintero": {
+"wiki": "Luisito Quintero"
+},
+"Coldcut": {
+"wiki": "Coldcut"
+},
+"Ashley Beedle": {
+"wiki": "Ashley Beedle"
+},
+"Heist": {
+"wiki": "Heist"
+},
+"Zion I": {
+"wiki": "Zion I"
+},
+"Broken Note": {
+"wiki": "Broken Note"
+},
+"Laurent Garnier": {
+"wiki": "Laurent Garnier"
+},
+"Andrea Echeverri": {
+"wiki": "Andrea Echeverri"
+},
+"Massive Attack": {
+"wiki": "Massive Attack"
+},
+"The Bug Feat. Killa P + Flow Dan": {
+"wiki": "The Bug Feat. Killa P + Flow Dan"
+},
+"Julie Thompson": {
+"wiki": "Julie Thompson"
+},
+"Pearson Sound": {
+"wiki": "Pearson Sound"
+},
+"Håkan Lidbo": {
+"wiki": "Håkan Lidbo"
+},
+"DeepChord": {
+"wiki": "DeepChord"
+},
+"A Dog Named Rodriguez a.k.a. DJ MCD": {
+"wiki": "A Dog Named Rodriguez a.k.a. DJ MCD"
+},
+"The Supermen Lovers": {
+"wiki": "The Supermen Lovers"
+},
+"Seeland": {
+"wiki": null
+},
+"Laps": {
+"wiki": "Laps"
+},
+"Gas": {
+"wiki": "Gas"
+},
+"Terror Danjah": {
+"wiki": "Terror Danjah"
+},
+"Shirley Bassey": {
+"wiki": "Shirley Bassey"
+},
+"Osborne": {
+"wiki": "Osborne"
+},
+"Michael Kapp": {
+"wiki": "Michael Kapp"
+},
+"Natural-Self": {
+"wiki": null
+},
+"Xpansions": {
+"wiki": "Xpansions"
+},
+"Purity Ring": {
+"wiki": "Purity Ring"
+},
+"Volume All*Star": {
+"wiki": "Volume All*Star"
+},
+"Mark August": {
+"wiki": "Mark August"
+},
+"Edwin Oosterwal & Warren Fellow": {
+"wiki": "Edwin Oosterwal & Warren Fellow"
+},
+"Animal Collective": {
+"wiki": "Animal Collective"
+},
+"Somatic Responses": {
+"wiki": "Somatic Responses"
+},
+"Closer Musik": {
+"wiki": "Closer Musik"
+},
+"L'usine": {
+"wiki": "L'usine"
+},
+"Tokyo Ska Paradise Orchestra": {
+"wiki": "Tokyo Ska Paradise Orchestra"
+},
+"Scuba": {
+"wiki": "Scuba"
+},
+"The Machine": {
+"wiki": "The Machine"
+},
+"Olderic & Alex Piccini": {
+"wiki": "Olderic & Alex Piccini"
+},
+"Solo": {
+"wiki": "Solo"
+},
+"Ken Ishii": {
+"wiki": "Ken Ishii"
+},
+"Jan Jelinek": {
+"wiki": "Jan Jelinek"
+},
+"Aphex Twin": {
+"wiki": "Aphex Twin"
+},
+"The Field": {
+"wiki": "The Field"
+},
+"Miles Davis": {
+"wiki": "Miles Davis"
+},
+"Salvatore Freda & Volta": {
+"wiki": "Salvatore Freda & Volta"
+},
+"Antonio Carlos Jobim": {
+"wiki": "Antonio Carlos Jobim"
+},
+"Roger Eno": {
+"wiki": "Roger Eno"
+},
+"Headhunter": {
+"wiki": "Headhunter"
+},
+"Timo Maas": {
+"wiki": "Timo Maas"
+},
+"Meat Katie": {
+"wiki": "Meat Katie"
+},
+"Sian": {
+"wiki": "Sian"
+},
+"Mikkel Metal": {
+"wiki": "Mikkel Metal"
+},
+"Dominik Eulberg": {
+"wiki": "Dominik Eulberg"
+},
+"Dub War": {
+"wiki": "Dub War"
+},
+"Scott Joplin": {
+"wiki": "Scott Joplin"
+},
+"Phantogram": {
+"wiki": "Phantogram"
+},
+"Hania Rani": {
+"wiki": "Hania Rani"
+},
+"Jonas Reinhardt": {
+"wiki": "Jonas Reinhardt"
+},
+"Dusty Kid & Marascia": {
+"wiki": "Dusty Kid & Marascia"
+},
+"Dryft": {
+"wiki": "Dryft"
+},
+"Manic Street Preachers": {
+"wiki": "Manic Street Preachers"
+},
+"Caspa": {
+"wiki": "Caspa"
+},
+"Eats Everything": {
+"wiki": "Eats Everything"
+},
+"Shinedoe": {
+"wiki": "Shinedoe"
+},
+"Torn Hawk": {
+"wiki": "Torn Hawk"
+},
+"David Rodigan": {
+"wiki": "David Rodigan"
+},
+"DJ Hyper": {
+"wiki": "DJ Hyper"
+},
+"René Breitbarth": {
+"wiki": "René Breitbarth"
+},
+"Den Ishu": {
+"wiki": "Den Ishu"
+},
+"Funkadelic": {
+"wiki": "Funkadelic"
+},
+"The Higher Intelligence Agency": {
+"wiki": "The Higher Intelligence Agency"
+},
+"Michael Mayer": {
+"wiki": "Michael Mayer"
+},
+"Detroit Grand Pubahs": {
+"wiki": "Detroit Grand Pubahs"
+},
+"James Holden": {
+"wiki": "James Holden"
+},
+"The Beach Boys": {
+"wiki": "The Beach Boys"
+},
+"Jon Dasilva": {
+"wiki": "Jon Dasilva"
+},
+"Ramsey Lewis": {
+"wiki": "Ramsey Lewis"
+},
+"Conway Twitty": {
+"wiki": "Conway Twitty"
+},
+"Hot Karl": {
+"wiki": "Hot Karl"
+},
+"Fracture & Neptune": {
+"wiki": "Fracture & Neptune"
+},
+"The Meters": {
+"wiki": "The Meters"
+},
+"Troy Pierce": {
+"wiki": "Troy Pierce"
+},
+"Sigma": {
+"wiki": "Sigma"
+},
+"Mutant Clan": {
+"wiki": "Mutant Clan"
+},
+"Carl Craig": {
+"wiki": "Carl Craig"
+},
+"Ravi Harris And The Prophets": {
+"wiki": "Ravi Harris And The Prophets"
+},
+"Pugslee Atomz": {
+"wiki": "Pugslee Atomz"
+},
+"Netsky": {
+"wiki": "Netsky"
+},
+"Tensnake": {
+"wiki": "Tensnake"
+},
+"Liam Bailey": {
+"wiki": "Liam Bailey"
+},
+"Furesshu": {
+"wiki": "Furesshu"
+},
+"J Dilla": {
+"wiki": "J Dilla"
+},
+"Kut Masta Kurt": {
+"wiki": "KutMasta Kurt"
+},
+"Gabriel Ananda": {
+"wiki": "Gabriel Ananda"
+},
+"DJ Hatcha": {
+"wiki": "DJ Hatcha"
+},
+"Moodymann": {
+"wiki": "Moodymann"
+},
+"Patrick Chardronnet Vs. David Durango": {
+"wiki": "Patrick Chardronnet Vs. David Durango"
+},
+"Tim Green": {
+"wiki": "Tim Green"
+},
+"James Lavelle": {
+"wiki": "James Lavelle"
+},
+"DJ Format": {
+"wiki": "DJ Format"
+},
+"Electric Wire Hustle": {
+"wiki": "Electric Wire Hustle"
+},
+"PopChop": {
+"wiki": "PopChop"
+},
+"Plump DJs": {
+"wiki": "Plump DJs"
+},
+"Kelly Lee Owens": {
+"wiki": "Kelly Lee Owens"
+},
+"Trolley Snatcha": {
+"wiki": "Trolley Snatcha"
+},
+"Melbourne Symphony Orchestra": {
+"wiki": "Melbourne Symphony Orchestra"
+},
+"Alanis Morissette": {
+"wiki": "Alanis Morissette"
+},
+"Robert Owens": {
+"wiki": "Robert Owens"
+},
+"Curly Project": {
+"wiki": "Curly Project"
+},
+"Ian Simmonds": {
+"wiki": "Ian Simmonds"
+},
+"Alan Fitzpatrick": {
+"wiki": "Alan Fitzpatrick"
+},
+"Quarta330": {
+"wiki": "Quarta330"
+},
+"Stryke": {
+"wiki": "Stryke"
+},
+"Amon Tobin": {
+"wiki": "Amon Tobin"
+},
+"Roots Manuva": {
+"wiki": "Roots Manuva"
+},
+"Joris Voorn": {
+"wiki": "Joris Voorn"
+},
+"Ramadanman": {
+"wiki": "Ramadanman"
+},
+"The Pogues": {
+"wiki": "The Pogues"
+},
+"King Tubby": {
+"wiki": "King Tubby"
+},
+"DJ 2000F & JKamata": {
+"wiki": "DJ 2000F & JKamata"
+},
+"2562": {
+"wiki": "2562"
+},
+"XRS": {
+"wiki": "XRS"
+},
+"Juan MacLean": {
+"wiki": "Juan MacLean"
+},
+"Parliament": {
+"wiki": "Parliament (band)"
+},
+"Claude VonStroke": {
+"wiki": "Claude VonStroke"
+},
+"The Chemical Brothers": {
+"wiki": "The Chemical Brothers"
+},
+"Ivor Emmanuel": {
+"wiki": "Ivor Emmanuel"
+},
+"Rusko": {
+"wiki": "Rusko"
+},
+"Nick Höppner": {
+"wiki": "Nick Höppner"
+},
+"Underworld": {
+"wiki": "Underworld"
+},
+"El-B": {
+"wiki": "El-B"
+},
+"The MFA": {
+"wiki": "The MFA"
+},
+"Ronan Portela & Ariel Rodz": {
+"wiki": "Ronan Portela & Ariel Rodz"
+},
+"Hans Zimmer": {
+"wiki": "Hans Zimmer"
+},
+"Aeroc": {
+"wiki": "Aeroc"
+},
+"Rejected": {
+"wiki": "Rejected"
+},
+"Susumu Yokota": {
+"wiki": "Susumu Yokota"
+},
+"Polder Aka David Labeij": {
+"wiki": "Polder Aka David Labeij"
+},
+"Denis Karimani": {
+"wiki": "Denis Karimani"
+},
+"Hug": {
+"wiki": "Hug"
+},
+"Jamiroquai": {
+"wiki": "Jamiroquai"
+},
+"Triple R": {
+"wiki": "Triple R"
+},
+"Etta James": {
+"wiki": "Etta James"
+},
+"Minus 8": {
+"wiki": "Minus 8"
+},
+"Son Kite": {
+"wiki": "Son Kite"
+},
+"TJ Kong & Modular K": {
+"wiki": "TJ Kong & Modular K"
+},
+"Jaw": {
+"wiki": "Jaw"
+},
+"M.A.N.D.Y.": {
+"wiki": "M.A.N.D.Y."
+},
+"The Thelonious Monk Orchestra": {
+"wiki": "The Thelonious Monk Orchestra"
+},
+"Kid606": {
+"wiki": "Kid606"
+},
+"Hugh Masekela": {
+"wiki": "Hugh Masekela"
+},
+"The Velvet Underground": {
+"wiki": "The Velvet Underground"
+},
+"Ikonika": {
+"wiki": "Ikonika"
+},
+"Akira Kiteshi": {
+"wiki": "Akira Kiteshi"
+},
+"Fairmont": {
+"wiki": "Fairmont"
+},
+"Marley Marl": {
+"wiki": "Marley Marl"
+},
+"Plasmik": {
+"wiki": "Plasmik"
+},
+"Markus Nikolai": {
+"wiki": "Markus Nikolai"
+},
+"Donk Boys": {
+"wiki": "Donk Boys"
+},
+"The KLF": {
+"wiki": "The KLF"
+},
+"Dire Straits": {
+"wiki": "Dire Straits"
+},
+"Shy FX": {
+"wiki": "Shy FX"
+},
+"Gaetano Parisio": {
+"wiki": "Gaetano Parisio"
+},
+"Rob Clouth": {
+"wiki": "Rob Clouth"
+},
+"Byard Lancaster": {
+"wiki": "Byard Lancaster"
+},
+"Sten": {
+"wiki": "Sten"
+},
+"Access To Arasaka": {
+"wiki": "Access To Arasaka"
+},
+"Alan Braxe": {
+"wiki": "Alan Braxe"
+},
+"Green Day": {
+"wiki": "Green Day"
+},
+"Ella Fitzgerald": {
+"wiki": "Ella Fitzgerald"
+},
+"Humate": {
+"wiki": "Humate"
+},
+"Studio 54": {
+"wiki": "Studio 54"
+},
+"DJ Bootsie": {
+"wiki": "DJ Bootsie"
+},
+"Daniel Dexter": {
+"wiki": "Daniel Dexter"
+},
+"El-P": {
+"wiki": "El-P"
+},
+"Roger Sanchez": {
+"wiki": "Roger Sanchez"
+},
+"Lamb": {
+"wiki": "Lamb (band)"
+},
+"N-Type": {
+"wiki": "N-Type"
+},
+"Julia Shelley": {
+"wiki": "Julia Shelley"
+},
+"Optimo": {
+"wiki": "Optimo"
+},
+"Charles Manier": {
+"wiki": "Charles Manier"
+},
+"The Streets": {
+"wiki": "The Streets"
+},
+"Thelonious Monk Septet": {
+"wiki": "Thelonious Monk Septet"
+},
+"Franck Roger": {
+"wiki": "Franck Roger"
+},
+"Adultnapper": {
+"wiki": "Adultnapper"
+},
+"SpectraSoul": {
+"wiki": "SpectraSoul"
+},
+"The Souljazz Orchestra": {
+"wiki": "The Souljazz Orchestra"
+},
+"Lafayette Afro Rock Band": {
+"wiki": "Lafayette Afro Rock Band"
+},
+"Paragon": {
+"wiki": null
+},
+"Steve Reid": {
+"wiki": "Steve Reid"
+},
+"Makcim & Managemend": {
+"wiki": "Makcim & Managemend"
+},
+"Robert Strauss": {
+"wiki": "Robert Strauss"
+},
+"Boozoo Bajou": {
+"wiki": "Boozoo Bajou"
+},
+"Tayla": {
+"wiki": "Tayla"
+},
+"Anne Müller": {
+"wiki": "Anne Müller"
+},
+"Axel Boman": {
+"wiki": "Axel Boman"
+},
+"Norman Nodge": {
+"wiki": "Norman Nodge"
+},
+"Primal Scream": {
+"wiki": "Primal Scream"
+},
+"Tommy Dorsey ◆ Frank Sinatra": {
+"wiki": "Tommy Dorsey ◆ Frank Sinatra"
+},
+"Larry Levan": {
+"wiki": "Larry Levan"
+},
+"Burial": {
+"wiki": "Burial (musician)"
+},
+"DJ JSL": {
+"wiki": "DJ JSL"
+},
+"Pass Into Silence": {
+"wiki": "Pass Into Silence"
+},
+"TRG": {
+"wiki": "TRG"
+},
+"Reinhard Voigt": {
+"wiki": "Reinhard Voigt"
+},
+"DJ Sodeyama": {
+"wiki": "DJ Sodeyama"
+},
+"Justin Martin": {
+"wiki": "Justin Martin"
+},
+"Pluxus": {
+"wiki": "Pluxus"
+},
+"Avus": {
+"wiki": null
+},
+"Pharoah Sanders": {
+"wiki": "Pharoah Sanders"
+},
+"Funky Bijou": {
+"wiki": "Funky Bijou"
+},
+"Joy Orbison": {
+"wiki": "Joy Orbison"
+},
+"Major Lazer": {
+"wiki": "Major Lazer"
+},
+"Jimmy Edgar": {
+"wiki": "Jimmy Edgar"
+},
+"YĪN YĪN": {
+"wiki": "YĪN YĪN"
+},
+"Apparat Feat. Raz Ohara": {
+"wiki": "Apparat Feat. Raz Ohara"
+},
+"Bara Bröst": {
+"wiki": "Bara Bröst"
+},
+"Kiasmos": {
+"wiki": "Kiasmos"
+},
+"Andrès Garcia": {
+"wiki": "Andrès Garcia"
+},
+"Deetron": {
+"wiki": "Deetron"
+},
+"Rasmus Faber": {
+"wiki": "Rasmus Faber"
+},
+"Moderat": {
+"wiki": "Moderat"
+},
+"Kill Memory Crash": {
+"wiki": "Kill Memory Crash"
+},
+"Daso": {
+"wiki": "Daso"
+},
+"Cut Chemist": {
+"wiki": "Cut Chemist"
+},
+"Bill Withers": {
+"wiki": "Bill Withers"
+},
+"Sonny Stitt": {
+"wiki": "Sonny Stitt"
+},
+"Fred Deakin": {
+"wiki": "Fred Deakin"
+},
+"Lambert": {
+"wiki": null
+},
+"The Stone Roses": {
+"wiki": "The Stone Roses"
+},
+"United Future Organization": {
+"wiki": "United Future Organization"
+},
+"Airhead": {
+"wiki": "Airhead"
+},
+"Dimbiman": {
+"wiki": "Dimbiman"
+},
+"The Future Sound Of London": {
+"wiki": "The Future Sound Of London"
+},
+"Cassy": {
+"wiki": "Cassy"
+},
+"Kiln": {
+"wiki": "Kiln"
+},
+"London Elektricity": {
+"wiki": "London Elektricity"
+},
+"Roof Light": {
+"wiki": "Roof Light"
+},
+"Snuten": {
+"wiki": "Snuten"
+},
+"Crispian Steele-Perkins": {
+"wiki": "Crispian Steele-Perkins"
+},
+"J:Kenzo": {
+"wiki": "J:Kenzo"
+},
+"Spencer Parker": {
+"wiki": "Spencer Parker"
+},
+"Aaron Jerome": {
+"wiki": "Aaron Jerome"
+},
+"Green Velvet": {
+"wiki": "Green Velvet"
+},
+"Saint Etienne": {
+"wiki": "Saint Etienne"
+},
+"Bee Gees": {
+"wiki": "Bee Gees"
+},
+"Portishead": {
+"wiki": "Portishead"
+},
+"Choir Of Young Believers": {
+"wiki": "Choir Of Young Believers"
+},
+"Soul Of Man": {
+"wiki": "Soul Of Man"
+},
+"Andrew Thomas": {
+"wiki": "Andrew Thomas"
+},
+"Nick Holder": {
+"wiki": "Nick Holder"
+},
+"Cypress Hill": {
+"wiki": "Cypress Hill"
+},
+"Jonas Bering": {
+"wiki": "Jonas Bering"
+},
+"Girrèsse & Michael Erb": {
+"wiki": "Girrèsse & Michael Erb"
+},
+"Kode9 Feat. The Space Ape": {
+"wiki": "Kode9 Feat. The Space Ape"
+},
+"Clutch Player": {
+"wiki": "Clutch Player"
+},
+"Nouvelle Vague": {
+"wiki": "Nouvelle Vague"
+},
+"Tobias.": {
+"wiki": "Tobias."
+},
+"Gui Boratto": {
+"wiki": "Gui Boratto"
+},
+"Christopher Willits": {
+"wiki": "Christopher Willits"
+},
+"Them": {
+"wiki": "Them (band)"
+},
+"Claude VonStroke Ft. Bootsy Collins": {
+"wiki": "Claude VonStroke Ft. Bootsy Collins"
+},
+"Asa-Chang & Junray": {
+"wiki": "Asa-Chang & Junray"
+},
+"Part Time Heroes": {
+"wiki": "Part Time Heroes"
+},
+"CK": {
+"wiki": null
+},
+"DJ Spinna": {
+"wiki": "DJ Spinna"
+},
+"Trentemøller": {
+"wiki": "Trentemøller"
+},
+"Shed": {
+"wiki": "Shed"
+},
+"Brooklyn Express": {
+"wiki": "Brooklyn Express"
+},
+"Henrik Schwarz": {
+"wiki": "Henrik Schwarz"
+},
+"Kylie Auldist": {
+"wiki": "Kylie Auldist"
+},
+"RZA": {
+"wiki": "RZA"
+},
+"Bugz In The Attic": {
+"wiki": "Bugz In The Attic"
+},
+"Jeff Samuel": {
+"wiki": "Jeff Samuel"
+},
+"Dubfire": {
+"wiki": "Dubfire"
+},
+"Daft Punk": {
+"wiki": "Daft Punk"
+},
+"Gaspard Augé": {
+"wiki": "Gaspard Augé"
+},
+"Breakestra": {
+"wiki": "Breakestra"
+},
+"Joe Hisaishi": {
+"wiki": "Joe Hisaishi"
+},
+"Damian Lazarus": {
+"wiki": "Damian Lazarus"
+},
+"Krewcial": {
+"wiki": "Krewcial"
+},
+"Madonna": {
+"wiki": "Madonna"
+},
+"Rufus Thomas": {
+"wiki": "Rufus Thomas"
+},
+"Symbolyc One And Illmind": {
+"wiki": "Symbolyc One And Illmind"
+},
+"Boola": {
+"wiki": "Boola"
+},
+"Phantom Beats": {
+"wiki": "Phantom Beats"
+},
+"LoSoul": {
+"wiki": "LoSoul"
+},
+"Julien Dyne": {
+"wiki": "Julien Dyne"
+},
+"LCD Soundsystem": {
+"wiki": "LCD Soundsystem"
+},
+"RuPaul": {
+"wiki": "RuPaul"
+},
+"Extrawelt": {
+"wiki": "Extrawelt"
+},
+"Kano": {
+"wiki": "Kano"
+},
+"Logistics": {
+"wiki": "Logistics"
+},
+"Rjd2": {
+"wiki": "Rjd2"
+},
+"Andry Nalin": {
+"wiki": "Andry Nalin"
+},
+"Tangerine Dream": {
+"wiki": "Tangerine Dream"
+},
+"Sly & Robbie": {
+"wiki": "Sly & Robbie"
+},
+"Black Devil": {
+"wiki": "Black Devil"
+},
+"Sandy Huner & 2000 & One": {
+"wiki": "Sandy Huner & 2000 & One"
+},
+"Bon & Rau": {
+"wiki": "Bon & Rau"
+},
+"Simon & Garfunkel": {
+"wiki": "Simon & Garfunkel"
+},
+"Nebulo": {
+"wiki": "Nebulo"
+},
+"Royalston": {
+"wiki": "Royalston"
+},
+"Kate Wax": {
+"wiki": "Kate Wax"
+},
+"Marcel Fengler": {
+"wiki": "Marcel Fengler"
+},
+"Dinky": {
+"wiki": "Dinky"
+},
+"Masters Of Illusion": {
+"wiki": null
+},
+"B.T. Express": {
+"wiki": "B.T. Express"
+},
+"A Guy Called Gerald": {
+"wiki": "A Guy Called Gerald"
+},
+"DJ Deekline & Ed Solo": {
+"wiki": "DJ Deekline & Ed Solo"
+},
+"Funky DL": {
+"wiki": "Funky DL"
+},
+"Ben UFO": {
+"wiki": "Ben UFO"
+},
+"Taz Buckfaster": {
+"wiki": "Taz Buckfaster"
+},
+"Sammy Dee": {
+"wiki": "Sammy Dee"
+},
+"The New American Orchestra": {
+"wiki": "The New American Orchestra"
+},
+"Receptor (2) & Forbidden Society": {
+"wiki": "Receptor (2) & Forbidden Society"
+},
+"Kraftwerk": {
+"wiki": "Kraftwerk"
+},
+"Mike Shannon": {
+"wiki": "Mike Shannon"
+},
+"Will I Am": {
+"wiki": "Will I Am"
+},
+"SP:MC": {
+"wiki": "SP:MC"
+},
+"Stanton Warriors": {
+"wiki": "Stanton Warriors"
+},
+"Fellowship": {
+"wiki": "Fellowship"
+},
+"Photek": {
+"wiki": "Photek"
+},
+"Layo & Bushwacka!": {
+"wiki": "Layo & Bushwacka!"
+},
+"Hybrid": {
+"wiki": "Hybrid (British band)"
+},
+"Bedouin Soundclash": {
+"wiki": "Bedouin Soundclash"
+},
+"Hot Chip": {
+"wiki": "Hot Chip"
+},
+"Concord Dawn": {
+"wiki": "Concord Dawn"
+},
+"Lo-Fidelity Allstars": {
+"wiki": "Lo-Fidelity Allstars"
+},
+"Dimitri From Paris": {
+"wiki": "Dimitri From Paris"
+},
+"Alloy Mental": {
+"wiki": "Alloy Mental"
+},
+"Quantic": {
+"wiki": "Quantic"
+},
+"Shantel": {
+"wiki": "Shantel"
+},
+"Sennh": {
+"wiki": "Sennh"
+},
+"Fred Falke": {
+"wiki": "Fred Falke"
+},
+"Penguin Cafe Orchestra": {
+"wiki": "Penguin Cafe Orchestra"
+},
+"Martin Beume": {
+"wiki": "Martin Beume"
+},
+"Freska": {
+"wiki": "Freska"
+},
+"Adrian Michna": {
+"wiki": "Adrian Michna"
+},
+"Brian Eno": {
+"wiki": "Brian Eno"
+},
+"James Zabiela": {
+"wiki": "James Zabiela"
+},
+"Lee Hazlewood": {
+"wiki": "Lee Hazlewood"
+},
+"Rothko": {
+"wiki": "Rothko"
+},
+"Dudley Moore Trio": {
+"wiki": "Dudley Moore Trio"
+},
+"Agnès - Chaton - Ripperton": {
+"wiki": "Agnès - Chaton - Ripperton"
+},
+"Vikter Duplaix": {
+"wiki": "Vikter Duplaix"
+},
+"Gimikk": {
+"wiki": "Gimikk"
+},
+"Charlie Parker": {
+"wiki": "Charlie Parker"
+},
+"Prosumer & Murat Tepeli": {
+"wiki": "Prosumer & Murat Tepeli"
+},
+"Mylo": {
+"wiki": "Mylo"
+},
+"Len Faki": {
+"wiki": "Len Faki"
+},
+"Mantaray": {
+"wiki": null
+},
+"Jacob Korn": {
+"wiki": "Jacob Korn"
+},
+"Sound Proof Productions": {
+"wiki": "Sound Proof Productions"
+},
+"Mr. Thing": {
+"wiki": "Mr. Thing"
+},
+"Ski Oakenfull": {
+"wiki": "Ski Oakenfull"
+},
+"Ott": {
+"wiki": "Ott (musician)"
+},
+"Boards Of Canada": {
+"wiki": "Boards Of Canada"
+},
+"Dimi Angélis & Jeroen Search": {
+"wiki": "Dimi Angélis & Jeroen Search"
+},
+"Bow Wow Feat. Ciara": {
+"wiki": "Bow Wow Feat. Ciara"
+},
+"Julio Bashmore": {
+"wiki": "Julio Bashmore"
+},
+"Auditory Canvas": {
+"wiki": "Auditory Canvas"
+},
+"Da Damn Phreak Noize Phunk": {
+"wiki": "Da Damn Phreak Noize Phunk"
+},
+"John Coltrane": {
+"wiki": "John Coltrane"
+},
+"Eels": {
+"wiki": "Eels (band)"
+},
+"Christian Martin": {
+"wiki": "Christian Martin"
+},
+"Thievery Corporation": {
+"wiki": "Thievery Corporation"
+},
+"Flevans": {
+"wiki": "Flevans"
+},
+"30Hz": {
+"wiki": "30Hz"
+},
+"Jorge Gebauhr": {
+"wiki": "Jorge Gebauhr"
+},
+"Sébastien Léger": {
+"wiki": "Sébastien Léger"
+},
+"Jackmate & Missing Linkx": {
+"wiki": "Jackmate & Missing Linkx"
+},
+"Sean Deason": {
+"wiki": "Sean Deason"
+},
+"Aya": {
+"wiki": "Aya"
+},
+"The Temptations": {
+"wiki": "The Temptations"
+},
+"The Antlers": {
+"wiki": "The Antlers"
+},
+"The Fratellis": {
+"wiki": "The Fratellis"
+},
+"Chaka Khan": {
+"wiki": "Chaka Khan"
+},
+"Kyle Dixon": {
+"wiki": "Kyle Dixon"
+},
+"Nils Frahm": {
+"wiki": "Nils Frahm"
+},
+"Trivium": {
+"wiki": "Trivium"
+},
+"Clint Mansell": {
+"wiki": "Clint Mansell"
+},
+"Second Hand Audio": {
+"wiki": "Second Hand Audio"
+},
+"The Pharcyde": {
+"wiki": "The Pharcyde"
+},
+"Kaos": {
+"wiki": null
+},
+"Margot": {
+"wiki": "Margot"
+},
+"Groove Armada": {
+"wiki": "Groove Armada"
+},
+"Cutmaster Swift": {
+"wiki": "Cutmaster Swift"
+},
+"Dani Casarano": {
+"wiki": "Dani Casarano"
+},
+"Swayzak": {
+"wiki": "Swayzak"
+},
+"L.V. (2) + Errol Bellot + Dandelion": {
+"wiki": "L.V. (2) + Errol Bellot + Dandelion"
+},
+"Ark": {
+"wiki": "Ark"
+},
+"Dawn Penn": {
+"wiki": "Dawn Penn"
+},
+"Commix": {
+"wiki": "Commix"
+},
+"Kabale Und Liebe & Daniel Sanchez": {
+"wiki": "Kabale Und Liebe & Daniel Sanchez"
+},
+"Spinline": {
+"wiki": "Spinline"
+},
+"Milosh": {
+"wiki": "Milosh"
+},
+"Derrick Carter": {
+"wiki": "Derrick Carter"
+},
+"Faib": {
+"wiki": "Faib"
+},
+"Shpongle": {
+"wiki": "Shpongle"
+},
+"Sasha Carassi": {
+"wiki": "Sasha Carassi"
+},
+"Forbidden Society": {
+"wiki": "Forbidden Society"
+},
+"Modeselektor Feat. Puppetmastaz": {
+"wiki": "Modeselektor Feat. Puppetmastaz"
+},
+"Echopilot": {
+"wiki": "Echopilot"
+},
+"Ryo Murakami": {
+"wiki": "Ryo Murakami"
+},
+"Martin Brodin": {
+"wiki": "Martin Brodin"
+},
+"Process": {
+"wiki": "Process"
+},
+"The Herbaliser Band": {
+"wiki": "The Herbaliser Band"
+},
+"Oleg Poliakov": {
+"wiki": "Oleg Poliakov"
+},
+"New Order": {
+"wiki": "New Order"
+},
+"Hu Vibrational": {
+"wiki": "Hu Vibrational"
+},
+"Henry Goodier": {
+"wiki": "Henry Goodier"
+},
+"Dobie": {
+"wiki": null
+},
+"Pink Floyd": {
+"wiki": "Pink Floyd"
+},
+"Rockwell": {
+"wiki": "Rockwell"
+},
+"Pinch": {
+"wiki": "Pinch"
+},
+"Fanu": {
+"wiki": "Fanu"
+},
+"Dynas": {
+"wiki": "Dynas"
+},
+"Marcel Dettmann": {
+"wiki": "Marcel Dettmann"
+},
+"Four Tet": {
+"wiki": "Four Tet"
+},
+"Martinez": {
+"wiki": "Martinez"
+},
+"Yann Solo": {
+"wiki": "Yann Solo"
+},
+"Ada": {
+"wiki": "Ada"
+},
+"Kode9 + Daddy Gee": {
+"wiki": "Kode9 + Daddy Gee"
+},
+"Château Flight": {
+"wiki": "Château Flight"
+},
+"Ill Blu": {
+"wiki": "Ill Blu"
+},
+"Hamilton": {
+"wiki": "Hamilton"
+},
+"Syntaks": {
+"wiki": "Syntaks"
+},
+"Henri Texier Strada Sextet": {
+"wiki": "Henri Texier Strada Sextet"
+},
+"Frank Sinatra": {
+"wiki": "Frank Sinatra"
+},
+"Dylan Hermelijn": {
+"wiki": "Dylan Hermelijn"
+},
+"Stan Getz": {
+"wiki": "Stan Getz"
+},
+"Kosheen": {
+"wiki": "Kosheen"
+},
+"Jochen Trappe": {
+"wiki": "Jochen Trappe"
+},
+"McCoy Tyner Trio": {
+"wiki": "McCoy Tyner Trio"
+},
+"Kabale Und Liebe": {
+"wiki": "Kabale Und Liebe"
+},
+"Heiko Laux & Alexander Lukat": {
+"wiki": "Heiko Laux & Alexander Lukat"
+},
+"Bob Blank": {
+"wiki": "Bob Blank"
+},
+"The Beatles": {
+"wiki": "The Beatles"
+},
+"Murcof": {
+"wiki": "Murcof"
+},
+"Donnacha Costello": {
+"wiki": "Donnacha Costello"
+},
+"Darius Syrossian": {
+"wiki": "Darius Syrossian"
+},
+"Dark Room Notes": {
+"wiki": "Dark Room Notes"
+},
+"Markus Guentner": {
+"wiki": "Markus Guentner"
+},
+"The Avalanches": {
+"wiki": "The Avalanches"
+},
+"Marc Mac Presents Visioneers": {
+"wiki": "Marc Mac Presents Visioneers"
+},
+"Ribs & IG88": {
+"wiki": "Ribs & IG88"
+},
+"Style Of Eye": {
+"wiki": "Style Of Eye"
+},
+"Ricardo Villalobos": {
+"wiki": "Ricardo Villalobos"
+},
+"Blue Boy": {
+"wiki": "Blue Boy (musician)"
+},
+"Martin Landsky": {
+"wiki": "Martin Landsky"
+},
+"Nathan Fake": {
+"wiki": "Nathan Fake"
+},
+"High Contrast": {
+"wiki": "High Contrast"
+},
+"AURORA": {
+"wiki": "Aurora (singer)"
+},
+"Legowelt": {
+"wiki": "Legowelt"
+},
+"Carola Pisaturo": {
+"wiki": "Carola Pisaturo"
+},
+"Marcus Worgull Feat. Chad White": {
+"wiki": "Marcus Worgull Feat. Chad White"
+},
+"Tobias Thomas": {
+"wiki": "Tobias Thomas"
+},
+"Autechre": {
+"wiki": "Autechre"
+},
+"Fred Trumpet": {
+"wiki": "Fred Trumpet"
+},
+"Stimming": {
+"wiki": "Stimming"
+},
+"CLSM": {
+"wiki": "CLSM"
+},
+"Robag Wruhme": {
+"wiki": "Robag Wruhme"
+},
+"Mathew Jonson": {
+"wiki": "Mathew Jonson"
+},
+"X-Press 2": {
+"wiki": "X-Press 2"
+},
+"Osymyso": {
+"wiki": "Osymyso"
+},
+"DJ Shadow": {
+"wiki": "DJ Shadow"
+},
+"Dub Tractor": {
+"wiki": "Dub Tractor"
+},
+"Brendon Moeller": {
+"wiki": "Brendon Moeller"
+},
+"Manuel Tur & Dplay": {
+"wiki": "Manuel Tur & Dplay"
+},
+"Legends Of The Underground": {
+"wiki": "Legends Of The Underground"
+},
+"Lawrence": {
+"wiki": "Lawrence"
+},
+"Supermayer": {
+"wiki": "Supermayer"
+},
+"Patrick Chardronnet": {
+"wiki": "Patrick Chardronnet"
+},
+"Alex Celler": {
+"wiki": "Alex Celler"
+},
+"Jennifer Cardini": {
+"wiki": "Jennifer Cardini"
+},
+"David Labeij": {
+"wiki": "David Labeij"
+},
+"Hive": {
+"wiki": "Hive"
+},
+"Sebastian Russell": {
+"wiki": "Sebastian Russell"
+},
+"Kaito": {
+"wiki": "Kaito"
+},
+"Tornado Wallace": {
+"wiki": "Tornado Wallace"
+},
+"Matthew Herbert": {
+"wiki": "Matthew Herbert"
+},
+"Hybrid Featuring Chrissie Hynde": {
+"wiki": "Hybrid Featuring Chrissie Hynde"
+},
+"Afrilounge": {
+"wiki": "Afrilounge"
+},
+"Larry Gold": {
+"wiki": "Larry Gold"
+},
+"Badboe": {
+"wiki": null
+},
+"Sidney Bechet": {
+"wiki": "Sidney Bechet"
+},
+"Munnibrotherz": {
+"wiki": "Munnibrotherz"
+},
+"Jean-Michel Jarre": {
+"wiki": "Jean-Michel Jarre"
+},
+"Gomez": {
+"wiki": "Gomez (band)"
+},
+"King Midas Sound": {
+"wiki": "King Midas Sound"
+},
+"Frank Bretschneider": {
+"wiki": "Frank Bretschneider"
+},
+"Hatchback": {
+"wiki": null
+},
+"The Galactic Light Orchestra": {
+"wiki": "The Galactic Light Orchestra"
+},
+"Amampondo": {
+"wiki": "Amampondo"
+},
+"Keb Darge": {
+"wiki": "Keb Darge"
+},
+"Fischerspooner": {
+"wiki": "Fischerspooner"
+},
+"Âme": {
+"wiki": "Âme"
+},
+"Flying Lotus": {
+"wiki": "Flying Lotus"
+},
+"808 State": {
+"wiki": "808 State"
+},
+"RJD2": {
+"wiki": "RJD2"
+},
+"Elton John": {
+"wiki": "Elton John"
+},
+"Joker": {
+"wiki": "Joker"
+},
+"Rufus": {
+"wiki": "Rufus (band)"
+},
+"Dom & Roland": {
+"wiki": "Dom & Roland"
+},
+"Knarf Skipson": {
+"wiki": "Knarf Skipson"
+},
+"Slyde": {
+"wiki": "Slyde"
+},
+"Lonnie Donegan": {
+"wiki": "Lonnie Donegan"
+},
+"Jerome Sydenham": {
+"wiki": "Jerome Sydenham"
+},
+"Janet Howe": {
+"wiki": "Janet Howe"
+},
+"Luciano Pavarotti": {
+"wiki": "Luciano Pavarotti"
+},
+"Snoop Dogg": {
+"wiki": "Snoop Dogg"
+},
+"Kode9 + The Space Ape": {
+"wiki": "Kode9 + The Space Ape"
+},
+"Talos": {
+"wiki": null
+},
+"Christian Prommer's Drumlesson": {
+"wiki": "Christian Prommer's Drumlesson"
+},
+"Tiefschwarz Feat. Seth Troxler": {
+"wiki": "Tiefschwarz Feat. Seth Troxler"
+},
+"Lars Wickinger": {
+"wiki": "Lars Wickinger"
+},
+"Walls": {
+"wiki": null
+},
+"Beastie Boys": {
+"wiki": "Beastie Boys"
+},
+"Siriusmo": {
+"wiki": "Siriusmo"
+},
+"Tadd Mullinix": {
+"wiki": "Tadd Mullinix"
+},
+"Duke Ellington": {
+"wiki": "Duke Ellington"
+},
+"Sub Zero": {
+"wiki": "Sub Zero"
+},
+"Cut & Run": {
+"wiki": "Cut & Run"
+},
+"Julien Chaptal": {
+"wiki": "Julien Chaptal"
+},
+"Stefan Goldmann": {
+"wiki": "Stefan Goldmann"
+},
+"Thomas Newman": {
+"wiki": "Thomas Newman"
+},
+"Lee Jones": {
+"wiki": "Lee Jones"
+},
+"Komatic": {
+"wiki": "Komatic"
+},
+"30Hz Feat. Yolanda Quartey": {
+"wiki": "30Hz Feat. Yolanda Quartey"
+},
+"Jurassic 5": {
+"wiki": "Jurassic 5"
+},
+"Minilogue": {
+"wiki": "Minilogue"
+},
+"Zero 7": {
+"wiki": "Zero 7"
+},
+"Dabrye": {
+"wiki": "Dabrye"
+},
+"Nightmares On Wax": {
+"wiki": "Nightmares On Wax"
+},
+"Larsson": {
+"wiki": "Larsson"
+},
+"Loops": {
+"wiki": "Loops"
+},
+"Lomax": {
+"wiki": "Lomax"
+},
+"Bassnectar": {
+"wiki": "Bassnectar"
+},
+"Daniel Lanois": {
+"wiki": "Daniel Lanois"
+},
+"Sascha Braemer": {
+"wiki": "Sascha Braemer"
+},
+"Osunlade": {
+"wiki": "Osunlade"
+},
+"Alland Byallo": {
+"wiki": "Alland Byallo"
+},
+"Boba Fettucini": {
+"wiki": "Boba Fettucini"
+},
+"Steinhoff & Hammouda": {
+"wiki": "Steinhoff & Hammouda"
+},
+"Melchior Productions": {
+"wiki": "Melchior Productions"
+},
+"Hauschka": {
+"wiki": "Hauschka"
+},
+"Mark Pritchard Feat. Om'mas Keith": {
+"wiki": "Mark Pritchard Feat. Om'mas Keith"
+},
+"Hijak": {
+"wiki": "Hijak"
+},
+"T Power": {
+"wiki": "T Power"
+},
+"John Morales": {
+"wiki": "John Morales"
+},
+"D. Ramirez": {
+"wiki": "D. Ramirez"
+},
+"DJ Rum": {
+"wiki": "DJ Rum"
+},
+"Blondie": {
+"wiki": "Blondie (band)"
+},
+"Brasil '66": {
+"wiki": "Brasil '66"
+},
+"Tudor Evans": {
+"wiki": "Tudor Evans"
+},
+"Sub Focus": {
+"wiki": "Sub Focus"
+},
+"School Of Seven Bells": {
+"wiki": "School Of Seven Bells"
+},
+"Moby": {
+"wiki": "Moby"
+},
+"Felix Da Housecat": {
+"wiki": "Felix Da Housecat"
+},
+"Cyantific": {
+"wiki": "Cyantific"
+},
+"Jon Hopkins": {
+"wiki": "Jon Hopkins"
+},
+"Rick Wade": {
+"wiki": "Rick Wade"
+},
+"Matias Aguayo": {
+"wiki": "Matias Aguayo"
+},
+"Sebastian Roya": {
+"wiki": "Sebastian Roya"
+},
+"Richie Hawtin": {
+"wiki": "Richie Hawtin"
+},
+"Stevie Wonder": {
+"wiki": "Stevie Wonder"
+},
+"Ost & Kjex": {
+"wiki": "Ost & Kjex"
+},
+"Eminem": {
+"wiki": "Eminem"
+},
+"Agoria": {
+"wiki": "Agoria"
+},
+"Jesse Somfay": {
+"wiki": "Jesse Somfay"
+},
+"Jerome Derradji": {
+"wiki": "Jerome Derradji"
+},
+"Kelli Hand": {
+"wiki": "Kelli Hand"
+},
+"Quince": {
+"wiki": "Quince"
+},
+"Mr. Scruff": {
+"wiki": "Mr. Scruff"
+},
+"DHS": {
+"wiki": "DHS"
+},
+"David Bowie": {
+"wiki": "David Bowie"
+},
+"The Whitest Boy Alive": {
+"wiki": "The Whitest Boy Alive"
+},
+"Moving Fusion": {
+"wiki": "Moving Fusion"
+},
+"Phat Kat": {
+"wiki": "Phat Kat"
+},
+"Abdominal": {
+"wiki": "Abdominal"
+},
+"Vitalic": {
+"wiki": "Vitalic"
+},
+"Karl Böhm Und Berliner Philharmoniker": {
+"wiki": "Karl Böhm Und Berliner Philharmoniker"
+},
+"Antonio Pinto": {
+"wiki": "Antonio Pinto"
+},
+"The Justified Ancients Of Mu Mu": {
+"wiki": "The Justified Ancients Of Mu Mu"
+},
+"Kabale Und Liebe Und Lauhaus": {
+"wiki": "Kabale Und Liebe Und Lauhaus"
+},
+"Camilo Tirado": {
+"wiki": "Camilo Tirado"
+},
+"The Present": {
+"wiki": null
+},
+"Soul Capsule": {
+"wiki": "Soul Capsule"
+},
+"Native Underground": {
+"wiki": "Native Underground"
+},
+"Bentley Rhythm Ace": {
+"wiki": "Bentley Rhythm Ace"
+},
+"Paul Brtschitsch": {
+"wiki": "Paul Brtschitsch"
+},
+"Marcel Dettmann ": {
+"wiki": "Marcel Dettmann "
+},
+"Carla Thomas": {
+"wiki": "Carla Thomas"
+},
+"Jimi Tenor": {
+"wiki": "Jimi Tenor"
+},
+"Triola": {
+"wiki": "Triola"
+},
+"James What": {
+"wiki": "James What"
+},
+"Anodyne": {
+"wiki": "Anodyne"
+},
+"DJ Vadim": {
+"wiki": "DJ Vadim"
+},
+"DJ Deep": {
+"wiki": "DJ Deep"
+},
+"Elton John = Elton John": {
+"wiki": "Elton John = Elton John"
+},
+"DJ Yoda": {
+"wiki": "DJ Yoda"
+},
+"His Orchestra": {
+"wiki": "His Orchestra"
+},
+"MFSB": {
+"wiki": "MFSB"
+},
+"Michael Stein": {
+"wiki": "Michael Stein"
+},
+"Tim Deluxe": {
+"wiki": "Tim Deluxe"
+},
+"Tocadisco": {
+"wiki": "Tocadisco"
+},
+"John B": {
+"wiki": "John B"
+},
+"Trüby Trio": {
+"wiki": "Trüby Trio"
+},
+"Grandbrothers": {
+"wiki": "Grandbrothers"
+},
+"Monoposto": {
+"wiki": null
+},
+"Groupshow": {
+"wiki": "Groupshow"
+},
+"Karl Axel Bissler": {
+"wiki": "Karl Axel Bissler"
+},
+"iO": {
+"wiki": "iO"
+},
+"Tama Sumo & Prosumer": {
+"wiki": "Tama Sumo & Prosumer"
+},
+"Symbolyc One & Illmind": {
+"wiki": "Symbolyc One & Illmind"
+},
+"The Crystal Method": {
+"wiki": "The Crystal Method"
+},
+"Beth Hirsch": {
+"wiki": "Beth Hirsch"
+},
+"Perc": {
+"wiki": "Perc"
+},
+"Basement Jaxx": {
+"wiki": "Basement Jaxx"
+},
+"Funkstörung": {
+"wiki": "Funkstörung"
+},
+"Wildbirds & Peacedrums": {
+"wiki": "Wildbirds & Peacedrums"
+},
+"Dettinger": {
+"wiki": "Dettinger"
+},
+"Headset": {
+"wiki": "Headset"
+},
+"Frivolous": {
+"wiki": "Frivolous"
+},
+"Little Man Tate": {
+"wiki": "Little Man Tate"
+},
+"Blackbelt Andersen": {
+"wiki": "Blackbelt Andersen"
+},
+"Marcus Visionary & Santori": {
+"wiki": "Marcus Visionary & Santori"
+},
+"Handbraekes": {
+"wiki": "Handbraekes"
+},
+"Billie Holiday": {
+"wiki": "Billie Holiday"
+},
+"Horsepower Productions": {
+"wiki": "Horsepower Productions"
+},
+"L.V. (2) & Okmalumkoolkat": {
+"wiki": "L.V. (2) & Okmalumkoolkat"
+},
+"Elon": {
+"wiki": "Elon"
+},
+"Joy Division": {
+"wiki": "Joy Division"
+},
+"Evil Nine": {
+"wiki": "Evil Nine"
+},
+"Origin Unknown": {
+"wiki": "Origin Unknown"
+},
+"Worthy": {
+"wiki": "Worthy"
+},
+"Benjamin Wallfisch": {
+"wiki": "Benjamin Wallfisch"
+},
+"Melchior & Pronsato": {
+"wiki": "Melchior & Pronsato"
+},
+"Stereo MC's": {
+"wiki": "Stereo MC's"
+},
+"Floating Points": {
+"wiki": "Floating Points"
+},
+"Katharsys": {
+"wiki": "Katharsys"
+},
+"Muro": {
+"wiki": null
+},
+"Federleicht": {
+"wiki": "Federleicht"
+},
+"Small Faces": {
+"wiki": "Small Faces"
+},
+"King Britt": {
+"wiki": "King Britt"
+},
+"Gez Varley": {
+"wiki": "Gez Varley"
+},
+"Propellerheads": {
+"wiki": "Propellerheads"
+},
+"Ty": {
+"wiki": "Ty"
+},
+"Leo Abrahams": {
+"wiki": "Leo Abrahams"
+},
+"Slow Meadow": {
+"wiki": "Slow Meadow"
+},
+"EL-P": {
+"wiki": "EL-P"
+},
+"Jon Kennedy": {
+"wiki": "Jon Kennedy"
+},
+"Otis Redding": {
+"wiki": "Otis Redding"
+},
+"Sébastien Tellier": {
+"wiki": "Sébastien Tellier"
+},
+"Ben Benjamin": {
+"wiki": "Ben Benjamin"
+},
+"Louie Vega Presents Luisito Quintero": {
+"wiki": "Louie Vega Presents Luisito Quintero"
+},
+"Aardvarck": {
+"wiki": "Aardvarck"
+},
+"Jacek Sienkiewicz": {
+"wiki": "Jacek Sienkiewicz"
+},
+"Loreen": {
+"wiki": "Loreen (singer)"
+},
+"BBE Soundsystem": {
+"wiki": "BBE Soundsystem"
+},
+"Benga": {
+"wiki": "Benga"
+},
+"Playgroup": {
+"wiki": null
+},
+"Donna Summer": {
+"wiki": "Donna Summer"
+},
+"Max Richter": {
+"wiki": "Max Richter"
+},
+"Nick van Gelder": {
+"wiki": "Nick van Gelder"
+},
+"French Fries": {
+"wiki": "French Fries"
+},
+"Luke Abbott": {
+"wiki": "Luke Abbott"
+},
+" Ben Klock": {
+"wiki": " Ben Klock"
+},
+"Masters At Work": {
+"wiki": "Masters At Work"
+},
+"The Heliocentrics": {
+"wiki": "The Heliocentrics"
+},
+"Maya Jane Coles": {
+"wiki": "Maya Jane Coles"
+},
+"Daniel Wang": {
+"wiki": "Daniel Wang"
+},
+"Led Zeppelin": {
+"wiki": "Led Zeppelin"
+},
+"U2": {
+"wiki": "U2"
+},
+"The Thelonious Monk Quartet": {
+"wiki": "The Thelonious Monk Quartet"
+},
+"Superdefekt": {
+"wiki": "Superdefekt"
+},
+"Makoto": {
+"wiki": "Makoto"
+},
+"Marsheaux": {
+"wiki": "Marsheaux"
+},
+"Chet Baker": {
+"wiki": "Chet Baker"
+},
+"James Brown": {
+"wiki": "James Brown"
+},
+"Red Snapper": {
+"wiki": "Red Snapper"
+},
+"Oneohtrix Point Never": {
+"wiki": "Oneohtrix Point Never"
+},
+"Mr. Oizo": {
+"wiki": "Mr. Oizo"
+},
+"Doctor P": {
+"wiki": "Doctor P"
+},
+"Mistabishi": {
+"wiki": "Mistabishi"
+},
+"Wesley Matsell": {
+"wiki": "Wesley Matsell"
+},
+"William Tyler": {
+"wiki": "William Tyler"
+},
+"Colleen": {
+"wiki": "Colleen"
+},
+"Appleblim": {
+"wiki": "Appleblim"
+},
+"Thelonious Monk": {
+"wiki": "Thelonious Monk"
+},
+"Ebo Taylor": {
+"wiki": "Ebo Taylor"
+},
+"Muse": {
+"wiki": "Muse (band)"
+},
+"J-Live": {
+"wiki": "J-Live"
+},
+"Aim": {
+"wiki": "Aim"
+},
+"Barker & Baumecker": {
+"wiki": "Barker & Baumecker"
+},
+"M.I.A.": {
+"wiki": "M.I.A."
+},
+"Itzone": {
+"wiki": "Itzone"
+},
+"DC Breaks Feat. ROX": {
+"wiki": "DC Breaks Feat. ROX"
+},
+"Sonny Rollins": {
+"wiki": "Sonny Rollins"
+},
+"Jazzanova": {
+"wiki": "Jazzanova"
+},
+"Wareika": {
+"wiki": "Wareika"
+},
+"Todd Terje": {
+"wiki": "Todd Terje"
+},
+"Solvent": {
+"wiki": null
+},
+"Bus": {
+"wiki": "Bus"
+},
+"BT": {
+"wiki": "BT (musician)"
+},
+"The Cinematic Orchestra": {
+"wiki": "The Cinematic Orchestra"
+},
+"Donato Dozzy": {
+"wiki": "Donato Dozzy"
+},
+"Gilles Peterson": {
+"wiki": "Gilles Peterson"
+},
+"Vanessa Wagner": {
+"wiki": "Vanessa Wagner"
+},
+"Mint Royale": {
+"wiki": "Mint Royale"
+},
+"Ursula Rucker": {
+"wiki": "Ursula Rucker"
+},
+"Samim": {
+"wiki": "Samim"
+},
+"Dave Clarke": {
+"wiki": "Dave Clarke"
+},
+"Pale Sketcher": {
+"wiki": "Pale Sketcher"
+},
+"Minimono": {
+"wiki": "Minimono"
+},
+"Nu:Tone": {
+"wiki": "Nu:Tone"
+},
+"Peace Orchestra": {
+"wiki": "Peace Orchestra"
+},
+"The Three Degrees": {
+"wiki": "The Three Degrees"
+},
+"Nic Fanciulli": {
+"wiki": "Nic Fanciulli"
+},
+"Roommate": {
+"wiki": "Roommate"
+},
+"Audion": {
+"wiki": "Audion"
+},
+"Millie Small": {
+"wiki": "Millie Small"
+},
+"Architect": {
+"wiki": "Architect"
+},
+"Fingathing": {
+"wiki": "Fingathing"
+},
+"Elif Biçer": {
+"wiki": "Elif Biçer"
+},
+"Planetary Assault Systems": {
+"wiki": "Planetary Assault Systems"
+},
+"D1": {
+"wiki": "D1"
+},
+"Markus Müller": {
+"wiki": "Markus Müller"
+},
+"Andy Vaz": {
+"wiki": "Andy Vaz"
+},
+"Luke Vibert": {
+"wiki": "Luke Vibert"
+},
+"The Sight Below": {
+"wiki": "The Sight Below"
+},
+"Clé": {
+"wiki": "Clé"
+},
+"DJ Jazzy Jeff": {
+"wiki": "DJ Jazzy Jeff"
+},
+"Sub Swara": {
+"wiki": "Sub Swara"
+},
+"Soulwax": {
+"wiki": "Soulwax"
+},
+"Sebastian Plano": {
+"wiki": "Sebastian Plano"
+},
+"Simone Jay": {
+"wiki": null
+},
+"Dntel": {
+"wiki": "Dntel"
+},
+"Tom Flynn": {
+"wiki": "Tom Flynn"
+},
+"King Creosote": {
+"wiki": "King Creosote"
+},
+"GusGus": {
+"wiki": "GusGus"
+},
+"L.B. Dub Corp": {
+"wiki": "L.B. Dub Corp"
+},
+"DVA": {
+"wiki": "DVA"
+},
+"Leon Day": {
+"wiki": "Leon Day"
+},
+"Joey Negro": {
+"wiki": "Joey Negro"
+},
+"Bogey Man": {
+"wiki": "Bogey Man"
+},
+"P.S. Stamps Back": {
+"wiki": "P.S. Stamps Back"
+},
+"Xample": {
+"wiki": "Xample"
+},
+"Ricardo Tobar": {
+"wiki": "Ricardo Tobar"
+},
+"Namito Featuring Mahan": {
+"wiki": "Namito Featuring Mahan"
+},
+"The Rolling Stones": {
+"wiki": "The Rolling Stones"
+},
+"S.P.Y.": {
+"wiki": "S.P.Y."
+},
+"Dixon": {
+"wiki": "Dixon"
+},
+"Lemon Jelly": {
+"wiki": "Lemon Jelly"
+},
+"Shigeto": {
+"wiki": "Shigeto"
+},
+"The Animal Spirits": {
+"wiki": "The Animal Spirits"
+},
+"Data": {
+"wiki": "Data"
+},
+"Mike Oldfield": {
+"wiki": "Mike Oldfield"
+},
+"AC/DC": {
+"wiki": "AC/DC"
+},
+"Biosphere": {
+"wiki": "Biosphere"
+},
+"Max Cooper": {
+"wiki": "Max Cooper"
+},
+"Neurodriver": {
+"wiki": "Neurodriver"
+},
+"The Stranglers": {
+"wiki": "The Stranglers"
+},
+"Hybrid Featuring Andreas Carlsson": {
+"wiki": "Hybrid Featuring Andreas Carlsson"
+},
+"Brando Lupi": {
+"wiki": "Brando Lupi"
+},
+"DJ Madskillz Presents The Morning Glory Seeds": {
+"wiki": "DJ Madskillz Presents The Morning Glory Seeds"
+},
+"Alter Ego": {
+"wiki": "Alter Ego (German band)"
+},
+"Superpitcher": {
+"wiki": "Superpitcher"
+},
+"Seefeel": {
+"wiki": "Seefeel"
+},
+"Martial Canterel": {
+"wiki": "Martial Canterel"
+},
+"Ghost Cauldron": {
+"wiki": "Ghost Cauldron"
+},
+"Tale Of Us": {
+"wiki": "Tale Of Us"
+},
+"John Talabot": {
+"wiki": "John Talabot"
+},
+"Bobbito": {
+"wiki": "Bobbito"
+},
+"Mary Lattimore": {
+"wiki": "Mary Lattimore"
+},
+"InI": {
+"wiki": null
+},
+"The Who": {
+"wiki": "The Who"
+},
+"The Clash": {
+"wiki": "The Clash"
+},
+"Jatoma": {
+"wiki": "Jatoma"
+},
+"4 Hero": {
+"wiki": "4 Hero"
+},
+"Tedd Patterson": {
+"wiki": "Tedd Patterson"
+},
+"Erlend Øye": {
+"wiki": "Erlend Øye"
+},
+"Microtrauma": {
+"wiki": "Microtrauma"
+},
+"Isolée": {
+"wiki": "Isolée"
+},
+"Deda": {
+"wiki": null
+},
+"Two Lone Swordsmen": {
+"wiki": "Two Lone Swordsmen"
+},
+"STL": {
+"wiki": "STL"
+},
+"Firefarm": {
+"wiki": "Firefarm"
+},
+"Art Bleek": {
+"wiki": "Art Bleek"
+},
+"Baggy Bukaddor & Tim Fishbeck": {
+"wiki": "Baggy Bukaddor & Tim Fishbeck"
+},
+"Koop": {
+"wiki": "Koop (band)"
+},
+"Gaelle Adisson": {
+"wiki": "Gaelle Adisson"
+},
+"Lizzy Parks": {
+"wiki": "Lizzy Parks"
+},
+"Sean Miller": {
+"wiki": "Sean Miller"
+},
+"Burnski": {
+"wiki": "Burnski"
+},
+"Matthew Dear": {
+"wiki": "Matthew Dear"
+},
+"Midfield General": {
+"wiki": "Midfield General"
+},
+"Argy": {
+"wiki": "Argy"
+},
+"Studio Ghibli": {
+"wiki": "Studio Ghibli"
+},
+"The Verve": {
+"wiki": "The Verve"
+},
+"Fat Freddy's Drop": {
+"wiki": "Fat Freddy's Drop"
+},
+"David Arnold": {
+"wiki": "David Arnold"
+},
+"Rodriguez Jr.": {
+"wiki": "Rodriguez Jr."
+},
+"Fatboy Slim": {
+"wiki": "Fatboy Slim"
+},
+"Ewan Pearson": {
+"wiki": "Ewan Pearson"
+},
+"Sugarhill Gang": {
+"wiki": "Sugarhill Gang"
+},
+"Dub Taylor": {
+"wiki": "Dub Taylor"
+},
+"Devon Russell": {
+"wiki": "Devon Russell"
+},
+"Tuff City Kids": {
+"wiki": "Tuff City Kids"
+},
+"Dykehouse": {
+"wiki": "Dykehouse"
+},
+"Danny Krivit": {
+"wiki": "Danny Krivit"
+},
+"Gridlok": {
+"wiki": "Gridlok"
+},
+"Harald Björk": {
+"wiki": "Harald Björk"
+},
+"Melt Yourself Down": {
+"wiki": "Melt Yourself Down"
+},
+"Marco Carola": {
+"wiki": "Marco Carola"
+},
+"Meat Loaf": {
+"wiki": "Meat Loaf"
+},
+"Trujillo": {
+"wiki": "Trujillo"
+},
+"Pressure (9) Feat. Warrior Queen": {
+"wiki": "Pressure (9) Feat. Warrior Queen"
 },
 "Tito Puente": {
 "wiki": "Tito Puente"
@@ -2162,121 +4397,19 @@
 "The Oscar Peterson Trio": {
 "wiki": "The Oscar Peterson Trio"
 },
-"Pink Floyd": {
-"wiki": "Pink Floyd"
+"Goldie": {
+"wiki": "Goldie"
 },
-"Ólafur Arnalds": {
-"wiki": "Ólafur Arnalds"
+"Julianna Barwick": {
+"wiki": "Julianna Barwick"
 },
-"Hatchback": {
-"wiki": null
+"John Roberts": {
+"wiki": "John Roberts"
 },
-"4 Hero": {
-"wiki": "4 Hero"
+"Diaphane": {
+"wiki": "Diaphane"
 },
-"Vangelis": {
-"wiki": "Vangelis"
-},
-"Louise Clare Marshall": {
-"wiki": "Louise Clare Marshall"
-},
-"David Arnold": {
-"wiki": "David Arnold"
-},
-"Nightmares On Wax": {
-"wiki": "Nightmares On Wax"
-},
-"Ewan Pearson": {
-"wiki": "Ewan Pearson"
-},
-"Kon & Amir": {
-"wiki": "Kon & Amir"
-},
-"Zion I": {
-"wiki": "Zion I"
-},
-"Rjd2": {
-"wiki": "Rjd2"
-},
-"Primal Scream": {
-"wiki": "Primal Scream"
-},
-"Badboe": {
-"wiki": null
-},
-"The Cinematic Orchestra": {
-"wiki": "The Cinematic Orchestra"
-},
-"Hot Chip": {
-"wiki": "Hot Chip"
-},
-"Andy C": {
-"wiki": "Andy C"
-},
-"Bonobo": {
-"wiki": "Bonobo (musician)"
-},
-"Roger Eno": {
-"wiki": "Roger Eno"
-},
-"Blondie": {
-"wiki": "Blondie (band)"
-},
-"Seeland": {
-"wiki": null
-},
-"John Morales": {
-"wiki": "John Morales"
-},
-"Röyksopp": {
-"wiki": "Röyksopp"
-},
-"Clutch Player": {
-"wiki": "Clutch Player"
-},
-"MF Doom": {
-"wiki": "MF Doom"
-},
-"Max Cooper": {
-"wiki": "Max Cooper"
-},
-"The Future Sound Of London": {
-"wiki": "The Future Sound Of London"
-},
-"Damian Lazarus": {
-"wiki": "Damian Lazarus"
-},
-"Lambert": {
-"wiki": null
-},
-"Siriusmo": {
-"wiki": "Siriusmo"
-},
-"Moby": {
-"wiki": "Moby"
-},
-"Yann Tiersen": {
-"wiki": "Yann Tiersen"
-},
-"Gui Boratto": {
-"wiki": "Gui Boratto"
-},
-"Floris": {
-"wiki": null
-},
-"Dobie": {
-"wiki": null
-},
-"Agnes Obel": {
-"wiki": "Agnes Obel"
-},
-"Bicep": {
-"wiki": "Bicep"
-},
-"The Galactic Light Orchestra": {
-"wiki": "The Galactic Light Orchestra"
-},
-"Plastikman": {
-"wiki": "Richie Hawtin"
+"Toni Rantanen": {
+"wiki": "Toni Rantanen"
 }
 }
