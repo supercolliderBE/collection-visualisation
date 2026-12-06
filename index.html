@@ -63,7 +63,7 @@ window.dash = {
 let failed = false;
 window.__boot = async () => {
   try {
-    for (const id of ['records', 'connections', 'artists', 'history']) { const a = await (await fetch(id + '.json')).json(); store[id] = a; }
+    for (const id of ['records', 'connections', 'artists', 'history']) { const a = await (await fetch(id + '.json', {cache: 'no-cache'})).json(); store[id] = a; }
   } catch (e) { failed = true; console.error(e); }
   ver++;
   Object.keys(draws).forEach((n) => dash.draw(n));
